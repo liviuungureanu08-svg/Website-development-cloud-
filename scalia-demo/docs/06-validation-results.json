@@ -1,5 +1,6 @@
 {
-  "date": "2026-11-27T20:43:40.297Z",
+  "date": "2026-11-27T21:07:25.318Z",
+  "target": "http://127.0.0.1:8799",
   "browser": "Chromium 158.0.8127.36",
   "checks": [
     {
@@ -113,6 +114,26 @@
       "detail": "0px"
     },
     {
+      "name": "no console errors / failed requests · desktop-1440 · fr",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow · desktop-1440 · fr",
+      "ok": true,
+      "detail": "0px"
+    },
+    {
+      "name": "no console errors / failed requests · desktop-1440 · es",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow · desktop-1440 · es",
+      "ok": true,
+      "detail": "0px"
+    },
+    {
       "name": "no console errors / failed requests · tablet-ipad · it",
       "ok": true,
       "detail": ""
@@ -149,6 +170,26 @@
     },
     {
       "name": "no horizontal overflow · mobile-iphone13 · de",
+      "ok": true,
+      "detail": "0px"
+    },
+    {
+      "name": "no console errors / failed requests · mobile-iphone13 · fr",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow · mobile-iphone13 · fr",
+      "ok": true,
+      "detail": "0px"
+    },
+    {
+      "name": "no console errors / failed requests · mobile-iphone13 · es",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow · mobile-iphone13 · es",
       "ok": true,
       "detail": "0px"
     },
@@ -198,9 +239,114 @@
       "detail": ""
     },
     {
+      "name": "mobile first screen: identity (logo + 'Scalia Comida Mexicana' eyebrow) visible",
+      "ok": true,
+      "detail": "eyebrow at 243px"
+    },
+    {
+      "name": "mobile first screen: headline fully visible",
+      "ok": true,
+      "detail": "262–346 / 664px"
+    },
+    {
+      "name": "mobile first screen: primary CTA 'menu' fully visible",
+      "ok": true,
+      "detail": "CTA bottom 543 / 664px"
+    },
+    {
+      "name": "action bar hidden while hero CTAs visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "action bar appears after leaving the hero",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scrollspy: exactly one correct category highlighted (food, down + up)",
+      "ok": true,
+      "detail": "9/9 down, 9/9 up"
+    },
+    {
+      "name": "scrollspy: correct category highlighted in Bar tab",
+      "ok": true,
+      "detail": "8/8"
+    },
+    {
+      "name": "scrollspy: no stale highlight after search is cleared",
+      "ok": true,
+      "detail": "m-burritos"
+    },
+    {
+      "name": "mobile first screen (Pixel 7, DE): headline + menu CTA visible",
+      "ok": true,
+      "detail": "CTA 784 / 839px"
+    },
+    {
+      "name": "mobile first screen (Galaxy S9+, DE): headline + menu CTA visible",
+      "ok": true,
+      "detail": "CTA 601 / 700px"
+    },
+    {
+      "name": "security headers present (CSP, nosniff, referrer, HSTS)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "public demo stays out of search engines (X-Robots-Tag noindex + meta)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/de redirects to /de/",
+      "ok": true,
+      "detail": "301 → /de/"
+    },
+    {
+      "name": "custom 404 page",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "asset reachable /assets/video/hero-848.av1.mp4",
+      "ok": true,
+      "detail": "200 video/mp4"
+    },
+    {
+      "name": "asset reachable /assets/video/hero-848.mp4",
+      "ok": true,
+      "detail": "200 video/mp4"
+    },
+    {
+      "name": "asset reachable /assets/img/chef-800.avif",
+      "ok": true,
+      "detail": "200 image/avif"
+    },
+    {
+      "name": "asset reachable /assets/fonts/manrope-latin-wght-normal.woff2",
+      "ok": true,
+      "detail": "200 font/woff2"
+    },
+    {
+      "name": "asset reachable /review/",
+      "ok": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "menu uncertainties preserved (2 missing prices, alcohol warning, 14 allergens, 12 frozen markers, price disclaimer)",
+      "ok": true,
+      "detail": "{\"missing\":2,\"alcohol\":1,\"allergens\":14,\"frozen\":12,\"disclaimer\":true,\"reviewsQuotes\":0,\"credit\":true,\"ribbon\":true}"
+    },
+    {
+      "name": "no third-party review quotes; video credit + demo ribbon present",
+      "ok": true,
+      "detail": ""
+    },
+    {
       "name": "desktop hero video plays (muted, inline)",
       "ok": true,
-      "detail": "hero-848.av1.mp4 t=3.01s"
+      "detail": "hero-848.av1.mp4 t=3.06s"
     },
     {
       "name": "video pause control works",
@@ -265,20 +411,20 @@
     {
       "name": "perf mobile-4G: LCP 2164 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 728 ms · 599 KB / 9 req before scroll"
+      "detail": "FCP 732 ms · 603 KB / 9 req before scroll"
     },
     {
-      "name": "perf mobile-4G: CLS 0.0005 (target < 0.1)",
+      "name": "perf mobile-4G: CLS 0.0113 (target < 0.1)",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "perf desktop-cable: LCP 252 ms (target < 2500)",
+      "name": "perf desktop-cable: LCP 272 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 252 ms · 919 KB / 10 req before scroll"
+      "detail": "FCP 272 ms · 924 KB / 10 req before scroll"
     },
     {
-      "name": "perf desktop-cable: CLS 0.0083 (target < 0.1)",
+      "name": "perf desktop-cable: CLS 0.0075 (target < 0.1)",
       "ok": true,
       "detail": ""
     }
@@ -286,12 +432,12 @@
   "perf": {
     "mobile-4G": {
       "lcp": 2164,
-      "cls": 0.0005,
+      "cls": 0.0113,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 728,
-      "dom": 643,
-      "loadEventMs": 2324,
-      "initialTransferKB": 599,
+      "fcp": 732,
+      "dom": 658,
+      "loadEventMs": 2322,
+      "initialTransferKB": 603,
       "requests": 9,
       "byType": {
         "Document": 1,
@@ -306,13 +452,13 @@
       "cpuSlowdown": 4
     },
     "desktop-cable": {
-      "lcp": 252,
-      "cls": 0.0083,
+      "lcp": 272,
+      "cls": 0.0075,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 252,
-      "dom": 189,
-      "loadEventMs": 753,
-      "initialTransferKB": 919,
+      "fcp": 272,
+      "dom": 212,
+      "loadEventMs": 756,
+      "initialTransferKB": 924,
       "requests": 10,
       "byType": {
         "Document": 1,

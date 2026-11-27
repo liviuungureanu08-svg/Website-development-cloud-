@@ -1,5 +1,6 @@
-# Restaurant media are NOT committed: the GitHub repository is public and the owner has not
-# granted reuse rights. Re-create them locally with `npm run media` (see docs/02).
+# Restaurant media are NOT committed: the GitHub repository is public and the owner's permission
+# covers the promotional demo WEBSITE (Netlify), not redistribution of source files via GitHub.
+# Re-create them locally with `npm run media` (see docs/02 and docs/08).
 media/
 dist/
 node_modules/

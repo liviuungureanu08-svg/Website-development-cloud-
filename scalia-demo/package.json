@@ -12,7 +12,11 @@
     "build": "node tools/build.mjs",
     "serve": "node tools/serve.mjs dist 8080",
     "validate": "node tools/validate.mjs",
-    "package": "bash tools/package.sh"
+    "package": "bash tools/package.sh",
+    "report": "node tools/report_validation.mjs",
+    "deploy:check": "NODE_USE_ENV_PROXY=1 node tools/deploy_netlify.mjs --check",
+    "deploy:dry": "node tools/deploy_netlify.mjs --site scalia-concept-demo",
+    "verify:live": "BASE_URL=https://scalia-concept-demo.netlify.app node tools/validate.mjs && node tools/report_validation.mjs --live"
   },
   "devDependencies": {
     "axe-core": "4.10.2"

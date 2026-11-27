@@ -11,11 +11,12 @@ import { start } from "./serve.mjs";
 const require = createRequire(import.meta.url);
 const { chromium, devices } = require("playwright");
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const SHOTS = join(ROOT, "media", "screenshots");
+const REMOTE = (process.env.BASE_URL || "").replace(/\/$/, "");
+const SHOTS = join(ROOT, "media", REMOTE ? "screenshots-live" : "screenshots");
 mkdirSync(SHOTS, { recursive: true });
 const AXE = readFileSync(join(ROOT, "node_modules", "axe-core", "axe.min.js"), "utf8");
-const PORT = 8799, BASE = `http://127.0.0.1:${PORT}`;
-const results = { date: new Date().toISOString(), browser: null, checks: [], perf: {}, a11y: {}, screenshots: [] };
+const PORT = 8799, BASE = REMOTE || `http://127.0.0.1:${PORT}`;
+const results = { date: new Date().toISOString(), target: BASE, browser: null, checks: [], perf: {}, a11y: {}, screenshots: [] };
 const check = (name, ok, detail = "") => { results.checks.push({ name, ok: !!ok, detail }); console.log(`${ok ? "PASS" : "FAIL"}  ${name}${detail ? "  — " + detail : ""}`); };
 
 async function settle(page) {
@@ -29,7 +30,7 @@ async function settle(page) {
   await page.waitForTimeout(600);
 }
 
-const srv = await start(join(ROOT, "dist"), PORT);
+const srv = REMOTE ? null : await start(join(ROOT, "dist"), PORT);
 const browser = await chromium.launch();
 results.browser = `Chromium ${browser.version()}`;
 
@@ -68,7 +69,7 @@ const VIEWS = [
   ["mobile-pixel7", { ...devices["Pixel 7"] }],
 ];
 for (const [name, opts] of VIEWS) {
-  for (const lang of name === "desktop-1440" || name === "mobile-iphone13" ? ["it", "en", "de"] : ["it"]) {
+  for (const lang of name === "desktop-1440" || name === "mobile-iphone13" ? ["it", "en", "de", "fr", "es"] : ["it"]) {
     const ctx = await browser.newContext({ ...opts, locale: lang });
     const p = await ctx.newPage();
     await p.addInitScript(() => addEventListener("DOMContentLoaded", () => { const s = document.createElement("style"); s.textContent = "html{scroll-behavior:auto!important}"; document.head.appendChild(s); }));
@@ -127,6 +128,83 @@ for (const [name, opts] of VIEWS) {
   await p.screenshot({ path: join(SHOTS, "mobile-iphone13-en-07-menu-bar.png") });
   const pricesOK = await p.$$eval("#panel-food .item .price", (els) => els.every((e) => /€|—/.test(e.textContent)));
   check("every food item shows a price or an explicit '—'", pricesOK);
+  await ctx.close();
+}
+
+
+// ---------------------------------------------------------------- 3b. category highlight (scrollspy) + mobile first screen
+{
+  const ctx = await browser.newContext({ ...devices["iPhone 13"], locale: "it-IT" });
+  const p = await ctx.newPage();
+  await p.addInitScript(() => addEventListener("DOMContentLoaded", () => { const s = document.createElement("style"); s.textContent = "html{scroll-behavior:auto!important}"; document.head.appendChild(s); }));
+  await p.goto(`${BASE}/it/`, { waitUntil: "networkidle" });
+  await p.waitForTimeout(1300);
+  const vh = p.viewportSize().height;
+  const box = async (sel) => p.evaluate((s) => { const r = document.querySelector(s).getBoundingClientRect(); return { top: r.top, bottom: r.bottom, h: r.height }; }, sel);
+  const t = await box(".hero-title"), cta = await box(".hero-actions .btn--gold"), eb = await box(".hero .eyebrow"), brand = await box(".brand");
+  check("mobile first screen: identity (logo + 'Scalia Comida Mexicana' eyebrow) visible", brand.bottom <= vh && eb.bottom <= vh && eb.top >= 0, `eyebrow at ${Math.round(eb.top)}px`);
+  check("mobile first screen: headline fully visible", t.top >= 0 && t.bottom <= vh, `${Math.round(t.top)}–${Math.round(t.bottom)} / ${vh}px`);
+  check("mobile first screen: primary CTA 'menu' fully visible", cta.bottom <= vh, `CTA bottom ${Math.round(cta.bottom)} / ${vh}px`);
+  check("action bar hidden while hero CTAs visible", await p.evaluate(() => document.querySelector(".actionbar").classList.contains("is-hero")));
+  await p.evaluate(() => scrollTo(0, 1400)); await p.waitForTimeout(500);
+  check("action bar appears after leaving the hero", await p.evaluate(() => !document.querySelector(".actionbar").classList.contains("is-hero") && !document.querySelector(".actionbar").hasAttribute("inert")));
+  const spyAt = async (id) => {
+    await p.evaluate((i) => { const el = document.getElementById(i); scrollTo(0, el.getBoundingClientRect().top + scrollY - innerHeight * 0.2); }, id);
+    await p.waitForTimeout(250);
+    return p.evaluate(() => [...document.querySelectorAll(".catlink.is-active")].map((a) => a.dataset.target));
+  };
+  const food = ["antojitos", "nachos", "tacos", "quesadillas", "burritos", "enchiladas", "piatti-unici", "menu-chef", "dolci"];
+  const wrong = [];
+  for (const c of food) { const a = await spyAt("m-" + c); if (a.length !== 1 || a[0] !== "m-" + c) wrong.push(`${c}→${a.join(",") || "none"}`); }
+  for (const c of [...food].reverse()) { const a = await spyAt("m-" + c); if (a.length !== 1 || a[0] !== "m-" + c) wrong.push(`↑${c}→${a.join(",") || "none"}`); }
+  check("scrollspy: exactly one correct category highlighted (food, down + up)", wrong.length === 0, wrong.join(" ") || "9/9 down, 9/9 up");
+  await p.evaluate(() => document.querySelector("#tab-bar").click()); await p.waitForTimeout(200);
+  const bar = ["sangria", "cocktail", "analcolici", "mezcal-tequila", "birre", "vini", "bevande", "fine-pasto"], wrongB = [];
+  for (const c of bar) { const a = await spyAt("m-" + c); if (a.length !== 1 || a[0] !== "m-" + c) wrongB.push(`${c}→${a.join(",") || "none"}`); }
+  check("scrollspy: correct category highlighted in Bar tab", wrongB.length === 0, wrongB.join(" ") || "8/8");
+  await p.evaluate(() => document.querySelector("#tab-food").click());
+  await p.fill("#menu-q", "pollo"); await p.waitForTimeout(250); await p.fill("#menu-q", ""); await p.waitForTimeout(250);
+  const after = await spyAt("m-burritos");
+  check("scrollspy: no stale highlight after search is cleared", after.length === 1 && after[0] === "m-burritos", after.join(","));
+  await ctx.close();
+  for (const dev of ["Pixel 7", "Galaxy S9+"]) {
+    const c2 = await browser.newContext({ ...devices[dev], locale: "de-DE" });
+    const q = await c2.newPage(); await q.goto(`${BASE}/de/`, { waitUntil: "networkidle" }); await q.waitForTimeout(1300);
+    const r = await q.evaluate(() => { const b = document.querySelector(".hero-actions .btn--gold").getBoundingClientRect(); const h = document.querySelector(".hero-title").getBoundingClientRect(); return { cta: b.bottom, title: h.bottom, vh: innerHeight }; });
+    check(`mobile first screen (${dev}, DE): headline + menu CTA visible`, r.cta <= r.vh && r.title <= r.vh, `CTA ${Math.round(r.cta)} / ${r.vh}px`);
+    await c2.close();
+  }
+}
+
+// ---------------------------------------------------------------- 3c. hosting: headers, redirects, 404, uncertainties preserved
+{
+  const ctx = await browser.newContext();
+  const r = await ctx.request.get(`${BASE}/it/`);
+  const h = r.headers();
+  check("security headers present (CSP, nosniff, referrer, HSTS)", !!h["content-security-policy"] && h["x-content-type-options"] === "nosniff" && !!h["referrer-policy"] && !!h["strict-transport-security"]);
+  check("public demo stays out of search engines (X-Robots-Tag noindex + meta)", /noindex/.test(h["x-robots-tag"] || "") && /noindex/.test(await r.text()));
+  const rd = await ctx.request.get(`${BASE}/de`, { maxRedirects: 0 });
+  check("/de redirects to /de/", [301, 308].includes(rd.status()) && /\/de\/$/.test(rd.headers()["location"] || ""), `${rd.status()} → ${rd.headers()["location"]}`);
+  const nf = await ctx.request.get(`${BASE}/does-not-exist`);
+  check("custom 404 page", nf.status() === 404 && /Page not found/.test(await nf.text()));
+  for (const asset of ["/assets/video/hero-848.av1.mp4", "/assets/video/hero-848.mp4", "/assets/img/chef-800.avif", "/assets/fonts/manrope-latin-wght-normal.woff2", "/review/"]) {
+    const a = await ctx.request.get(BASE + asset);
+    check(`asset reachable ${asset}`, a.ok(), `${a.status()} ${a.headers()["content-type"]}`);
+  }
+  const page = await ctx.newPage();
+  await page.goto(`${BASE}/en/`);
+  const keep = await page.evaluate(() => ({
+    missing: document.querySelectorAll(".price--na").length,
+    alcohol: document.querySelectorAll(".item-warn").length,
+    allergens: document.querySelectorAll(".allergens li").length,
+    frozen: document.querySelectorAll(".chip--frozen").length,
+    disclaimer: !!document.querySelector(".menu-disclaimer"),
+    reviewsQuotes: document.querySelectorAll(".reviews blockquote").length,
+    credit: /Depth of Focus/.test(document.body.textContent),
+    ribbon: !!document.querySelector(".ribbon"),
+  }));
+  check("menu uncertainties preserved (2 missing prices, alcohol warning, 14 allergens, 12 frozen markers, price disclaimer)", keep.missing === 2 && keep.alcohol === 1 && keep.allergens === 14 && keep.frozen === 12 && keep.disclaimer, JSON.stringify(keep));
+  check("no third-party review quotes; video credit + demo ribbon present", keep.reviewsQuotes === 0 && keep.credit && keep.ribbon);
   await ctx.close();
 }
 
@@ -208,8 +286,8 @@ for (const [name, opts, net, cpu] of [
 }
 
 await browser.close();
-srv.close();
-writeFileSync(join(ROOT, "docs", "06-validation-results.json"), JSON.stringify(results, null, 2));
+if (srv) srv.close();
+writeFileSync(join(ROOT, "docs", REMOTE ? "09-live-verification-results.json" : "06-validation-results.json"), JSON.stringify(results, null, 2));
 const failed = results.checks.filter((c) => !c.ok).length;
 console.log(`\n${results.checks.length - failed}/${results.checks.length} checks passed`);
 process.exitCode = failed ? 1 : 0;

@@ -1,13 +1,13 @@
 # Scalia Comida Mexicana: premium multilingual website concept
 
 > **Unofficial, independent design demo** for *Scalia Comida Mexicana*, Via Umberto I 264, Catania.
-> Not the restaurant's official website (that is <https://scaliacomidamexicana.it/>). Made for the owner's private review.
+> Not the restaurant's official website (that is <https://scaliacomidamexicana.it/>). Promotional demo shared with the owner and reviewers (owner permission for the official site's public materials; see docs/02).
 
 **What it is:** a fast, static, five-language (IT · EN · DE · FR · ES) single-page experience. It is built around the restaurant's **authentic** photography and video, and its centrepiece is an interactive digital menu transcribed from the official March 2026 menu.
 
 ## ⚠️ Media are not in this repository
 
-This repository is **public**, and the restaurant has not (yet) granted reuse rights. Photos, video, logo, menu PDFs and screenshots are therefore excluded by `.gitignore`. To rebuild everything locally from the official public sources:
+The owner has confirmed permission to reuse the official website's public materials **for this promotional demo website** (see docs/02 for the coverage checklist). This repository is **public**, though, and that permission does not extend to redistributing source files through GitHub. Photos, video, logo, menu PDFs and screenshots are therefore excluded by `.gitignore`. To rebuild everything locally from the official public sources:
 
 ```bash
 npm install                # dev only: axe-core for validation
@@ -41,4 +41,8 @@ docs/   01 asset inventory · 02 provenance & rights · 03 menu dataset · 04 tr
 - **Nothing invented:** no booking, ordering or payment flows; no per-dish allergens or dietary claims; missing prices are shown as missing.
 - **Privacy & speed:** no cookies, no analytics, no third-party requests at load time, `noindex` while in demo mode.
 
-Production build (removes demo ribbon and `noindex`, adds canonical/hreflang/sitemap): `SITE_URL=https://… node tools/build.mjs --production`.
+## Deployment (Netlify)
+
+The validated `dist/` is deployed as-is via the Netlify API: `tools/deploy_netlify.mjs` (dry run by default; it publishes only with `--confirm-publish` and refuses if any check fails or the demo ribbon/noindex is missing). `dist/_headers` sets CSP/HSTS/noindex and `dist/_redirects` handles routing. Android-only guide: `docs/08-deployment-netlify.md`. Live verification: `BASE_URL=https://… node tools/validate.mjs`.
+
+Official-site build (removes demo ribbon and `noindex`, adds canonical/hreflang/sitemap): `SITE_URL=https://… node tools/build.mjs --production`.

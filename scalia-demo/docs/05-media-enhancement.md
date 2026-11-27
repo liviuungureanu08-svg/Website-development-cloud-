@@ -54,5 +54,6 @@ Rezultat: 17 imagini × 2–3 lățimi × 3 formate, în total aproximativ 14 MB
 - **Versiunea verticală (9:16) nu e fezabilă:** cu înălțimea utilă de 354 px, un crop vertical ar avea ~200×354 px, prea puțin pentru un telefon. În locul ei: fotografie verticală reală pentru hero-ul mobil + banda video orizontală, care la 390 px lățime CSS are densitate ~2,2×, deci rămâne clară.
 - Pe desktop, video-ul ocupă ~80 % din lățime (max. 1180 px), adică ~1,4× peste rezoluția sursei. Este ușor moale la inspecție atentă. **Recomandare:** o filmare nouă la 4K, pentru hero.
 - **Fără upscaling IA:** nu era disponibil un model potrivit în mediu, iar brief-ul cere să nu se inventeze detalii.
+- **Credit:** finalul videoclipului original atribuie filmarea studioului **Depth of Focus**. Cadrul cu creditul nu e în montaj (nu se folosesc cadre cu text), dar creditul apare ca text sub banda video și în footer.
 
 Cadre comparative video: `media/compare/video-frame-*-before-after.jpg`.

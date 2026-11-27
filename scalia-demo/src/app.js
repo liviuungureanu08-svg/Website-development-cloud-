@@ -187,6 +187,7 @@
       if (!filtering) { selectTab(current); }
       empty.hidden = !(filtering && n === 0);
       status.textContent = filtering ? (menu.dataset.resultsTpl || "{n}").replace("{n}", n) : "";
+      activeId = null; spy(); // hidden/revealed categories change the layout: recompute the highlight
     }
     var tmr; q.addEventListener("input", function () { clearTimeout(tmr); tmr = setTimeout(apply, 90); });
     clear.addEventListener("click", function () { q.value = ""; apply(); q.focus(); });
@@ -198,7 +199,22 @@
   if (bar) {
     d.addEventListener("focusin", function (e) { if (e.target.matches("input")) bar.classList.add("is-hidden"); });
     d.addEventListener("focusout", function (e) { if (e.target.matches("input")) bar.classList.remove("is-hidden"); });
+    // while the hero's own call-to-action buttons are on screen the bar would only duplicate them
+    var heroCta = $(".hero-actions");
+    if (heroCta && "IntersectionObserver" in window) {
+      new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          bar.classList.toggle("is-hero", e.isIntersecting);
+          if (e.isIntersecting) bar.setAttribute("inert", ""); else bar.removeAttribute("inert");
+        });
+      }).observe(heroCta);
+    }
   }
+  var header = $(".site-header"), scTick = false;
+  if (header) addEventListener("scroll", function () {
+    if (scTick) return; scTick = true;
+    requestAnimationFrame(function () { header.classList.toggle("is-scrolled", scrollY > 8); scTick = false; });
+  }, { passive: true });
 
   /* ---------- gallery lightbox */
   var lb = $(".lightbox"), gItems = $$(".g-item"), idx = 0;

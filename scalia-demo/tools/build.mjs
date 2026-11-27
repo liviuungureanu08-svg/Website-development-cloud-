@@ -6,7 +6,7 @@ import { readFileSync, writeFileSync, mkdirSync, cpSync, existsSync, rmSync, rea
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { LANGS, G, CATEGORIES, ITEMS, NOTES, ALLERGENS } from "../data/menu.source.mjs";
-import { LANG_META, UI, FACTS, PRESS, AWARDS, REVIEWS } from "../data/i18n.mjs";
+import { LANG_META, UI, FACTS, PRESS, AWARDS } from "../data/i18n.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = join(ROOT, "dist");
@@ -206,6 +206,7 @@ ${c.note || c.addons ? `<div class="cat-note">${c.note ? `<p>${esc(c.note[lang])
 <div class="panel" id="panel-food" role="tabpanel" aria-labelledby="tab-food">${groups.food.join("")}</div>
 <div class="panel" id="panel-bar" role="tabpanel" aria-labelledby="tab-bar" hidden>${groups.bar.join("")}</div>
 <div class="menu-legal">
+  <p class="menu-disclaimer">${icon("info")}${esc(u.menuDisclaimer)}</p>
   <p>${esc(NOTES.frozen[lang])} · ${esc(NOTES.cover[lang])}</p>
   <details class="allergens"><summary>${icon("info")}${esc(u.allergensTitle)}</summary><p>${esc(NOTES.allergensIntro[lang])}</p><ol>${ALLERGENS.map((a) => `<li>${esc(a[lang])}</li>`).join("")}</ol></details>
   <div class="pdfs"><p class="pdfs-t">${esc(u.pdfTitle)}</p>
@@ -277,7 +278,7 @@ ${PRODUCTION ? "" : `<aside class="ribbon" aria-label="Demo">${esc(u.demoRibbon)
   <div class="hero-screen">
     ${heroPicture(lang)}
     <div class="hero-film" data-video="hero" data-min-width="960" aria-hidden="true">
-      <video muted playsinline loop preload="none" data-srcs='${JSON.stringify([["../assets/video/hero-848.av1.mp4", 'video/mp4; codecs="av01.0.05M.08"'], ["../assets/video/hero-848.webm", 'video/webm; codecs="vp9"'], ["../assets/video/hero-848.mp4", "video/mp4"]])}'></video>
+      <video muted playsinline loop preload="none" data-srcs="${esc(JSON.stringify([["../assets/video/hero-848.av1.mp4", 'video/mp4; codecs="av01.0.05M.08"'], ["../assets/video/hero-848.webm", 'video/webm; codecs="vp9"'], ["../assets/video/hero-848.mp4", "video/mp4"]]))}"></video>
     </div>
     <button class="vid-toggle" type="button" data-play="${esc(u.videoPlay)}" data-pause="${esc(u.videoPause)}" aria-label="${esc(u.videoPause)}" hidden>${icon("pause")}</button>
   </div>
@@ -288,7 +289,7 @@ ${PRODUCTION ? "" : `<aside class="ribbon" aria-label="Demo">${esc(u.demoRibbon)
       <a class="btn btn--ghost" href="${FACTS.whatsapp}" rel="noopener" target="_blank">${icon("chat")}${esc(u.ctaWhatsapp)}</a>
       <a class="btn btn--ghost" href="${FACTS.phone1.href}">${icon("phone")}${esc(u.ctaCall)}</a>
     </div>
-    <p class="status" data-open-status data-tpl='${esc(JSON.stringify(u.open))}' data-open="${esc(ph.open)}" data-close="${esc(ph.close)}">${icon("clock")}<span>${esc(u.hoursRows[0][1])}</span></p>
+    <p class="status" data-open-status data-tpl="${esc(JSON.stringify(u.open))}" data-open="${esc(ph.open)}" data-close="${esc(ph.close)}">${icon("clock")}<span>${esc(u.hoursRows[0][1])}</span></p>
   </div>
 </section>
 
@@ -324,7 +325,7 @@ ${PRODUCTION ? "" : `<aside class="ribbon" aria-label="Demo">${esc(u.demoRibbon)
   <div class="spice-media">
     <div class="film-band reveal" data-video="band" data-max-width="959" aria-hidden="true">
       ${existsSync(join(ENH, "video", "hero-poster-848.avif")) ? `<picture><source type="image/avif" srcset="../assets/video/hero-poster-848.avif"><source type="image/webp" srcset="../assets/video/hero-poster-848.webp"><img src="../assets/video/hero-poster-848.jpg" alt="" width="848" height="354" loading="lazy"></picture>` : ""}
-      <video muted playsinline loop preload="none" data-srcs='${JSON.stringify([["../assets/video/hero-640.mp4", "video/mp4"]])}'></video>
+      <video muted playsinline loop preload="none" data-srcs="${esc(JSON.stringify([["../assets/video/hero-640.mp4", "video/mp4"]]))}"></video>
     </div>
     <div class="spice-pair">${picture("tartare", { sizes: "(min-width: 960px) 24vw, 50vw", lang, cls: "reveal" })}${picture("chili-dark", { sizes: "(min-width: 960px) 24vw, 50vw", lang, cls: "reveal" })}</div>
     <p class="credit">${esc(u.videoCredit)}</p>
@@ -361,9 +362,11 @@ ${PRODUCTION ? "" : `<aside class="ribbon" aria-label="Demo">${esc(u.demoRibbon)
     <ul class="press-list" role="list">${PRESS.map((p) => `<li class="reveal"><span class="p-out">${esc(p.outlet)}${p.date ? ` · <time datetime="${p.date}">${new Intl.DateTimeFormat(L.locale, { day: "numeric", month: "long", year: "numeric" }).format(new Date(p.date))}</time>` : ""}</span><span class="p-title" lang="it">${esc(p.title)}</span>${p.note ? `<span class="p-note">${esc(p.note)}</span>` : ""}</li>`).join("")}</ul>
     <div class="press-side">
       <ul class="awards" role="list">${AWARDS.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>
-      <h3 class="h3">${esc(u.reviewsTitle)}</h3>
-      <ul class="reviews" role="list">${REVIEWS.map((r) => `<li class="reveal"><blockquote lang="en"><p>${esc(r.text)}</p></blockquote><p class="r-by">— ${esc(r.author)} · Google</p></li>`).join("")}</ul>
-      <p class="small">${esc(u.reviewsNote)}</p>
+      <div class="reviews-card reveal">
+        <h3 class="h3">${esc(u.reviewsTitle)}</h3>
+        <p>${esc(u.reviewsNote)}</p>
+        <a class="btn btn--dark" href="${FACTS.reviewsPage}" rel="noopener" target="_blank">${esc(u.reviewsLink)}${icon("arrow")}</a>
+      </div>
     </div>
   </div>
 </section>
@@ -495,6 +498,45 @@ if (HAS_MEDIA) {
 for (const l of LANGS) { mkdirSync(join(DIST, l), { recursive: true }); writeFileSync(join(DIST, l, "index.html"), page(l)); }
 writeFileSync(join(DIST, "index.html"), rootPage());
 writeFileSync(join(DIST, "robots.txt"), PRODUCTION ? `User-agent: *\nAllow: /\n${SITE_URL ? `Sitemap: ${SITE_URL}/sitemap.xml\n` : ""}` : "User-agent: *\nDisallow: /\n");
+// ------------------------------------------------------------------ Netlify (static hosting) config
+// _headers/_redirects live in the publish folder so they apply to every deploy type
+// (CLI, API/zip, drag-and-drop and Git-based). The public demo stays NOINDEX on purpose.
+writeFileSync(join(DIST, "_headers"), `/*
+  X-Robots-Tag: ${PRODUCTION ? "all" : "noindex, nofollow, noarchive"}
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+  X-Frame-Options: SAMEORIGIN
+  Strict-Transport-Security: max-age=31536000
+  Content-Security-Policy: default-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+/
+  Cache-Control: public, max-age=0, must-revalidate
+/assets/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+/assets/video/*
+  Cache-Control: public, max-age=604800
+`);
+writeFileSync(join(DIST, "_redirects"), `# bare language paths -> canonical trailing-slash URLs
+/it  /it/  301
+/en  /en/  301
+/de  /de/  301
+/fr  /fr/  301
+/es  /es/  301
+/review  /review/  301
+# convenience aliases
+/menu  /#menu  302
+/:lang/menu  /:lang/#menu  302
+`);
+writeFileSync(join(DIST, "404.html"), `<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>404 · Scalia Comida Mexicana</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#16110e;color:#f4ecdf;font:16px/1.6 system-ui,sans-serif;text-align:center;padding:1rem}h1{font:400 2.6rem Georgia,serif;margin:.2em 0}a{color:#d8a443;display:inline-block;margin:.3rem .5rem}</style></head>
+<body><main><p style="letter-spacing:.2em;text-transform:uppercase;font-size:.75rem;color:#d8a443">404</p><h1>Pagina non trovata · Page not found</h1>
+<p>${LANGS.map((l) => `<a href="/${l}/" hreflang="${l}" lang="${l}">${LANG_META[l].name}</a>`).join(" ")}</p></main></body></html>`);
+
 if (SITE_URL) writeFileSync(join(DIST, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">${LANGS.map((l) => `<url><loc>${SITE_URL}/${l}/</loc>${LANGS.map((a) => `<xhtml:link rel="alternate" hreflang="${a}" href="${SITE_URL}/${a}/"/>`).join("")}</url>`).join("")}</urlset>\n`);
 
 // ------------------------------------------------------------------ owner review page (before/after)

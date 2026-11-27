@@ -30,14 +30,14 @@ Pe telefon, în aceeași rețea Wi-Fi: rulați pe laptop `HOST=0.0.0.0 node tool
 |---|---|---|---|
 | **WOW** | Te oprește din scroll în primele 3 secunde? | Titlul editorial peste filmul autentic, ritmul secțiunilor, fotografiile | ☐ |
 | **PREMIUM** | Arată ca un restaurant de 40 €/persoană, nu ca un șablon? | Tipografie (Fraunces/Manrope), paleta basalt-teracotă-ivoire-aramă, spațiere, detalii (linii punctate între nume și preț, cifre tabulare) | ☐ |
-| **MOBILE EXPERIENCE** | Poate un turist, cu o mână, să afle în 10 secunde ce e deschis, cât costă și cum ajunge? | Bara de acțiuni, statusul de deschidere, încărcarea rapidă (LCP ~2,1 s pe 4G simulat) | ☐ |
+| **MOBILE EXPERIENCE** | Poate un turist, cu o mână, să afle în 10 secunde ce e deschis, cât costă și cum ajunge? | Bara de acțiuni, statusul de deschidere, încărcarea rapidă (LCP ~2,1 s pe 4G simulat); pe telefon, logo-ul, titlul și butonul „Meniu” se văd fără scroll | ☐ |
 | **MENU USABILITY** | Găsești un preparat în ≤ 3 atingeri? | Taburi Bucătărie/Bar, chips de categorie lipicioase, căutare fără diacritice, filtre, prețuri aliniate | ☐ |
 | **MULTILINGUAL ACCURACY** | Un vorbitor nativ ar semna traducerea? | Rugați un vorbitor nativ DE/FR/ES să verifice cei 16 termeni marcați + incertitudinile listate (`04-translation-coverage.md`) | ☐ |
 | **WOULD PAY** | Ar plăti titularul pentru asta? | Valoare practică: meniu actualizat în 5 limbi (cel oficial în engleză e învechit), viteză, aspect premium, fără costuri de platformă | ☐ |
 
 ## Puncte de verificat cu titularul (blocante înainte de lansare)
 
-- [ ] permisiune scrisă pentru fotografii, video și logo (și creditul videografului);
+- [x] permisiune pentru materialele publice ale site-ului (confirmată de titular, conform utilizatorului). Rămân de confirmat explicit modificările, traducerile și drepturile asupra filmării Depth of Focus (vezi `02`);
 - [ ] confirmarea prețurilor din meniul IT martie 2026 + cele 8 puncte din `03-menu-dataset.md`;
 - [ ] afirmația „piatti naturalmente senza glutine / adattabili a vegani”: se publică sau nu?
 - [ ] programul (site-ul oficial: zilnic 16–24, marți închis; unele platforme terțe au alt program);
@@ -49,4 +49,6 @@ Pe telefon, în aceeași rețea Wi-Fi: rulați pe laptop `HOST=0.0.0.0 node tool
 
 - Video-ul din hero este ușor moale pe ecrane mari, din cauza limitei sursei (vezi `05`).
 - Butonul „Prenota” trimite la telefon sau WhatsApp: site-ul oficial nu are sistem de rezervări, așa că nu am inventat unul.
+- Recenziile Google nu mai sunt citate (drepturi ale autorilor terți); în locul lor este un link către pagina oficială de recenzii.
+- După publicare, URL-ul public (`https://<nume>.netlify.app/`) înlocuiește pașii de instalare locală de mai sus: deschideți-l direct pe telefon și pe desktop.
 - Demo-ul conține intenționat `noindex` și bannerul „concept demo non ufficiale”.

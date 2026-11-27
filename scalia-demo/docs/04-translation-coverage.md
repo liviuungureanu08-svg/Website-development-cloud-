@@ -6,11 +6,11 @@ Generat automat de `tools/build.mjs` la 2026-11-27.
 
 | Limbă | Șiruri UI | Lipsă UI | Termeni glosar | Preparate | Categorii | Note meniu | Alergeni |
 |---|---|---|---|---|---|---|---|
-| Italiano (it) | 117 | 0 | 142/142 | 95/95 | 17/17 | 9/9 | 14/14 |
-| English (en) | 117 | 0 | 142/142 | 95/95 | 17/17 | 9/9 | 14/14 |
-| Deutsch (de) | 117 | 0 | 142/142 | 95/95 | 17/17 | 9/9 | 14/14 |
-| Français (fr) | 117 | 0 | 142/142 | 95/95 | 17/17 | 9/9 | 14/14 |
-| Español (es) | 117 | 0 | 142/142 | 95/95 | 17/17 | 9/9 | 14/14 |
+| Italiano (it) | 119 | 0 | 142/142 | 95/95 | 17/17 | 9/9 | 14/14 |
+| English (en) | 119 | 0 | 142/142 | 95/95 | 17/17 | 9/9 | 14/14 |
+| Deutsch (de) | 119 | 0 | 142/142 | 95/95 | 17/17 | 9/9 | 14/14 |
+| Français (fr) | 119 | 0 | 142/142 | 95/95 | 17/17 | 9/9 | 14/14 |
+| Español (es) | 119 | 0 | 142/142 | 95/95 | 17/17 | 9/9 | 14/14 |
 
 Termeni de glosar incompleți: **niciunul** — acoperire 100 % în toate cele 5 limbi.
 
