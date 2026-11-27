@@ -93,4 +93,4 @@ Implementat suplimentar: skip link, landmark-uri, ierarhie de titluri, `lang` pe
 
 - Teste făcute doar în **Chromium** headless. Safari/iOS și Firefox nu au fost rulate aici (nu sunt disponibile în mediu). Codul folosește doar API-uri standard, cu fallback: `<dialog>`, `color-mix()` (Safari ≥ 16.2), AV1 cu fallback VP9 și H.264. **Recomandare:** test manual pe un iPhone real.
 - Măsurători de laborator, nu date de teren (CrUX). Serverul de test este local, cu gzip.
-- Screenshot-urile (`media/screenshots/`, 40 de fișiere: desktop 1440 @2×, iPad gen 7, iPhone 13, Pixel 7; IT/EN/DE) sunt **private**, pentru că includ fotografiile restaurantului. Sunt incluse în pachetul ZIP, nu în git.
+- Screenshot-urile (`media/screenshots/`, 40 de fișiere: desktop 1440 @2×, iPad gen 7, iPhone 13, Pixel 7; IT/EN/DE) sunt **private**, pentru că includ fotografiile restaurantului. În pachetul ZIP sunt incluse ca JPEG, în `media/screenshots-jpg/`; în git nu există.
