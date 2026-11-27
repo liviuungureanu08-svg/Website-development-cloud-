@@ -9,7 +9,7 @@ import { fileURLToPath } from "node:url";
 import { start } from "./serve.mjs";
 
 const require = createRequire(import.meta.url);
-const { chromium, devices } = require("playwright");
+const { chromium, devices, request: pwRequest } = require("playwright");
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const REMOTE = (process.env.BASE_URL || "").replace(/\/$/, "");
 const SHOTS = join(ROOT, "media", REMOTE ? "screenshots-live" : "screenshots");
@@ -179,16 +179,18 @@ for (const [name, opts] of VIEWS) {
 // ---------------------------------------------------------------- 3c. hosting: headers, redirects, 404, uncertainties preserved
 {
   const ctx = await browser.newContext();
-  const r = await ctx.request.get(`${BASE}/it/`);
+  // the standalone HTTP client does not read HTTPS_PROXY: give it the proxy explicitly for remote checks
+  const http = REMOTE && process.env.HTTPS_PROXY ? await pwRequest.newContext({ proxy: { server: process.env.HTTPS_PROXY } }) : ctx.request;
+  const r = await http.get(`${BASE}/it/`);
   const h = r.headers();
   check("security headers present (CSP, nosniff, referrer, HSTS)", !!h["content-security-policy"] && h["x-content-type-options"] === "nosniff" && !!h["referrer-policy"] && !!h["strict-transport-security"]);
   check("public demo stays out of search engines (X-Robots-Tag noindex + meta)", /noindex/.test(h["x-robots-tag"] || "") && /noindex/.test(await r.text()));
-  const rd = await ctx.request.get(`${BASE}/de`, { maxRedirects: 0 });
+  const rd = await http.get(`${BASE}/de`, { maxRedirects: 0 });
   check("/de redirects to /de/", [301, 308].includes(rd.status()) && /\/de\/$/.test(rd.headers()["location"] || ""), `${rd.status()} → ${rd.headers()["location"]}`);
-  const nf = await ctx.request.get(`${BASE}/does-not-exist`);
+  const nf = await http.get(`${BASE}/does-not-exist`);
   check("custom 404 page", nf.status() === 404 && /Page not found/.test(await nf.text()));
   for (const priv of ["/review/", "/review/index.html", "/assets/menu.json", "/review/img/chef-before.jpg"]) {
-    const x = await ctx.request.get(BASE + priv, { maxRedirects: 0 });
+    const x = await http.get(BASE + priv, { maxRedirects: 0 });
     check(`internal material NOT served publicly: ${priv}`, x.status() === 404, `${x.status()}`);
   }
   if (!REMOTE) {
@@ -198,7 +200,7 @@ for (const [name, opts] of VIEWS) {
     check("deploy allowlist: public build contains only customer-facing files, all referenced", !!man, man ? `${man.length} files` : err);
   }
   for (const asset of ["/assets/video/hero-848.av1.mp4", "/assets/video/hero-848.mp4", "/assets/img/chef-800.avif", "/assets/fonts/manrope-latin-wght-normal.woff2", "/it/", "/en/", "/de/", "/fr/", "/es/"]) {
-    const a = await ctx.request.get(BASE + asset);
+    const a = await http.get(BASE + asset);
     check(`asset reachable ${asset}`, a.ok(), `${a.status()} ${a.headers()["content-type"]}`);
   }
   const page = await ctx.newPage();

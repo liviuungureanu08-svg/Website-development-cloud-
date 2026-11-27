@@ -55,3 +55,14 @@ node tools/report_validation.mjs --live                                    # →
 ## Notă despre confidențialitate
 
 Netlify (SUA/UE) primește doar fișierele statice. Site-ul nu setează cookie-uri și nu folosește analytics. Netlify păstrează însă loguri tehnice de acces (IP) conform politicii sale.
+
+## Rezultatul publicării (27.11.2026)
+
+- **URL public:** https://scalia-concept-demo.netlify.app (HTTPS cu certificat Netlify, HSTS). Datele tehnice: `docs/08-deployment-record.json`.
+- **Ce s-a urcat:** exact cele 173 de fișiere din `docs/08-public-deploy-manifest.txt` (16,7 MB). `/review/`, `/assets/menu.json` și comparațiile răspund **404**.
+- **Două setări Netlify modificate, doar pentru acest site, prin API:**
+  1. **Protecția vizitatorilor (`sso_login`) dezactivată.** Contul avea implicit protecție pe toate site-urile („Netlify login”), iar orice vizitator primea 401. Fără această modificare, URL-ul nu putea fi partajat. Pentru alte site-uri, verificați în Netlify → *Team settings* → *Access & security* dacă doriți să păstrați protecția implicită pe cont.
+  2. **Insigna „Powered by Netlify” (`built_with_badge_enabled`) dezactivată.** Netlify injecta un script care afișa o insignă peste butonul „Chiama” și peste bara de acțiuni de pe mobil. Am folosit opțiunea oficială a site-ului.
+  - Netlify adaugă în continuare un comentariu HTML invizibil în pagini („This site is hosted on Netlify…”). Nu afectează afișarea.
+- **Verificare pe site-ul public:** 93/93 de teste trecute (`docs/09-live-verification.md`). Suita locală are 94; testul de allowlist rulează doar pe build-ul local.
+- **Următorul pas recomandat:** revocați tokenul din Netlify (User settings → Applications → Personal access tokens). Site-ul rămâne online. Pentru actualizări viitoare veți crea un token nou, tot prin formularul securizat.

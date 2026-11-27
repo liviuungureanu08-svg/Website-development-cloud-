@@ -1,5 +1,5 @@
 # Public Netlify deployment manifest — the ONLY files uploaded (173 files, 17.3 MB)
-# generated 2026-11-27T21:27:02.134Z by tools/deploy_netlify.mjs · path  bytes  sha256[0:16]
+# generated 2026-11-27T21:31:23.543Z by tools/deploy_netlify.mjs · path  bytes  sha256[0:16]
 404.html	935	ef677393b241c149
 _headers	924	fb72479640b1ee41
 _redirects	202	d0f596bac3969411

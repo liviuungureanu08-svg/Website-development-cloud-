@@ -1,0 +1,524 @@
+{
+  "date": "2026-11-27T21:40:23.242Z",
+  "target": "https://scalia-concept-demo.netlify.app",
+  "browser": "Chromium 158.0.8127.36",
+  "checks": [
+    {
+      "name": "negotiation it-IT → /it/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/it/"
+    },
+    {
+      "name": "negotiation en-US → /en/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/en/"
+    },
+    {
+      "name": "negotiation de-DE → /de/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/de/"
+    },
+    {
+      "name": "negotiation fr-FR → /fr/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/fr/"
+    },
+    {
+      "name": "negotiation es-MX → /es/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/es/"
+    },
+    {
+      "name": "negotiation de-AT → /de/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/de/"
+    },
+    {
+      "name": "negotiation pt-BR → /en/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/en/"
+    },
+    {
+      "name": "negotiation ja-JP → /en/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/en/"
+    },
+    {
+      "name": "direct ?lang=fr overrides browser language",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "language switch keeps #hash",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/en/#menu"
+    },
+    {
+      "name": "manual choice remembered (localStorage) over browser language",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/en/"
+    },
+    {
+      "name": "direct URL /it/ has <html lang=\"it\">",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "direct URL /en/ has <html lang=\"en\">",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "direct URL /de/ has <html lang=\"de\">",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "direct URL /fr/ has <html lang=\"fr\">",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "direct URL /es/ has <html lang=\"es\">",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no console errors / failed requests · desktop-1440 · it",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow · desktop-1440 · it",
+      "ok": true,
+      "detail": "0px"
+    },
+    {
+      "name": "no console errors / failed requests · desktop-1440 · en",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow · desktop-1440 · en",
+      "ok": true,
+      "detail": "0px"
+    },
+    {
+      "name": "no console errors / failed requests · desktop-1440 · de",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow · desktop-1440 · de",
+      "ok": true,
+      "detail": "0px"
+    },
+    {
+      "name": "no console errors / failed requests · desktop-1440 · fr",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow · desktop-1440 · fr",
+      "ok": true,
+      "detail": "0px"
+    },
+    {
+      "name": "no console errors / failed requests · desktop-1440 · es",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow · desktop-1440 · es",
+      "ok": true,
+      "detail": "0px"
+    },
+    {
+      "name": "no console errors / failed requests · tablet-ipad · it",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow · tablet-ipad · it",
+      "ok": true,
+      "detail": "0px"
+    },
+    {
+      "name": "no console errors / failed requests · mobile-iphone13 · it",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow · mobile-iphone13 · it",
+      "ok": true,
+      "detail": "0px"
+    },
+    {
+      "name": "no console errors / failed requests · mobile-iphone13 · en",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow · mobile-iphone13 · en",
+      "ok": true,
+      "detail": "0px"
+    },
+    {
+      "name": "no console errors / failed requests · mobile-iphone13 · de",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow · mobile-iphone13 · de",
+      "ok": true,
+      "detail": "0px"
+    },
+    {
+      "name": "no console errors / failed requests · mobile-iphone13 · fr",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow · mobile-iphone13 · fr",
+      "ok": true,
+      "detail": "0px"
+    },
+    {
+      "name": "no console errors / failed requests · mobile-iphone13 · es",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow · mobile-iphone13 · es",
+      "ok": true,
+      "detail": "0px"
+    },
+    {
+      "name": "no console errors / failed requests · mobile-pixel7 · it",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no horizontal overflow · mobile-pixel7 · it",
+      "ok": true,
+      "detail": "0px"
+    },
+    {
+      "name": "search 'pastor' returns exactly the 4 al pastor dishes",
+      "ok": true,
+      "detail": "4 results"
+    },
+    {
+      "name": "accent/case-insensitive search ('avocado' in EN)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "search ignores accents ('jalapeno' finds 'jalapeño')",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "empty state shown for no results",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "filter 'seafood' shows only seafood items",
+      "ok": true,
+      "detail": "7 items"
+    },
+    {
+      "name": "Bar tab shows drinks panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "every food item shows a price or an explicit '—'",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile first screen: identity (logo + 'Scalia Comida Mexicana' eyebrow) visible",
+      "ok": true,
+      "detail": "eyebrow at 243px"
+    },
+    {
+      "name": "mobile first screen: headline fully visible",
+      "ok": true,
+      "detail": "262–346 / 664px"
+    },
+    {
+      "name": "mobile first screen: primary CTA 'menu' fully visible",
+      "ok": true,
+      "detail": "CTA bottom 543 / 664px"
+    },
+    {
+      "name": "action bar hidden while hero CTAs visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "action bar appears after leaving the hero",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scrollspy: exactly one correct category highlighted (food, down + up)",
+      "ok": true,
+      "detail": "9/9 down, 9/9 up"
+    },
+    {
+      "name": "scrollspy: correct category highlighted in Bar tab",
+      "ok": true,
+      "detail": "8/8"
+    },
+    {
+      "name": "scrollspy: no stale highlight after search is cleared",
+      "ok": true,
+      "detail": "m-burritos"
+    },
+    {
+      "name": "mobile first screen (Pixel 7, DE): headline + menu CTA visible",
+      "ok": true,
+      "detail": "CTA 784 / 839px"
+    },
+    {
+      "name": "mobile first screen (Galaxy S9+, DE): headline + menu CTA visible",
+      "ok": true,
+      "detail": "CTA 601 / 700px"
+    },
+    {
+      "name": "security headers present (CSP, nosniff, referrer, HSTS)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "public demo stays out of search engines (X-Robots-Tag noindex + meta)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "/de redirects to /de/",
+      "ok": true,
+      "detail": "301 → /de/"
+    },
+    {
+      "name": "custom 404 page",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "internal material NOT served publicly: /review/",
+      "ok": true,
+      "detail": "404"
+    },
+    {
+      "name": "internal material NOT served publicly: /review/index.html",
+      "ok": true,
+      "detail": "404"
+    },
+    {
+      "name": "internal material NOT served publicly: /assets/menu.json",
+      "ok": true,
+      "detail": "404"
+    },
+    {
+      "name": "internal material NOT served publicly: /review/img/chef-before.jpg",
+      "ok": true,
+      "detail": "404"
+    },
+    {
+      "name": "asset reachable /assets/video/hero-848.av1.mp4",
+      "ok": true,
+      "detail": "200 video/mp4"
+    },
+    {
+      "name": "asset reachable /assets/video/hero-848.mp4",
+      "ok": true,
+      "detail": "200 video/mp4"
+    },
+    {
+      "name": "asset reachable /assets/img/chef-800.avif",
+      "ok": true,
+      "detail": "200 image/avif"
+    },
+    {
+      "name": "asset reachable /assets/fonts/manrope-latin-wght-normal.woff2",
+      "ok": true,
+      "detail": "200 font/woff2"
+    },
+    {
+      "name": "asset reachable /it/",
+      "ok": true,
+      "detail": "200 text/html; charset=UTF-8"
+    },
+    {
+      "name": "asset reachable /en/",
+      "ok": true,
+      "detail": "200 text/html; charset=UTF-8"
+    },
+    {
+      "name": "asset reachable /de/",
+      "ok": true,
+      "detail": "200 text/html; charset=UTF-8"
+    },
+    {
+      "name": "asset reachable /fr/",
+      "ok": true,
+      "detail": "200 text/html; charset=UTF-8"
+    },
+    {
+      "name": "asset reachable /es/",
+      "ok": true,
+      "detail": "200 text/html; charset=UTF-8"
+    },
+    {
+      "name": "menu uncertainties preserved (2 missing prices, alcohol warning, 14 allergens, 12 frozen markers, price disclaimer)",
+      "ok": true,
+      "detail": "{\"missing\":2,\"alcohol\":1,\"allergens\":14,\"frozen\":12,\"disclaimer\":true,\"reviewsQuotes\":0,\"credit\":true,\"ribbon\":true}"
+    },
+    {
+      "name": "no third-party review quotes; video credit + demo ribbon present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop hero video plays (muted, inline)",
+      "ok": true,
+      "detail": "hero-848.av1.mp4 t=3.24s"
+    },
+    {
+      "name": "video pause control works",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "gallery lightbox opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "lightbox keyboard navigation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "lightbox closes with Escape and returns focus",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "first Tab focuses skip link",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "prefers-reduced-motion: no video is loaded (static poster)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no-JS: menu is rendered server-side",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no-JS root offers 5 language links",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "axe WCAG 2.1 AA · desktop · light: no critical/serious violations",
+      "ok": true,
+      "detail": "0 violations"
+    },
+    {
+      "name": "axe WCAG 2.1 AA · desktop · dark: no critical/serious violations",
+      "ok": true,
+      "detail": "0 violations"
+    },
+    {
+      "name": "axe WCAG 2.1 AA · mobile · light: no critical/serious violations",
+      "ok": true,
+      "detail": "0 violations"
+    },
+    {
+      "name": "axe WCAG 2.1 AA · mobile · dark: no critical/serious violations",
+      "ok": true,
+      "detail": "0 violations"
+    },
+    {
+      "name": "perf mobile-4G: LCP 2324 ms (target < 2500)",
+      "ok": true,
+      "detail": "FCP 740 ms · 603 KB / 9 req before scroll"
+    },
+    {
+      "name": "perf mobile-4G: CLS 0.0139 (target < 0.1)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "perf desktop-cable: LCP 364 ms (target < 2500)",
+      "ok": true,
+      "detail": "FCP 320 ms · 924 KB / 10 req before scroll"
+    },
+    {
+      "name": "perf desktop-cable: CLS 0.0075 (target < 0.1)",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "perf": {
+    "mobile-4G": {
+      "lcp": 2324,
+      "cls": 0.0139,
+      "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
+      "fcp": 740,
+      "dom": 678,
+      "loadEventMs": 2428,
+      "initialTransferKB": 603,
+      "requests": 9,
+      "byType": {
+        "Document": 1,
+        "Image": 5,
+        "Font": 3
+      },
+      "network": {
+        "latency": 150,
+        "down": 300000,
+        "up": 93750
+      },
+      "cpuSlowdown": 4
+    },
+    "desktop-cable": {
+      "lcp": 364,
+      "cls": 0.0075,
+      "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
+      "fcp": 320,
+      "dom": 264,
+      "loadEventMs": 897,
+      "initialTransferKB": 924,
+      "requests": 10,
+      "byType": {
+        "Document": 1,
+        "Image": 5,
+        "Font": 3,
+        "Media": 1
+      },
+      "network": {
+        "latency": 28,
+        "down": 625000,
+        "up": 125000
+      },
+      "cpuSlowdown": 1
+    }
+  },
+  "a11y": {
+    "desktop-light": [],
+    "desktop-dark": [],
+    "mobile-light": [],
+    "mobile-dark": []
+  },
+  "screenshots": []
+}
