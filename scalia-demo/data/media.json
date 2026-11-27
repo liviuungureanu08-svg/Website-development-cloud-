@@ -1,0 +1,269 @@
+{
+  "_about": "Selection of AUTHENTIC Scalia media used by the demo. `source` = original URL on the official website (verified 2026-11-27 via the public WordPress media library). `crop` = [x, y, w, h] as fractions of the original. Captions/alt describe only what is visible; no dish is named unless it can be identified with certainty.",
+  "images": [
+    {
+      "id": "chef",
+      "file": "2026_06_la-storia-.jpeg",
+      "source": "https://scaliacomidamexicana.it/wp-content/uploads/2026/06/la-storia-.jpeg",
+      "roles": ["hero-mobile", "story"],
+      "widths": [480, 800, 1170],
+      "alt": {
+        "it": "Al bancone di Scalia: peperoncini freschi tra le mani, davanti alle bottiglie del bar",
+        "en": "At the Scalia counter: fresh chillies held in hand, in front of the bar shelves",
+        "de": "An der Theke von Scalia: frische Chilis in der Hand, vor den Regalen der Bar",
+        "fr": "Au comptoir de Scalia : des piments frais dans la main, devant les étagères du bar",
+        "es": "En la barra de Scalia: chiles frescos en la mano, frente a las estanterías del bar"
+      }
+    },
+    {
+      "id": "team",
+      "file": "2026_03_scalia-ristorante-messicano-chi-siamo-2.jpg",
+      "source": "https://scaliacomidamexicana.it/wp-content/uploads/2026/03/scalia-ristorante-messicano-chi-siamo-2.jpg",
+      "roles": ["story"],
+      "widths": [640, 1024, 1600],
+      "alt": {
+        "it": "Tre membri dello staff sorridono insieme davanti al bar del ristorante",
+        "en": "Three members of the team smiling together in front of the restaurant bar",
+        "de": "Drei Mitglieder des Teams lächeln gemeinsam vor der Bar des Restaurants",
+        "fr": "Trois membres de l'équipe sourient ensemble devant le bar du restaurant",
+        "es": "Tres miembros del equipo sonríen juntos frente a la barra del restaurante"
+      }
+    },
+    {
+      "id": "kitchen",
+      "file": "2026_03_scalia-ristorante-messicano-chi-siamo-1.jpg",
+      "source": "https://scaliacomidamexicana.it/wp-content/uploads/2026/03/scalia-ristorante-messicano-chi-siamo-1.jpg",
+      "roles": ["gallery"],
+      "widths": [640, 1024, 1600],
+      "caption": { "it": "In cucina", "en": "In the kitchen", "de": "In der Küche", "fr": "En cuisine", "es": "En la cocina" },
+      "alt": {
+        "it": "La brigata al lavoro in cucina, tra piani in acciaio e ciotole di terracotta",
+        "en": "The kitchen team at work among steel counters and terracotta bowls",
+        "de": "Das Küchenteam bei der Arbeit zwischen Stahlflächen und Terrakotta-Schalen",
+        "fr": "La brigade au travail entre plans en inox et bols en terre cuite",
+        "es": "El equipo de cocina trabajando entre mesas de acero y cuencos de barro"
+      }
+    },
+    {
+      "id": "room-bar",
+      "file": "2026_05_giuseppe-scalia-gallery-5.jpeg",
+      "source": "https://scaliacomidamexicana.it/wp-content/uploads/2026/05/giuseppe-scalia-gallery-5.jpeg",
+      "roles": ["location", "gallery"],
+      "widths": [480, 800, 1170],
+      "caption": { "it": "La sala, una sera", "en": "The dining room, one evening", "de": "Der Gastraum an einem Abend", "fr": "La salle, un soir", "es": "La sala, una noche" },
+      "alt": {
+        "it": "Calici con frutta sul bancone e la sala piena di ospiti tra pareti in pietra e luci calde",
+        "en": "Glasses with fruit on the counter and a full dining room with stone walls and warm lights",
+        "de": "Gläser mit Früchten auf der Theke und ein voller Gastraum mit Steinwänden und warmem Licht",
+        "fr": "Verres garnis de fruits sur le comptoir et salle pleine entre murs de pierre et lumières chaudes",
+        "es": "Copas con fruta sobre la barra y la sala llena entre paredes de piedra y luces cálidas"
+      }
+    },
+    {
+      "id": "nachos-room",
+      "file": "2026_05_giuseppe-scalia-gallery-6.jpeg",
+      "source": "https://scaliacomidamexicana.it/wp-content/uploads/2026/05/giuseppe-scalia-gallery-6.jpeg",
+      "roles": ["gallery"],
+      "widths": [480, 800, 1170],
+      "caption": { "it": "Da condividere", "en": "Made for sharing", "de": "Zum Teilen", "fr": "À partager", "es": "Para compartir" },
+      "alt": {
+        "it": "Un piatto di tortilla chips condite in primo piano, con la sala illuminata sullo sfondo",
+        "en": "A platter of topped tortilla chips in the foreground, the lit dining room behind",
+        "de": "Eine Platte belegter Tortilla-Chips im Vordergrund, dahinter der beleuchtete Gastraum",
+        "fr": "Un plat de chips de tortilla garnies au premier plan, la salle illuminée en arrière-plan",
+        "es": "Una fuente de totopos con toppings en primer plano y la sala iluminada al fondo"
+      }
+    },
+    {
+      "id": "quesadilla",
+      "file": "2026_05_giuseppe-scalia-gallery-8.jpeg",
+      "source": "https://scaliacomidamexicana.it/wp-content/uploads/2026/05/giuseppe-scalia-gallery-8.jpeg",
+      "roles": ["gallery", "menu-feature"],
+      "widths": [480, 800, 1170],
+      "caption": { "it": "Tortilla dorata, paprika dolce", "en": "Golden tortilla, sweet paprika", "de": "Goldene Tortilla, edelsüßer Paprika", "fr": "Tortilla dorée, paprika doux", "es": "Tortilla dorada, pimentón dulce" },
+      "alt": {
+        "it": "Tortilla ripiena e dorata con paprika e salsa, su un piatto decorato in stile talavera",
+        "en": "A golden filled tortilla with paprika and sauce on a talavera-style patterned plate",
+        "de": "Goldbraun gefüllte Tortilla mit Paprika und Sauce auf einem Teller im Talavera-Stil",
+        "fr": "Tortilla garnie et dorée, paprika et sauce, sur une assiette à motifs style talavera",
+        "es": "Tortilla rellena y dorada con pimentón y salsa, en un plato de estilo talavera"
+      }
+    },
+    {
+      "id": "tacos",
+      "file": "2026_05_giuseppe-scalia-gallery-7.jpeg",
+      "source": "https://scaliacomidamexicana.it/wp-content/uploads/2026/05/giuseppe-scalia-gallery-7.jpeg",
+      "crop": [0, 0.1, 1, 0.9],
+      "cropNote": "Top 10% removed to exclude an Instagram '3/4' carousel badge burnt into the original.",
+      "roles": ["gallery", "menu-feature"],
+      "widths": [480, 800, 1170],
+      "caption": { "it": "Tortillas morbide, condite al momento", "en": "Soft tortillas, dressed to order", "de": "Weiche Tortillas, frisch belegt", "fr": "Tortillas souples, garnies à la minute", "es": "Tortillas suaves, preparadas al momento" },
+      "alt": {
+        "it": "Tortillas morbide con straccetti di carne, avocado, ravanello, jalapeño e insalata",
+        "en": "Soft tortillas topped with meat strips, avocado, radish, jalapeño and salad",
+        "de": "Weiche Tortillas mit Fleischstreifen, Avocado, Radieschen, Jalapeño und Salat",
+        "fr": "Tortillas souples garnies de lanières de viande, avocat, radis, jalapeño et salade",
+        "es": "Tortillas suaves con tiras de carne, aguacate, rábano, jalapeño y ensalada"
+      }
+    },
+    {
+      "id": "plate-skull",
+      "file": "2026_05_giuseppe-scalia-gallery-9.jpeg",
+      "source": "https://scaliacomidamexicana.it/wp-content/uploads/2026/05/giuseppe-scalia-gallery-9.jpeg",
+      "roles": ["gallery"],
+      "widths": [480, 800, 1170],
+      "caption": { "it": "Un piatto ricco, sotto lo sguardo della calavera", "en": "A generous plate, watched by the calavera", "de": "Ein reichhaltiger Teller unter dem Blick der Calavera", "fr": "Une assiette généreuse sous le regard de la calavera", "es": "Un plato generoso bajo la mirada de la calavera" },
+      "alt": {
+        "it": "Piatto con carne in salsa rossa, riso, patate, mais, avocado e tortillas, accanto a un teschio decorato in ceramica",
+        "en": "Plate with meat in red sauce, rice, potatoes, corn, avocado and tortillas, beside a decorated ceramic skull",
+        "de": "Teller mit Fleisch in roter Sauce, Reis, Kartoffeln, Mais, Avocado und Tortillas neben einem bemalten Keramikschädel",
+        "fr": "Assiette de viande en sauce rouge, riz, pommes de terre, maïs, avocat et tortillas, à côté d'un crâne en céramique décoré",
+        "es": "Plato con carne en salsa roja, arroz, patatas, maíz, aguacate y tortillas, junto a una calavera de cerámica decorada"
+      }
+    },
+    {
+      "id": "dessert",
+      "file": "2026_05_giuseppe-scalia-gallery-3.jpeg",
+      "source": "https://scaliacomidamexicana.it/wp-content/uploads/2026/05/giuseppe-scalia-gallery-3.jpeg",
+      "roles": ["gallery"],
+      "widths": [480, 800, 1170],
+      "caption": { "it": "Il dolce, servito su ardesia", "en": "Dessert, served on slate", "de": "Dessert, auf Schiefer serviert", "fr": "Le dessert, servi sur ardoise", "es": "El postre, servido en pizarra" },
+      "alt": {
+        "it": "Un dolce a strati decorato con un fiore edibile, servito su un piatto di ardesia",
+        "en": "A layered dessert decorated with an edible flower, served on a slate plate",
+        "de": "Ein Schichtdessert mit essbarer Blüte, auf einer Schieferplatte serviert",
+        "fr": "Un dessert en couches décoré d'une fleur comestible, servi sur une ardoise",
+        "es": "Un postre por capas decorado con una flor comestible, servido sobre pizarra"
+      }
+    },
+    {
+      "id": "tartare",
+      "file": "2026_05_giuseppe-scalia-la-propsota.jpeg",
+      "source": "https://scaliacomidamexicana.it/wp-content/uploads/2026/05/giuseppe-scalia-la-propsota.jpeg",
+      "roles": ["proposal", "gallery"],
+      "widths": [480, 800, 1170],
+      "caption": { "it": "Tartare di carne scelta", "en": "Selected meat tartare", "de": "Tatar vom ausgewählten Fleisch", "fr": "Tartare de viande sélectionnée", "es": "Tartar de carne seleccionada" },
+      "captionNote": "Identification as tartare: the official site uses this image as the 'La Proposta' background and the dish matches 'Tartare di carne scelta' on the current menu (raw minced meat, chipotle-orange topping). Owner to confirm.",
+      "alt": {
+        "it": "Tartare di carne cruda a cilindro con salsa arancione e cubetti di avocado e mango, su piatto nero",
+        "en": "A cylinder of raw meat tartare with an orange sauce and diced avocado and mango on a black plate",
+        "de": "Ein Zylinder aus rohem Fleischtatar mit oranger Sauce, Avocado- und Mangowürfeln auf schwarzem Teller",
+        "fr": "Un cylindre de tartare de viande crue, sauce orange, dés d'avocat et de mangue, sur assiette noire",
+        "es": "Un cilindro de tartar de carne cruda con salsa naranja y dados de aguacate y mango, sobre plato negro"
+      },
+      "review": "Visible cubes may be mango or another yellow fruit — alt text to be confirmed by owner."
+    },
+    {
+      "id": "spread",
+      "file": "2026_05_giuseppe-scalia-gallery-10.jpeg",
+      "source": "https://scaliacomidamexicana.it/wp-content/uploads/2026/05/giuseppe-scalia-gallery-10.jpeg",
+      "roles": ["gallery"],
+      "widths": [480, 581],
+      "caption": { "it": "Tavola condivisa", "en": "A shared table", "de": "Ein geteilter Tisch", "fr": "Une table partagée", "es": "Una mesa compartida" },
+      "alt": {
+        "it": "Vista dall'alto: tacos, tortilla chips, salse in ciotoline e pico de gallo sul tavolo",
+        "en": "Overhead view: tacos, tortilla chips, small bowls of sauce and pico de gallo on the table",
+        "de": "Draufsicht: Tacos, Tortilla-Chips, Saucen in Schälchen und Pico de Gallo auf dem Tisch",
+        "fr": "Vue de dessus : tacos, chips de tortilla, sauces en ramequins et pico de gallo sur la table",
+        "es": "Vista cenital: tacos, totopos, salsas en cuencos y pico de gallo sobre la mesa"
+      }
+    },
+    {
+      "id": "queso",
+      "file": "2026_03_scalia-ristorante-messicano-gallery-2.jpg",
+      "source": "https://scaliacomidamexicana.it/wp-content/uploads/2026/03/scalia-ristorante-messicano-gallery-2.jpg",
+      "roles": ["gallery", "menu-feature"],
+      "widths": [480, 960],
+      "caption": { "it": "Formaggio filante e tortilla chips", "en": "Melted cheese and tortilla chips", "de": "Geschmolzener Käse und Tortilla-Chips", "fr": "Fromage fondu et chips de tortilla", "es": "Queso fundido y totopos" },
+      "alt": {
+        "it": "Mani che raccolgono formaggio filante da una ciotola di terracotta con tortilla chips",
+        "en": "Hands scooping stretchy melted cheese from a terracotta bowl with tortilla chips",
+        "de": "Hände tunken Tortilla-Chips in eine Terrakotta-Schale mit geschmolzenem Käse",
+        "fr": "Des mains plongent des chips de tortilla dans un bol en terre cuite de fromage fondu",
+        "es": "Manos mojando totopos en un cuenco de barro con queso fundido"
+      }
+    },
+    {
+      "id": "oven",
+      "file": "2026_03_scalia-ristorante-messicano-gallery-4.jpg",
+      "source": "https://scaliacomidamexicana.it/wp-content/uploads/2026/03/scalia-ristorante-messicano-gallery-4.jpg",
+      "roles": ["gallery"],
+      "widths": [640, 1024, 1600],
+      "caption": { "it": "Il forno a legna", "en": "The wood-fired oven", "de": "Der Holzofen", "fr": "Le four à bois", "es": "El horno de leña" },
+      "alt": {
+        "it": "Fiamme vive nel forno a legna del ristorante",
+        "en": "Live flames inside the restaurant's wood-fired oven",
+        "de": "Lodernde Flammen im Holzofen des Restaurants",
+        "fr": "Flammes vives dans le four à bois du restaurant",
+        "es": "Llamas vivas en el horno de leña del restaurante"
+      }
+    },
+    {
+      "id": "sangria",
+      "file": "2026_03_scalia-ristorante-messicano-gallery-7.jpg",
+      "source": "https://scaliacomidamexicana.it/wp-content/uploads/2026/03/scalia-ristorante-messicano-gallery-7.jpg",
+      "roles": ["gallery", "bar-feature"],
+      "widths": [640, 1024, 1600],
+      "caption": { "it": "Al bancone", "en": "At the counter", "de": "An der Theke", "fr": "Au comptoir", "es": "En la barra" },
+      "alt": {
+        "it": "Un dispenser di vetro con bevanda rossa alla frutta sul bancone, accanto a ciotole di terracotta",
+        "en": "A glass dispenser of red fruit drink on the counter, next to terracotta bowls",
+        "de": "Ein Glasspender mit rotem Fruchtgetränk auf der Theke, neben Terrakotta-Schalen",
+        "fr": "Une fontaine en verre de boisson rouge aux fruits sur le comptoir, à côté de bols en terre cuite",
+        "es": "Un dispensador de cristal con bebida roja de frutas en la barra, junto a cuencos de barro"
+      }
+    },
+    {
+      "id": "calavera",
+      "file": "2026_03_scalia-ristorante-messicano-gallery-1.jpg",
+      "source": "https://scaliacomidamexicana.it/wp-content/uploads/2026/03/scalia-ristorante-messicano-gallery-1.jpg",
+      "roles": ["gallery", "story-accent"],
+      "widths": [640, 1024, 1600],
+      "caption": { "it": "La calavera", "en": "The calavera", "de": "Die Calavera", "fr": "La calavera", "es": "La calavera" },
+      "alt": {
+        "it": "Un teschio messicano in ceramica dipinto a mano, viola e multicolore, illuminato da una candela",
+        "en": "A hand-painted Mexican ceramic skull in purple and many colours, lit by a candle",
+        "de": "Ein handbemalter mexikanischer Keramikschädel in Violett und vielen Farben im Kerzenlicht",
+        "fr": "Un crâne mexicain en céramique peint à la main, violet et multicolore, éclairé à la bougie",
+        "es": "Una calavera mexicana de cerámica pintada a mano, morada y multicolor, a la luz de una vela"
+      }
+    },
+    {
+      "id": "chili-dark",
+      "file": "2026_06_la-proposta-.jpeg",
+      "source": "https://scaliacomidamexicana.it/wp-content/uploads/2026/06/la-proposta-.jpeg",
+      "roles": ["spice"],
+      "widths": [480, 903],
+      "alt": {
+        "it": "Un peperoncino rosso adagiato con le pinze su un piatto, in luce scura",
+        "en": "A red chilli placed with tweezers on a dish, in low light",
+        "de": "Eine rote Chili, mit der Pinzette auf einem Gericht platziert, im Halbdunkel",
+        "fr": "Un piment rouge déposé à la pince sur un plat, en lumière tamisée",
+        "es": "Un chile rojo colocado con pinzas sobre un plato, con luz tenue"
+      }
+    },
+    {
+      "id": "plated-shrimp",
+      "file": "2026_05_giuseppe-scalia-gallery-2.jpeg",
+      "source": "https://scaliacomidamexicana.it/wp-content/uploads/2026/05/giuseppe-scalia-gallery-2.jpeg",
+      "roles": ["gallery"],
+      "widths": [480, 800, 1170],
+      "caption": { "it": "Impiattamento d'autore", "en": "Plated with intent", "de": "Mit Sorgfalt angerichtet", "fr": "Un dressage soigné", "es": "Emplatado de autor" },
+      "alt": {
+        "it": "Piatto gourmet con gambero, cialda nera croccante, salse e polvere verde su piatto scuro",
+        "en": "A fine-dining plate with a prawn, a crisp black wafer, sauces and green powder on a dark plate",
+        "de": "Ein Gourmetteller mit Garnele, knuspriger schwarzer Waffel, Saucen und grünem Pulver",
+        "fr": "Une assiette gastronomique : crevette, tuile noire croustillante, sauces et poudre verte",
+        "es": "Un plato de autor con gamba, teja negra crujiente, salsas y polvo verde sobre plato oscuro"
+      }
+    }
+  ],
+  "logos": [
+    { "id": "wordmark", "file": "2026_03_scalia-ristorante-messicano-logo-e1782813463863.png", "source": "https://scaliacomidamexicana.it/wp-content/uploads/2026/03/scalia-ristorante-messicano-logo-e1782813463863.png", "widths": [320, 640] },
+    { "id": "emblem", "file": "2026_03_logo-scalia.png", "source": "https://scaliacomidamexicana.it/wp-content/uploads/2026/03/logo-scalia.png", "widths": [160, 335] }
+  ],
+  "videos": [
+    { "id": "v1", "file": "2026_05_Video-1.mp4", "source": "https://scaliacomidamexicana.it/wp-content/uploads/2026/05/Video-1.mp4" },
+    { "id": "v2", "file": "2026_05_Video-2.mp4", "source": "https://scaliacomidamexicana.it/wp-content/uploads/2026/05/Video-2.mp4" }
+  ]
+}

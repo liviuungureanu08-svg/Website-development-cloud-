@@ -1,0 +1,7 @@
+# Restaurant media are NOT committed: the GitHub repository is public and the owner has not
+# granted reuse rights. Re-create them locally with `npm run media` (see docs/02).
+media/
+dist/
+node_modules/
+*.zip
+.DS_Store

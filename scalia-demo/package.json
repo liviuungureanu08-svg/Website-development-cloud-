@@ -1,0 +1,21 @@
+{
+  "name": "scalia-comida-mexicana-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Unofficial premium multilingual website concept for Scalia Comida Mexicana (Catania). Private owner preview.",
+  "type": "module",
+  "scripts": {
+    "fetch-media": "bash tools/fetch_media.sh .",
+    "enhance": "python3 -I tools/enhance_images.py .",
+    "video": "bash tools/process_video.sh .",
+    "media": "npm run fetch-media && npm run enhance && npm run video",
+    "build": "node tools/build.mjs",
+    "serve": "node tools/serve.mjs dist 8080",
+    "validate": "node tools/validate.mjs",
+    "package": "bash tools/package.sh"
+  },
+  "devDependencies": {
+    "axe-core": "4.10.2"
+  },
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,4972 @@
+{
+  "meta": {
+    "restaurant": "Scalia Comida Mexicana, Via Umberto I 264, 95129 Catania",
+    "currency": "EUR",
+    "retrieved": "2026-11-27",
+    "primarySource": [
+      "https://scaliacomidamexicana.it/wp-content/uploads/2026/03/STAMPA-MENU-SCALIA-OK-interno.pdf",
+      "https://scaliacomidamexicana.it/wp-content/uploads/2026/03/STAMPA-MENU-SCALIA-OK-esterno.pdf"
+    ],
+    "secondarySource": [
+      "https://scaliacomidamexicana.it/wp-content/uploads/2026/03/02-Interno-Ristorante-Inglese.pdf",
+      "https://scaliacomidamexicana.it/wp-content/uploads/2026/03/01-Esterno-Ristorante-Inglese.pdf"
+    ],
+    "method": "Manual transcription of the raster Italian menu (full-resolution embedded JPEG, 2354x1587). Prices from the Italian menu only. Translations composed from the curated glossary in data/menu.source.mjs.",
+    "disclaimer": "No dish, price, allergen or dietary claim has been added. Items marked * contain a frozen ingredient as printed on the menu. Allergens are not specified per dish on the source menu."
+  },
+  "languages": [
+    "it",
+    "en",
+    "de",
+    "fr",
+    "es"
+  ],
+  "categories": [
+    {
+      "id": "antojitos",
+      "group": "food",
+      "name": {
+        "it": "Antojitos",
+        "en": "Antojitos",
+        "de": "Antojitos",
+        "fr": "Antojitos",
+        "es": "Antojitos"
+      },
+      "sub": {
+        "it": "Antipasti · starter",
+        "en": "Starters",
+        "de": "Vorspeisen",
+        "fr": "Entrées",
+        "es": "Entrantes"
+      },
+      "intro": null,
+      "note": null,
+      "badge": null,
+      "addons": false
+    },
+    {
+      "id": "nachos",
+      "group": "food",
+      "name": {
+        "it": "Nachos",
+        "en": "Nachos",
+        "de": "Nachos",
+        "fr": "Nachos",
+        "es": "Nachos"
+      },
+      "sub": {
+        "it": "Da condividere",
+        "en": "To share",
+        "de": "Zum Teilen",
+        "fr": "À partager",
+        "es": "Para compartir"
+      },
+      "intro": null,
+      "note": null,
+      "badge": null,
+      "addons": false
+    },
+    {
+      "id": "tacos",
+      "group": "food",
+      "name": {
+        "it": "Tacos",
+        "en": "Tacos",
+        "de": "Tacos",
+        "fr": "Tacos",
+        "es": "Tacos"
+      },
+      "sub": null,
+      "intro": {
+        "it": "Una porzione di 3 tortillas morbide di 12/14 cm: sono lo street food preferito dai messicani e uno dei piatti più emblematici del Messico. Ottimi da condividere e da servire come antipasto.",
+        "en": "A serving of 3 soft 12–14 cm tortillas: Mexicans' favourite street food and one of the country's most iconic dishes. Great for sharing or as a starter.",
+        "de": "Eine Portion aus 3 weichen Tortillas (12–14 cm): das Lieblings-Streetfood der Mexikaner und eines der typischsten Gerichte des Landes. Ideal zum Teilen oder als Vorspeise.",
+        "fr": "Une portion de 3 tortillas souples de 12 à 14 cm : le street food préféré des Mexicains et l'un des plats les plus emblématiques du pays. Idéal à partager ou en entrée.",
+        "es": "Una ración de 3 tortillas suaves de 12–14 cm: la comida callejera favorita de los mexicanos y uno de los platos más emblemáticos del país. Perfecta para compartir o como entrante."
+      },
+      "note": {
+        "it": "Ogni porzione include 3 tacos completati con insalata verde, avocado, jalapeño pickle e salsa della casa leggermente piccante.",
+        "en": "Each serving includes 3 tacos finished with green salad, avocado, pickled jalapeños and a mildly spicy house sauce.",
+        "de": "Jede Portion enthält 3 Tacos mit grünem Salat, Avocado, eingelegten Jalapeños und leicht scharfer Haussauce.",
+        "fr": "Chaque portion comprend 3 tacos garnis de salade verte, avocat, jalapeños au vinaigre et sauce maison légèrement piquante.",
+        "es": "Cada ración incluye 3 tacos con ensalada verde, aguacate, jalapeños encurtidos y salsa de la casa ligeramente picante."
+      },
+      "badge": null,
+      "addons": true
+    },
+    {
+      "id": "quesadillas",
+      "group": "food",
+      "name": {
+        "it": "Quesadillas",
+        "en": "Quesadillas",
+        "de": "Quesadillas",
+        "fr": "Quesadillas",
+        "es": "Quesadillas"
+      },
+      "sub": null,
+      "intro": null,
+      "note": null,
+      "badge": null,
+      "addons": true
+    },
+    {
+      "id": "burritos",
+      "group": "food",
+      "name": {
+        "it": "Burritos",
+        "en": "Burritos",
+        "de": "Burritos",
+        "fr": "Burritos",
+        "es": "Burritos"
+      },
+      "sub": null,
+      "intro": null,
+      "note": null,
+      "badge": null,
+      "addons": true
+    },
+    {
+      "id": "enchiladas",
+      "group": "food",
+      "name": {
+        "it": "Enchiladas",
+        "en": "Enchiladas",
+        "de": "Enchiladas",
+        "fr": "Enchiladas",
+        "es": "Enchiladas"
+      },
+      "sub": null,
+      "intro": null,
+      "note": null,
+      "badge": {
+        "it": "Il piatto più piccante della casa",
+        "en": "The spiciest dish in the house",
+        "de": "Das schärfste Gericht des Hauses",
+        "fr": "Le plat le plus piquant de la maison",
+        "es": "El plato más picante de la casa"
+      },
+      "addons": false
+    },
+    {
+      "id": "piatti-unici",
+      "group": "food",
+      "name": {
+        "it": "Piatti unici",
+        "en": "Mains",
+        "de": "Hauptgerichte",
+        "fr": "Plats uniques",
+        "es": "Platos únicos"
+      },
+      "sub": null,
+      "intro": null,
+      "note": null,
+      "badge": {
+        "it": "Componi i tuoi tacos",
+        "en": "Build your own tacos",
+        "de": "Stell dir deine Tacos zusammen",
+        "fr": "Composez vos tacos",
+        "es": "Arma tus tacos"
+      },
+      "addons": false
+    },
+    {
+      "id": "menu-chef",
+      "group": "food",
+      "name": {
+        "it": "Menù dello Chef",
+        "en": "Chef's menu",
+        "de": "Menü des Chefs",
+        "fr": "Menu du Chef",
+        "es": "Menú del Chef"
+      },
+      "sub": null,
+      "intro": null,
+      "note": null,
+      "badge": null,
+      "addons": false
+    },
+    {
+      "id": "dolci",
+      "group": "food",
+      "name": {
+        "it": "Dolci",
+        "en": "Desserts",
+        "de": "Desserts",
+        "fr": "Desserts",
+        "es": "Postres"
+      },
+      "sub": null,
+      "intro": null,
+      "note": null,
+      "badge": null,
+      "addons": false
+    },
+    {
+      "id": "sangria",
+      "group": "bar",
+      "name": {
+        "it": "Sangria della casa",
+        "en": "House sangria",
+        "de": "Hausgemachte Sangria",
+        "fr": "Sangria maison",
+        "es": "Sangría de la casa"
+      },
+      "sub": null,
+      "intro": null,
+      "note": null,
+      "badge": null,
+      "addons": false
+    },
+    {
+      "id": "cocktail",
+      "group": "bar",
+      "name": {
+        "it": "Cocktail",
+        "en": "Cocktails",
+        "de": "Cocktails",
+        "fr": "Cocktails",
+        "es": "Cócteles"
+      },
+      "sub": null,
+      "intro": null,
+      "note": null,
+      "badge": null,
+      "addons": false
+    },
+    {
+      "id": "analcolici",
+      "group": "bar",
+      "name": {
+        "it": "Cocktail \"vergini\"",
+        "en": "\"Virgin\" cocktails",
+        "de": "\"Virgin\" Cocktails",
+        "fr": "Cocktails « virgin »",
+        "es": "Cócteles \"vírgenes\""
+      },
+      "sub": {
+        "it": "Vedi nota ingredienti",
+        "en": "See ingredient note",
+        "de": "Siehe Zutatenhinweis",
+        "fr": "Voir la note sur les ingrédients",
+        "es": "Ver nota de ingredientes"
+      },
+      "intro": null,
+      "note": null,
+      "badge": null,
+      "addons": false
+    },
+    {
+      "id": "mezcal-tequila",
+      "group": "bar",
+      "name": {
+        "it": "Mezcal & Tequila",
+        "en": "Mezcal & Tequila",
+        "de": "Mezcal & Tequila",
+        "fr": "Mezcal & Tequila",
+        "es": "Mezcal y Tequila"
+      },
+      "sub": null,
+      "intro": {
+        "it": "«Para todo mal, mezcal; para todo bien, también!» · «Si la vida te da limones, pídele sal y tequila!»",
+        "en": "«Para todo mal, mezcal; para todo bien, también!» · «Si la vida te da limones, pídele sal y tequila!»",
+        "de": "«Para todo mal, mezcal; para todo bien, también!» · «Si la vida te da limones, pídele sal y tequila!»",
+        "fr": "«Para todo mal, mezcal; para todo bien, también!» · «Si la vida te da limones, pídele sal y tequila!»",
+        "es": "«Para todo mal, mezcal; para todo bien, también!» · «Si la vida te da limones, pídele sal y tequila!»"
+      },
+      "note": null,
+      "badge": null,
+      "addons": false
+    },
+    {
+      "id": "birre",
+      "group": "bar",
+      "name": {
+        "it": "Birre",
+        "en": "Beers",
+        "de": "Biere",
+        "fr": "Bières",
+        "es": "Cervezas"
+      },
+      "sub": null,
+      "intro": null,
+      "note": null,
+      "badge": null,
+      "addons": false
+    },
+    {
+      "id": "vini",
+      "group": "bar",
+      "name": {
+        "it": "Vini",
+        "en": "Wines",
+        "de": "Weine",
+        "fr": "Vins",
+        "es": "Vinos"
+      },
+      "sub": null,
+      "intro": null,
+      "note": null,
+      "badge": null,
+      "addons": false
+    },
+    {
+      "id": "bevande",
+      "group": "bar",
+      "name": {
+        "it": "Bevande",
+        "en": "Soft drinks & water",
+        "de": "Softdrinks & Wasser",
+        "fr": "Boissons & eaux",
+        "es": "Refrescos y agua"
+      },
+      "sub": null,
+      "intro": null,
+      "note": null,
+      "badge": null,
+      "addons": false
+    },
+    {
+      "id": "fine-pasto",
+      "group": "bar",
+      "name": {
+        "it": "Fine pasto",
+        "en": "After dinner",
+        "de": "Zum Abschluss",
+        "fr": "Digestifs",
+        "es": "Sobremesa"
+      },
+      "sub": null,
+      "intro": null,
+      "note": null,
+      "badge": null,
+      "addons": false
+    }
+  ],
+  "items": [
+    {
+      "id": "queso-fundido",
+      "category": "antojitos",
+      "name": {
+        "it": "Queso fundido (fonduta)",
+        "en": "Queso fundido (melted cheese)",
+        "de": "Queso fundido (Käsefondue)",
+        "fr": "Queso fundido (fondue de fromage)",
+        "es": "Queso fundido"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "mix di formaggi selezionati della casa, tortillas chips, paprika dolce",
+        "en": "house selection of mixed cheeses, tortilla chips, sweet paprika",
+        "de": "Mischung ausgewählter Käsesorten des Hauses, Tortilla-Chips, edelsüßer Paprika",
+        "fr": "mélange de fromages sélectionnés par la maison, chips de tortilla, paprika doux",
+        "es": "mezcla de quesos seleccionados de la casa, totopos (chips de tortilla), pimentón dulce"
+      },
+      "priceEUR": 10,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "QUESO FUNDIDO (FONDUTA) mix di formaggi selezionati della casa, tortillas chips, paprika dolce",
+      "legacyEnglishPdfPriceEUR": 10,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "guacamole",
+      "category": "antojitos",
+      "name": {
+        "it": "Guacamole",
+        "en": "Guacamole",
+        "de": "Guacamole",
+        "fr": "Guacamole",
+        "es": "Guacamole"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "avocado fresco, cipollina fresca, coriandolo in polvere o fresco, succo di limone/lime, olio di semi di girasole, jalapeño fresco, tortillas chips, paprika dolce",
+        "en": "fresh avocado, fresh chives, fresh or ground coriander (cilantro), lemon/lime juice, sunflower oil, fresh jalapeño, tortilla chips, sweet paprika",
+        "de": "frische Avocado, frischer Schnittlauch, Koriander, frisch oder gemahlen, Zitronen-/Limettensaft, Sonnenblumenöl, frische Jalapeño, Tortilla-Chips, edelsüßer Paprika",
+        "fr": "avocat frais, ciboulette fraîche, coriandre fraîche ou en poudre, jus de citron/citron vert, huile de tournesol, jalapeño frais, chips de tortilla, paprika doux",
+        "es": "aguacate fresco, cebollino fresco, cilantro fresco o en polvo, zumo de limón/lima, aceite de girasol, jalapeño fresco, totopos (chips de tortilla), pimentón dulce"
+      },
+      "priceEUR": 10,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "GUACAMOLE avocado fresco, cipollina fresca, coriandolo in polvere o fresco, succo di limone/lime, olio di semi di girasole, jalapeño fresco, tortillas chips, paprika dolce",
+      "legacyEnglishPdfPriceEUR": 10,
+      "reviewNotes": [
+        {
+          "term": "fresh_chives",
+          "note": "'cipollina' could also mean spring onion; 'chives' follows the restaurant's own English menu."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "jalapeno-ripieno",
+      "category": "antojitos",
+      "name": {
+        "it": "Jalapeño ripieno",
+        "en": "Stuffed jalapeño",
+        "de": "Gefüllte Jalapeño",
+        "fr": "Jalapeño farci",
+        "es": "Jalapeño relleno"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 3,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": "each_min3",
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": true,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "JALAPEÑO RIPIENO* min. 3 €3.00 cad.",
+      "legacyEnglishPdfPriceEUR": 2,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "tartare",
+      "category": "antojitos",
+      "name": {
+        "it": "Tartare di carne scelta",
+        "en": "Selected meat tartare",
+        "de": "Tatar vom ausgewählten Fleisch",
+        "fr": "Tartare de viande sélectionnée",
+        "es": "Tartar de carne seleccionada"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "carne cruda selezionata dallo Chef, condita ad hoc con cipolla fresca, olio affumicato naturalmente, maionese al chipotle, tortillas chips",
+        "en": "raw meat selected by the Chef, dressed to order with fresh onion, naturally smoked oil, chipotle mayonnaise, tortilla chips",
+        "de": "rohes, vom Chef ausgewähltes Fleisch, individuell angemacht mit frischer Zwiebel, natürlich geräuchertem Öl, Chipotle-Mayonnaise, Tortilla-Chips",
+        "fr": "viande crue sélectionnée par le Chef, assaisonnée à la minute avec oignon frais, huile naturellement fumée, mayonnaise au chipotle, chips de tortilla",
+        "es": "carne cruda seleccionada por el Chef, aliñada al momento con cebolla fresca, aceite ahumado de forma natural, mayonesa de chipotle, totopos"
+      },
+      "priceEUR": 13,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "TARTARE DI CARNE SCELTA carne cruda selezionata dallo Chef, condita ad hoc con cipolla fresca, olio affumicato naturalmente, maionese al chipotle, tortillas chips.",
+      "legacyEnglishPdfPriceEUR": 13,
+      "reviewNotes": [
+        {
+          "term": "tartare_desc",
+          "note": "'condita ad hoc' rendered as 'dressed to order'."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "patatine",
+      "category": "antojitos",
+      "name": {
+        "it": "Patatine fritte",
+        "en": "French fries",
+        "de": "Pommes frites",
+        "fr": "Frites",
+        "es": "Patatas fritas"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 5,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": true,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "PATATINE FRITTE* €5.00",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "nachos-veg",
+      "category": "nachos",
+      "name": {
+        "it": "Veg.",
+        "en": "Veggie",
+        "de": "Vegetarisch",
+        "fr": "Végétariens",
+        "es": "Vegetarianos"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "tortillas chips, formaggio, salsa rustica della casa (la base di pomodoro fresco, peperoncino e/o chile fresco importato, cipolla, aglio, olio di semi), cream, paprika dolce, avocado, jalapeño pickle",
+        "en": "tortilla chips, cheese, rustic house sauce (fresh tomato base, chilli pepper and/or fresh imported chiles, onion, garlic, seed oil), cream, sweet paprika, avocado, pickled jalapeños",
+        "de": "Tortilla-Chips, Käse, rustikale Haussauce (Basis aus frischen Tomaten, Peperoncino und/oder frischen importierten Chilis, Zwiebel, Knoblauch, Pflanzenöl), Creme, edelsüßer Paprika, Avocado, eingelegte Jalapeños",
+        "fr": "chips de tortilla, fromage, sauce rustique maison (base de tomate fraîche, piment et/ou chiles frais importés, oignon, ail, huile végétale), crème, paprika doux, avocat, jalapeños au vinaigre",
+        "es": "totopos (chips de tortilla), queso, salsa rústica de la casa (base de tomate fresco, guindilla y/o chiles frescos importados, cebolla, ajo, aceite de semillas), crema, pimentón dulce, aguacate, jalapeños encurtidos"
+      },
+      "priceEUR": 12,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [
+        "veg-name"
+      ],
+      "note": null,
+      "sourceTextIt": "NACHOS VEG. tortillas chips, formaggio, salsa rustica della casa (la base di pomodoro fresco, peperoncino e/o chile fresco importato, cipolla, aglio, olio di semi), cream, paprika dolce, avocado, jalapeño pickle.",
+      "legacyEnglishPdfPriceEUR": 8,
+      "reviewNotes": [
+        {
+          "term": "cream",
+          "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "nachos-chilli",
+      "category": "nachos",
+      "name": {
+        "it": "Chilli",
+        "en": "Chilli",
+        "de": "Chili",
+        "fr": "Chili",
+        "es": "Chili"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "carne trita mista insaporita con spezie importate, fagioli e cipolla",
+        "en": "mixed minced meat seasoned with imported spices, beans and onion",
+        "de": "gemischtes Hackfleisch mit importierten Gewürzen, Bohnen und Zwiebeln",
+        "fr": "viande hachée mixte relevée d'épices importées, haricots et oignon",
+        "es": "carne picada mixta sazonada con especias importadas, frijoles y cebolla"
+      },
+      "priceEUR": 14,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "NACHOS CHILLI carne trita mista insaporita con spezie importate, fagioli e cipolla",
+      "legacyEnglishPdfPriceEUR": 10,
+      "reviewNotes": [
+        {
+          "term": "n_chilli",
+          "note": "On this menu 'Chilli' = spiced minced meat with beans (chili con carne style), not a single pepper."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "nachos-pork",
+      "category": "nachos",
+      "name": {
+        "it": "Pork",
+        "en": "Pulled pork",
+        "de": "Pulled Pork",
+        "fr": "Porc effiloché",
+        "es": "Cerdo deshebrado"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "pulled pork",
+        "en": "pulled pork",
+        "de": "Pulled Pork",
+        "fr": "porc effiloché (pulled pork)",
+        "es": "cerdo deshebrado (pulled pork)"
+      },
+      "priceEUR": 14,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "NACHOS PORK Pulled pork",
+      "legacyEnglishPdfPriceEUR": 11,
+      "reviewNotes": [
+        {
+          "term": "n_pork",
+          "note": "Menu uses the English word 'Pork' for pulled-pork variants; translated by meaning."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "nachos-manzo",
+      "category": "nachos",
+      "name": {
+        "it": "Manzo",
+        "en": "Beef",
+        "de": "Rind",
+        "fr": "Bœuf",
+        "es": "Ternera"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "carne scelta cotta sotto vuoto per mantenere intatto il sapore e renderla più morbida al masticarla",
+        "en": "selected meat cooked sous-vide to keep its flavour intact and make it more tender",
+        "de": "ausgewähltes Fleisch, sous-vide gegart, damit der Geschmack erhalten bleibt und es zarter wird",
+        "fr": "viande sélectionnée cuite sous vide pour préserver sa saveur et la rendre plus tendre",
+        "es": "carne seleccionada cocinada al vacío para conservar su sabor y hacerla más tierna"
+      },
+      "priceEUR": 16,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "NACHOS MANZO carne scelta cotta sotto vuoto per mantenere intatto il sapore e renderla piu' morbida al masticarla",
+      "legacyEnglishPdfPriceEUR": 13,
+      "reviewNotes": [
+        {
+          "term": "n_manzo",
+          "note": "es: 'Ternera' (Spain) chosen over Mexican 'res' for European readers."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "nachos-pollo",
+      "category": "nachos",
+      "name": {
+        "it": "Pollo",
+        "en": "Chicken",
+        "de": "Hähnchen",
+        "fr": "Poulet",
+        "es": "Pollo"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "pollo in fajitas (straccetti) marinato e saltato in padella",
+        "en": "chicken in fajita strips, marinated and pan-sautéed",
+        "de": "Hähnchen in Fajita-Streifen, mariniert und in der Pfanne gebraten",
+        "fr": "poulet en lanières façon fajitas, mariné et sauté à la poêle",
+        "es": "pollo en tiras estilo fajitas, marinado y salteado en sartén"
+      },
+      "priceEUR": 14,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "NACHOS POLLO pollo in Fajitas (straccetti) marinato e saltato in padella.",
+      "legacyEnglishPdfPriceEUR": 10,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "nachos-al-pastor",
+      "category": "nachos",
+      "name": {
+        "it": "Al pastor",
+        "en": "Al pastor",
+        "de": "Al pastor",
+        "fr": "Al pastor",
+        "es": "Al pastor"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "suino in stile Città del Messico con una marinatura leggermente piccante e ananas",
+        "en": "Mexico City–style pork in a mildly spicy marinade, with pineapple",
+        "de": "Schweinefleisch nach Art von Mexiko-Stadt in leicht scharfer Marinade, mit Ananas",
+        "fr": "porc façon Mexico, mariné et légèrement relevé, avec ananas",
+        "es": "cerdo al estilo de Ciudad de México con un adobo ligeramente picante y piña"
+      },
+      "priceEUR": 16,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "NACHOS AL PASTOR suino in stile Citta' del Messico con una marinatura leggermente piccante e ananas.",
+      "legacyEnglishPdfPriceEUR": 13,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "tacos-vegetariano",
+      "category": "tacos",
+      "name": {
+        "it": "Vegetariano",
+        "en": "Vegetarian",
+        "de": "Vegetarisch",
+        "fr": "Végétarien",
+        "es": "Vegetariano"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "ortaggi* grigliati, formaggio a pasta filata",
+        "en": "grilled vegetables*, stretched-curd cheese",
+        "de": "gegrilltes Gemüse*, Filata-Käse (Brühkäse)",
+        "fr": "légumes* grillés, fromage à pâte filée",
+        "es": "verduras* a la parrilla, queso de pasta hilada"
+      },
+      "priceEUR": 10,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": true,
+      "tags": [
+        "veg-name"
+      ],
+      "note": null,
+      "sourceTextIt": "VEGETARIANO Ortaggi* grigliati, formaggio a pasta filata",
+      "legacyEnglishPdfPriceEUR": 8,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "tacos-pollo",
+      "category": "tacos",
+      "name": {
+        "it": "Pollo",
+        "en": "Chicken",
+        "de": "Hähnchen",
+        "fr": "Poulet",
+        "es": "Pollo"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "pollo marinato e saltato in padella",
+        "en": "marinated chicken, pan-sautéed",
+        "de": "mariniertes Hähnchen, in der Pfanne gebraten",
+        "fr": "poulet mariné, sauté à la poêle",
+        "es": "pollo marinado y salteado en sartén"
+      },
+      "priceEUR": 10,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "POLLO Pollo marinato e saltato in padella",
+      "legacyEnglishPdfPriceEUR": 8,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "tacos-chilli",
+      "category": "tacos",
+      "name": {
+        "it": "Chilli",
+        "en": "Chilli",
+        "de": "Chili",
+        "fr": "Chili",
+        "es": "Chili"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 10,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "CHILLI €10.00 (no description printed)",
+      "legacyEnglishPdfPriceEUR": 8,
+      "reviewNotes": [
+        {
+          "term": "n_chilli",
+          "note": "On this menu 'Chilli' = spiced minced meat with beans (chili con carne style), not a single pepper."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "tacos-salsiccia",
+      "category": "tacos",
+      "name": {
+        "it": "Salsiccia",
+        "en": "Sausage",
+        "de": "Wurst",
+        "fr": "Saucisse",
+        "es": "Salchicha"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "salsiccia in stile \"chorizo\", insaporita con spezie importate e dal tocco leggermente piccante",
+        "en": "\"chorizo\"-style sausage seasoned with imported spices, mildly spicy",
+        "de": "Wurst nach \"Chorizo\"-Art mit importierten Gewürzen, leicht scharf",
+        "fr": "saucisse façon « chorizo », relevée d'épices importées, légèrement piquante",
+        "es": "salchicha estilo \"chorizo\", sazonada con especias importadas y ligeramente picante"
+      },
+      "priceEUR": 10,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "SALSICCIA Salsiccia in stile \"chorizo\", quindi insaporita con spezie importate e dal tocco leggermente piccante",
+      "legacyEnglishPdfPriceEUR": 8,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "tacos-suino",
+      "category": "tacos",
+      "name": {
+        "it": "Suino",
+        "en": "Pork",
+        "de": "Schwein",
+        "fr": "Porc",
+        "es": "Cerdo"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "pulled pork",
+        "en": "pulled pork",
+        "de": "Pulled Pork",
+        "fr": "porc effiloché (pulled pork)",
+        "es": "cerdo deshebrado (pulled pork)"
+      },
+      "priceEUR": 10,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "SUINO Pulled pork",
+      "legacyEnglishPdfPriceEUR": 8,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "tacos-bistecca",
+      "category": "tacos",
+      "name": {
+        "it": "Bistecca",
+        "en": "Steak",
+        "de": "Steak",
+        "fr": "Steak",
+        "es": "Bistec"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "carne selezionata, cotta a bassa temperatura",
+        "en": "selected meat, slow-cooked at low temperature",
+        "de": "ausgewähltes Fleisch, bei niedriger Temperatur gegart",
+        "fr": "viande sélectionnée, cuite à basse température",
+        "es": "carne seleccionada, cocinada a baja temperatura"
+      },
+      "priceEUR": 12,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "BISTECCA Carne selezionata, cotta a bassa temperatura",
+      "legacyEnglishPdfPriceEUR": 10,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "tacos-campechano",
+      "category": "tacos",
+      "name": {
+        "it": "Campechano",
+        "en": "Campechano",
+        "de": "Campechano",
+        "fr": "Campechano",
+        "es": "Campechano"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "pollo e carne",
+        "en": "chicken and meat",
+        "de": "Hähnchen und Fleisch",
+        "fr": "poulet et viande",
+        "es": "pollo y carne"
+      },
+      "priceEUR": 12,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "CAMPECHANO Pollo e carne",
+      "legacyEnglishPdfPriceEUR": 10,
+      "reviewNotes": [
+        {
+          "term": "chicken_and_meat",
+          "note": "Older English menu: 'chicken and steak'."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "tacos-al-pastor",
+      "category": "tacos",
+      "name": {
+        "it": "Al pastor",
+        "en": "Al pastor",
+        "de": "Al pastor",
+        "fr": "Al pastor",
+        "es": "Al pastor"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "suino in stile Città del Messico con una marinatura leggermente piccante e ananas",
+        "en": "Mexico City–style pork in a mildly spicy marinade, with pineapple",
+        "de": "Schweinefleisch nach Art von Mexiko-Stadt in leicht scharfer Marinade, mit Ananas",
+        "fr": "porc façon Mexico, mariné et légèrement relevé, avec ananas",
+        "es": "cerdo al estilo de Ciudad de México con un adobo ligeramente picante y piña"
+      },
+      "priceEUR": 12,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "AL PASTOR Suino in stile Citta' del Messico con una marinatura leggermente piccante e ananas",
+      "legacyEnglishPdfPriceEUR": 11,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "tacos-gamberi",
+      "category": "tacos",
+      "name": {
+        "it": "Gamberi",
+        "en": "Shrimp",
+        "de": "Garnelen",
+        "fr": "Crevettes",
+        "es": "Gambas"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 14,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": true,
+      "tags": [
+        "seafood"
+      ],
+      "note": null,
+      "sourceTextIt": "GAMBERI* €14",
+      "legacyEnglishPdfPriceEUR": 12,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "tacos-gamberi-pastor",
+      "category": "tacos",
+      "name": {
+        "it": "Gamberi al pastor",
+        "en": "Shrimp al pastor",
+        "de": "Garnelen al pastor",
+        "fr": "Crevettes al pastor",
+        "es": "Gambas al pastor"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 16,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": true,
+      "tags": [
+        "seafood"
+      ],
+      "note": null,
+      "sourceTextIt": "GAMBERI AL PASTOR* €16",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "tacos-polpo",
+      "category": "tacos",
+      "name": {
+        "it": "Polpo",
+        "en": "Octopus",
+        "de": "Oktopus",
+        "fr": "Poulpe",
+        "es": "Pulpo"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 14,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": true,
+      "tags": [
+        "seafood"
+      ],
+      "note": null,
+      "sourceTextIt": "POLPO* €14",
+      "legacyEnglishPdfPriceEUR": 12,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "tacos-polpo-pastor",
+      "category": "tacos",
+      "name": {
+        "it": "Polpo al pastor",
+        "en": "Octopus al pastor",
+        "de": "Oktopus al pastor",
+        "fr": "Poulpe al pastor",
+        "es": "Pulpo al pastor"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 16,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": true,
+      "tags": [
+        "seafood"
+      ],
+      "note": null,
+      "sourceTextIt": "POLPO AL PASTRE* €16 [sic]",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [
+        {
+          "term": "n_polpo_pastor",
+          "note": "Printed menu reads 'POLPO AL PASTRE' — treated as a typo of 'al pastor'. Owner to confirm."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "q-sincronizada",
+      "category": "quesadillas",
+      "name": {
+        "it": "Sincronizada",
+        "en": "Sincronizada",
+        "de": "Sincronizada",
+        "fr": "Sincronizada",
+        "es": "Sincronizada"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "tortilla ripiena di formaggio filante, prosciutto cotto, insalata verde, cream, paprika dolce",
+        "en": "tortilla filled with melting cheese, cooked ham, green salad, cream, sweet paprika",
+        "de": "Tortilla gefüllt mit schmelzendem Käse, Kochschinken, grüner Salat, Creme, edelsüßer Paprika",
+        "fr": "tortilla garnie de fromage fondant, jambon cuit, salade verte, crème, paprika doux",
+        "es": "tortilla rellena de queso fundente, jamón cocido, ensalada verde, crema, pimentón dulce"
+      },
+      "priceEUR": 10,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "SINCRONIZADA tortilla ripiena di formaggio filante, prosciutto cotto, insalata verde cream e paprika dolce",
+      "legacyEnglishPdfPriceEUR": 8,
+      "reviewNotes": [
+        {
+          "term": "cream",
+          "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "q-pollo",
+      "category": "quesadillas",
+      "name": {
+        "it": "Pollo",
+        "en": "Chicken",
+        "de": "Hähnchen",
+        "fr": "Poulet",
+        "es": "Pollo"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "tortilla ripiena di formaggio filante, straccetti di pollo marinato, insalata verde, cream, paprika dolce",
+        "en": "tortilla filled with melting cheese, marinated chicken strips, green salad, cream, sweet paprika",
+        "de": "Tortilla gefüllt mit schmelzendem Käse, marinierte Hähnchenstreifen, grüner Salat, Creme, edelsüßer Paprika",
+        "fr": "tortilla garnie de fromage fondant, lanières de poulet mariné, salade verte, crème, paprika doux",
+        "es": "tortilla rellena de queso fundente, tiras de pollo marinado, ensalada verde, crema, pimentón dulce"
+      },
+      "priceEUR": 14,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "POLLO tortilla ripiena di formaggio filante, straccetti di pollo marinato, insalata verde, cream paprika dolce",
+      "legacyEnglishPdfPriceEUR": 8.5,
+      "reviewNotes": [
+        {
+          "term": "cream",
+          "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "q-vegetariana",
+      "category": "quesadillas",
+      "name": {
+        "it": "Vegetariana",
+        "en": "Vegetarian",
+        "de": "Vegetarisch",
+        "fr": "Végétarienne",
+        "es": "Vegetariana"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "tortilla ripiena di formaggio filante, ortaggi* grigliati ricoperti da un lenzuolo di provola affumicata, insalata verde, cream, paprika dolce",
+        "en": "tortilla filled with melting cheese, grilled vegetables* under a blanket of smoked provola cheese, green salad, cream, sweet paprika",
+        "de": "Tortilla gefüllt mit schmelzendem Käse, gegrilltes Gemüse* unter einer Decke aus geräuchertem Provola-Käse, grüner Salat, Creme, edelsüßer Paprika",
+        "fr": "tortilla garnie de fromage fondant, légumes* grillés nappés d'une couche de provola fumée, salade verte, crème, paprika doux",
+        "es": "tortilla rellena de queso fundente, verduras* a la parrilla cubiertas con una lámina de provola ahumada, ensalada verde, crema, pimentón dulce"
+      },
+      "priceEUR": 14,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": true,
+      "tags": [
+        "veg-name"
+      ],
+      "note": null,
+      "sourceTextIt": "VEGETARIANA tortilla ripiena di formaggio filante con ortaggi* grigliati e ricoperti da un lenzuolo di provola affumicata, insalata verde cream, paprika dolce.",
+      "legacyEnglishPdfPriceEUR": 8.5,
+      "reviewNotes": [
+        {
+          "term": "cream",
+          "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "q-patate-salsiccia",
+      "category": "quesadillas",
+      "name": {
+        "it": "Patate e salsiccia",
+        "en": "Potatoes & sausage",
+        "de": "Kartoffeln & Wurst",
+        "fr": "Pommes de terre & saucisse",
+        "es": "Patatas y salchicha"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "tortilla ripiena di formaggio filante, patate, chorizo (salsiccia speziata), insalata verde, cream, paprika dolce",
+        "en": "tortilla filled with melting cheese, potatoes, chorizo (spiced sausage), green salad, cream, sweet paprika",
+        "de": "Tortilla gefüllt mit schmelzendem Käse, Kartoffeln, Chorizo (gewürzte Wurst), grüner Salat, Creme, edelsüßer Paprika",
+        "fr": "tortilla garnie de fromage fondant, pommes de terre, chorizo (saucisse épicée), salade verte, crème, paprika doux",
+        "es": "tortilla rellena de queso fundente, patatas, chorizo (salchicha especiada), ensalada verde, crema, pimentón dulce"
+      },
+      "priceEUR": 14,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "PATATE E SALSICCIA tortilla ripiena di formaggio filante, patate , chorizo (salsiccia speziata), insalata verde, cream, paprika dolce",
+      "legacyEnglishPdfPriceEUR": 9.5,
+      "reviewNotes": [
+        {
+          "term": "cream",
+          "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "q-manzo-pistacchio",
+      "category": "quesadillas",
+      "name": {
+        "it": "Manzo e pistacchio",
+        "en": "Beef & pistachio",
+        "de": "Rind & Pistazie",
+        "fr": "Bœuf & pistache",
+        "es": "Ternera y pistacho"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "tortilla ripiena di formaggio filante, carne scelta, pesto al pistacchio, cream, farina di pistacchio",
+        "en": "tortilla filled with melting cheese, selected meat, pistachio pesto, cream, pistachio flour",
+        "de": "Tortilla gefüllt mit schmelzendem Käse, ausgewähltes Fleisch, Pistazienpesto, Creme, Pistazienmehl",
+        "fr": "tortilla garnie de fromage fondant, viande sélectionnée, pesto de pistache, crème, poudre de pistache",
+        "es": "tortilla rellena de queso fundente, carne seleccionada, pesto de pistacho, crema, harina de pistacho"
+      },
+      "priceEUR": 15,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": {
+        "it": "In Messico il pistacchio ce l'hanno, ma non hanno ancora capito come utilizzarlo.",
+        "en": "They do have pistachios in Mexico — they just haven't worked out how to use them yet.",
+        "de": "Pistazien gibt es in Mexiko auch – man hat dort nur noch nicht herausgefunden, wie man sie verwendet.",
+        "fr": "Au Mexique, ils ont des pistaches… mais n'ont pas encore compris comment les utiliser.",
+        "es": "En México tienen pistacho, pero todavía no han descubierto cómo usarlo."
+      },
+      "sourceTextIt": "MANZO E PISTACCHIO tortilla ripiena di formaggio filante, carne scelta, pesto al pistacchio, cream, farina di pistacchio (In Messico il pistacchio ce l'hanno, ma non hanno ancora capito come utilizzarlo).",
+      "legacyEnglishPdfPriceEUR": 12.5,
+      "reviewNotes": [
+        {
+          "term": "cream",
+          "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "q-gamberi",
+      "category": "quesadillas",
+      "name": {
+        "it": "Gamberi",
+        "en": "Shrimp",
+        "de": "Garnelen",
+        "fr": "Crevettes",
+        "es": "Gambas"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "tortilla ripiena di formaggio filante, gamberi* saltati in padella, insalata verde, cream, paprika dolce",
+        "en": "tortilla filled with melting cheese, pan-sautéed shrimp*, green salad, cream, sweet paprika",
+        "de": "Tortilla gefüllt mit schmelzendem Käse, in der Pfanne gebratene Garnelen*, grüner Salat, Creme, edelsüßer Paprika",
+        "fr": "tortilla garnie de fromage fondant, crevettes* sautées à la poêle, salade verte, crème, paprika doux",
+        "es": "tortilla rellena de queso fundente, gambas* salteadas en sartén, ensalada verde, crema, pimentón dulce"
+      },
+      "priceEUR": 16,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": true,
+      "tags": [
+        "seafood"
+      ],
+      "note": null,
+      "sourceTextIt": "GAMBERI tortilla ripiena di formaggio filante, gamberi* saltati in padella, insalata verde, cream, paprika dolce",
+      "legacyEnglishPdfPriceEUR": 14.5,
+      "reviewNotes": [
+        {
+          "term": "cream",
+          "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "q-polpo",
+      "category": "quesadillas",
+      "name": {
+        "it": "Polpo",
+        "en": "Octopus",
+        "de": "Oktopus",
+        "fr": "Poulpe",
+        "es": "Pulpo"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "tortilla ripiena di formaggio filante, polpo* e/o totano* scottato e saltato in padella, insalata verde, cream, paprika dolce",
+        "en": "tortilla filled with melting cheese, octopus* and/or flying squid*, seared and pan-sautéed, green salad, cream, sweet paprika",
+        "de": "Tortilla gefüllt mit schmelzendem Käse, Oktopus* und/oder Kalmar*, scharf angebraten und in der Pfanne geschwenkt, grüner Salat, Creme, edelsüßer Paprika",
+        "fr": "tortilla garnie de fromage fondant, poulpe* et/ou encornet*, saisi et sauté à la poêle, salade verte, crème, paprika doux",
+        "es": "tortilla rellena de queso fundente, pulpo* y/o pota*, marcado y salteado en sartén, ensalada verde, crema, pimentón dulce"
+      },
+      "priceEUR": 16,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": true,
+      "tags": [
+        "seafood"
+      ],
+      "note": null,
+      "sourceTextIt": "POLPO tortilla ripiena di formaggio filante, polpo* e/o totano* scottato e saltato in padella, insalata verde, cream, paprika dolce",
+      "legacyEnglishPdfPriceEUR": 14.5,
+      "reviewNotes": [
+        {
+          "term": "octopus_seared",
+          "note": "'totano' = European flying squid (Todarodes); de 'Kalmar' and es 'pota' are the closest common market names."
+        },
+        {
+          "term": "cream",
+          "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "b-vegetariana",
+      "category": "burritos",
+      "name": {
+        "it": "Vegetariana",
+        "en": "Vegetarian",
+        "de": "Vegetarisch",
+        "fr": "Végétarienne",
+        "es": "Vegetariana"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "tortilla ripiena di formaggio filante, ortaggi* grigliati ricoperti da un lenzuolo di provola affumicata, insalata verde, fagioli, riso, cream",
+        "en": "tortilla filled with melting cheese, grilled vegetables* under a blanket of smoked provola cheese, green salad, beans, rice, cream",
+        "de": "Tortilla gefüllt mit schmelzendem Käse, gegrilltes Gemüse* unter einer Decke aus geräuchertem Provola-Käse, grüner Salat, Bohnen, Reis, Creme",
+        "fr": "tortilla garnie de fromage fondant, légumes* grillés nappés d'une couche de provola fumée, salade verte, haricots, riz, crème",
+        "es": "tortilla rellena de queso fundente, verduras* a la parrilla cubiertas con una lámina de provola ahumada, ensalada verde, frijoles, arroz, crema"
+      },
+      "priceEUR": 14,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": true,
+      "tags": [
+        "veg-name"
+      ],
+      "note": null,
+      "sourceTextIt": "VEGETARIANA tortilla ripiena di formaggio filante con ortaggi* grigliati e ricoperti da un lenzuolo di provola affumicata, insalata verde fagioli, riso, cream.",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [
+        {
+          "term": "cream",
+          "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "b-chilli",
+      "category": "burritos",
+      "name": {
+        "it": "Chilli",
+        "en": "Chilli",
+        "de": "Chili",
+        "fr": "Chili",
+        "es": "Chili"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "tortilla ripiena di carne (macinato misto di suino e manzo, fagioli, cipolla, olio di semi, spezie), formaggio filante, salsa della casa, insalata verde, avocado, cream",
+        "en": "tortilla filled with meat (mixed minced pork and beef, beans, onion, seed oil, spices), melting cheese, house sauce, green salad, avocado, cream",
+        "de": "Tortilla gefüllt mit Fleisch (gemischtes Hack von Schwein und Rind, Bohnen, Zwiebel, Pflanzenöl, Gewürze), schmelzender Käse, Haussauce, grüner Salat, Avocado, Creme",
+        "fr": "tortilla garnie de viande (haché mixte porc et bœuf, haricots, oignon, huile végétale, épices), fromage fondant, sauce maison, salade verte, avocat, crème",
+        "es": "tortilla rellena de carne (picada mixta de cerdo y ternera, frijoles, cebolla, aceite de semillas, especias), queso fundente, salsa de la casa, ensalada verde, aguacate, crema"
+      },
+      "priceEUR": 14,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "CHILLI tortilla ripiena di carne (macinato misto di suino e manzo, fagioli, cipolla, olio di semi, spezie), formaggio filante, salsa della casa, insalata verde, avocado, cream.",
+      "legacyEnglishPdfPriceEUR": 12,
+      "reviewNotes": [
+        {
+          "term": "n_chilli",
+          "note": "On this menu 'Chilli' = spiced minced meat with beans (chili con carne style), not a single pepper."
+        },
+        {
+          "term": "cream",
+          "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "b-pollo",
+      "category": "burritos",
+      "name": {
+        "it": "Pollo",
+        "en": "Chicken",
+        "de": "Hähnchen",
+        "fr": "Poulet",
+        "es": "Pollo"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "tortilla ripiena di straccetti di pollo marinato, fagioli, cipolla, salsa della casa, insalata verde, formaggio filante, avocado, cream",
+        "en": "tortilla filled with marinated chicken strips, beans, onion, house sauce, green salad, melting cheese, avocado, cream",
+        "de": "Tortilla gefüllt mit marinierten Hähnchenstreifen, Bohnen, Zwiebel, Haussauce, grüner Salat, schmelzender Käse, Avocado, Creme",
+        "fr": "tortilla garnie de lanières de poulet mariné, haricots, oignon, sauce maison, salade verte, fromage fondant, avocat, crème",
+        "es": "tortilla rellena de tiras de pollo marinado, frijoles, cebolla, salsa de la casa, ensalada verde, queso fundente, aguacate, crema"
+      },
+      "priceEUR": 14,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "POLLO tortilla ripiena di straccetti di pollo marinato, fagioli, cipolla, salsa della casa, insalata verde, formaggio filante, avocado, cream.",
+      "legacyEnglishPdfPriceEUR": 12,
+      "reviewNotes": [
+        {
+          "term": "cream",
+          "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "b-manzo",
+      "category": "burritos",
+      "name": {
+        "it": "Manzo",
+        "en": "Beef",
+        "de": "Rind",
+        "fr": "Bœuf",
+        "es": "Ternera"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "tortilla ripiena di straccetti di manzo, fagioli, cipolla, insalata verde, avocado, cream",
+        "en": "tortilla filled with beef strips, beans, onion, green salad, avocado, cream",
+        "de": "Tortilla gefüllt mit Rindfleischstreifen, Bohnen, Zwiebel, grüner Salat, Avocado, Creme",
+        "fr": "tortilla garnie de lanières de bœuf, haricots, oignon, salade verte, avocat, crème",
+        "es": "tortilla rellena de tiras de ternera, frijoles, cebolla, ensalada verde, aguacate, crema"
+      },
+      "priceEUR": 16,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "MANZO tortilla ripiena di straccetti di manzo, fagioli, cipolla, insalata verde, avocado, cream.",
+      "legacyEnglishPdfPriceEUR": 14,
+      "reviewNotes": [
+        {
+          "term": "n_manzo",
+          "note": "es: 'Ternera' (Spain) chosen over Mexican 'res' for European readers."
+        },
+        {
+          "term": "cream",
+          "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "b-pistacchio",
+      "category": "burritos",
+      "name": {
+        "it": "Pistacchio",
+        "en": "Pistachio",
+        "de": "Pistazie",
+        "fr": "Pistache",
+        "es": "Pistacho"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "tortilla ripiena di carne (macinato misto manzo e suino) insieme ad un cremoso pesto al pistacchio e granella rustica di pistacchio, insalata verde, formaggio filante, tocchetti di Philadelphia, avocado, cream, farina di pistacchio",
+        "en": "tortilla filled with meat (mixed minced beef and pork) with a creamy pistachio pesto and rustic chopped pistachios, green salad, melting cheese, pieces of Philadelphia cream cheese, avocado, cream, pistachio flour",
+        "de": "Tortilla gefüllt mit Fleisch (gemischtes Hack von Rind und Schwein) mit cremigem Pistazienpesto und grob gehackten Pistazien, grüner Salat, schmelzender Käse, Stückchen Philadelphia-Frischkäse, Avocado, Creme, Pistazienmehl",
+        "fr": "tortilla garnie de viande (haché mixte bœuf et porc) avec un pesto de pistache crémeux et des éclats de pistache, salade verte, fromage fondant, dés de Philadelphia (fromage frais), avocat, crème, poudre de pistache",
+        "es": "tortilla rellena de carne (picada mixta de ternera y cerdo) con un cremoso pesto de pistacho y pistacho troceado, ensalada verde, queso fundente, daditos de queso Philadelphia, aguacate, crema, harina de pistacho"
+      },
+      "priceEUR": 17.5,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "PISTACCHIO tortilla ripiena di carne (macinato misto manzo e suino) insieme ad un cremoso pesto al pistacchio e granella rustica di pistacchio insalata verde, formaggio filante, tocchetti di Philadelphia, avocado, cream, farina di pistacchio.",
+      "legacyEnglishPdfPriceEUR": 16,
+      "reviewNotes": [
+        {
+          "term": "cream",
+          "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "b-mixto",
+      "category": "burritos",
+      "name": {
+        "it": "Mixto",
+        "en": "Mixto",
+        "de": "Mixto",
+        "fr": "Mixto",
+        "es": "Mixto"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "tortilla ripiena di straccetti di pollo e manzo, fagioli, cipolla, riso, insalata verde, mais, avocado, cream",
+        "en": "tortilla filled with chicken and beef strips, beans, onion, rice, green salad, corn, avocado, cream",
+        "de": "Tortilla gefüllt mit Hähnchen- und Rindfleischstreifen, Bohnen, Zwiebel, Reis, grüner Salat, Mais, Avocado, Creme",
+        "fr": "tortilla garnie de lanières de poulet et de bœuf, haricots, oignon, riz, salade verte, maïs, avocat, crème",
+        "es": "tortilla rellena de tiras de pollo y ternera, frijoles, cebolla, arroz, ensalada verde, maíz, aguacate, crema"
+      },
+      "priceEUR": 16,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "MIXTO tortilla ripiena di straccetti di pollo e manzo, fagioli, cipolla, riso, insalata verde, mais, avocado, cream.",
+      "legacyEnglishPdfPriceEUR": 16,
+      "reviewNotes": [
+        {
+          "term": "cream",
+          "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "b-manzo-suino",
+      "category": "burritos",
+      "name": {
+        "it": "Manzo e suino",
+        "en": "Beef & pork",
+        "de": "Rind & Schwein",
+        "fr": "Bœuf & porc",
+        "es": "Ternera y cerdo"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "tortilla ripiena di maialino cotto al forno, straccetti di carne scelta, fagioli, riso, insalata verde, mais, avocado, cream",
+        "en": "tortilla filled with oven-roasted young pork and strips of selected meat, beans, rice, green salad, corn, avocado, cream",
+        "de": "Tortilla gefüllt mit im Ofen gegartem Spanferkel und Streifen vom ausgewählten Fleisch, Bohnen, Reis, grüner Salat, Mais, Avocado, Creme",
+        "fr": "tortilla garnie de cochon de lait rôti au four et de lanières de viande sélectionnée, haricots, riz, salade verte, maïs, avocat, crème",
+        "es": "tortilla rellena de cochinillo al horno y tiras de carne seleccionada, frijoles, arroz, ensalada verde, maíz, aguacate, crema"
+      },
+      "priceEUR": 16,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "MANZO E SUINO tortilla ripiena di maialino cotto al forno, straccetti di carne scelta fagioli, riso, insalata verde, mais, avocado, cream.",
+      "legacyEnglishPdfPriceEUR": 16,
+      "reviewNotes": [
+        {
+          "term": "tortilla_maialino",
+          "note": "'maialino' = young/suckling pig."
+        },
+        {
+          "term": "cream",
+          "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "b-chorizo",
+      "category": "burritos",
+      "name": {
+        "it": "Chorizo",
+        "en": "Chorizo",
+        "de": "Chorizo",
+        "fr": "Chorizo",
+        "es": "Chorizo"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "tortilla ripiena di salsiccia alla messicana, fagioli, insalata verde, avocado, cream",
+        "en": "tortilla filled with Mexican-style sausage, beans, green salad, avocado, cream",
+        "de": "Tortilla gefüllt mit Wurst nach mexikanischer Art, Bohnen, grüner Salat, Avocado, Creme",
+        "fr": "tortilla garnie de saucisse à la mexicaine, haricots, salade verte, avocat, crème",
+        "es": "tortilla rellena de salchicha a la mexicana, frijoles, ensalada verde, aguacate, crema"
+      },
+      "priceEUR": 16,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "CHORIZO tortilla ripiena di salsiccia alla messicana, fagioli, insalata verde, avocado, cream.",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [
+        {
+          "term": "cream",
+          "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "b-pork",
+      "category": "burritos",
+      "name": {
+        "it": "Pork",
+        "en": "Pulled pork",
+        "de": "Pulled Pork",
+        "fr": "Porc effiloché",
+        "es": "Cerdo deshebrado"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "tortilla ripiena di pulled pork, fagioli, insalata verde, avocado, cream",
+        "en": "tortilla filled with pulled pork, beans, green salad, avocado, cream",
+        "de": "Tortilla gefüllt mit Pulled Pork, Bohnen, grüner Salat, Avocado, Creme",
+        "fr": "tortilla garnie de porc effiloché, haricots, salade verte, avocat, crème",
+        "es": "tortilla rellena de cerdo deshebrado, frijoles, ensalada verde, aguacate, crema"
+      },
+      "priceEUR": 16,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "PORK tortilla ripiena di pulled pork, fagioli, insalata verde, avocado, cream.",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [
+        {
+          "term": "n_pork",
+          "note": "Menu uses the English word 'Pork' for pulled-pork variants; translated by meaning."
+        },
+        {
+          "term": "cream",
+          "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "e-pollo",
+      "category": "enchiladas",
+      "name": {
+        "it": "Pollo",
+        "en": "Chicken",
+        "de": "Hähnchen",
+        "fr": "Poulet",
+        "es": "Pollo"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "tacos ripieni di straccetti di pollo (marinati con peperoncini importati, frutti esotici e spezie), bagnati con la salsa della casa, insalatina verde, cipolla fresca in julienne, cream, habanero e/o jalapeño fresco, avocado, paprika dolce, riso bianco",
+        "en": "tacos filled with chicken strips (marinated with imported chillies, exotic fruit and spices), bathed in the house sauce, small green salad, fresh onion, julienned, cream, habanero and/or fresh jalapeño, avocado, sweet paprika, white rice",
+        "de": "Tacos gefüllt mit Hähnchenstreifen (mariniert mit importierten Chilis, exotischen Früchten und Gewürzen), mit Haussauce übergossen, kleiner grüner Salat, frische Zwiebel in feinen Streifen, Creme, Habanero und/oder frische Jalapeño, Avocado, edelsüßer Paprika, weißer Reis",
+        "fr": "tacos garnis de lanières de poulet (marinées aux piments importés, fruits exotiques et épices), nappés de sauce maison, petite salade verte, oignon frais en julienne, crème, habanero et/ou jalapeño frais, avocat, paprika doux, riz blanc",
+        "es": "tacos rellenos de tiras de pollo (marinadas con chiles importados, frutas exóticas y especias), bañados en la salsa de la casa, ensaladita verde, cebolla fresca en juliana, crema, habanero y/o jalapeño fresco, aguacate, pimentón dulce, arroz blanco"
+      },
+      "priceEUR": 15,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [
+        "spicy"
+      ],
+      "note": null,
+      "sourceTextIt": "POLLO tacos ripieni di straccetti di pollo (marinati con peperoncini importati, frutti esotici e spezie), bagnati con la salsa della casa, insalatina verde, cipolla fresca in julienne, cream, habanero e/o jalapeño fresco, avocado, paprika dolce, riso bianco.",
+      "legacyEnglishPdfPriceEUR": 13.5,
+      "reviewNotes": [
+        {
+          "term": "cream",
+          "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "e-manzo",
+      "category": "enchiladas",
+      "name": {
+        "it": "Manzo",
+        "en": "Beef",
+        "de": "Rind",
+        "fr": "Bœuf",
+        "es": "Ternera"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "tacos ripieni con straccetti di manzo (carne selezionata), bagnati con la salsa della casa, insalatina verde, cipolla fresca in julienne, cream, habanero e/o peperoncino fresco, avocado, paprika dolce, riso bianco",
+        "en": "tacos filled with beef strips (selected meat), bathed in the house sauce, small green salad, fresh onion, julienned, cream, habanero and/or fresh chilli, avocado, sweet paprika, white rice",
+        "de": "Tacos gefüllt mit Rindfleischstreifen (ausgewähltes Fleisch), mit Haussauce übergossen, kleiner grüner Salat, frische Zwiebel in feinen Streifen, Creme, Habanero und/oder frische Chili, Avocado, edelsüßer Paprika, weißer Reis",
+        "fr": "tacos garnis de lanières de bœuf (viande sélectionnée), nappés de sauce maison, petite salade verte, oignon frais en julienne, crème, habanero et/ou piment frais, avocat, paprika doux, riz blanc",
+        "es": "tacos rellenos de tiras de ternera (carne seleccionada), bañados en la salsa de la casa, ensaladita verde, cebolla fresca en juliana, crema, habanero y/o guindilla fresca, aguacate, pimentón dulce, arroz blanco"
+      },
+      "priceEUR": 16,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [
+        "spicy"
+      ],
+      "note": null,
+      "sourceTextIt": "MANZO tacos ripieni con straccetti di manzo (carne selezionata**), bagnati con la salsa della casa, insalatina verde, cipolla fresca in julienne, cream, habanero e/o peperoncino fresco, avocado, paprika dolce, riso bianco.",
+      "legacyEnglishPdfPriceEUR": 15,
+      "reviewNotes": [
+        {
+          "term": "n_manzo",
+          "note": "es: 'Ternera' (Spain) chosen over Mexican 'res' for European readers."
+        },
+        {
+          "term": "cream",
+          "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "e-pork",
+      "category": "enchiladas",
+      "name": {
+        "it": "Pork",
+        "en": "Pulled pork",
+        "de": "Pulled Pork",
+        "fr": "Porc effiloché",
+        "es": "Cerdo deshebrado"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "tacos ripieni con pulled pork, bagnati con la salsa della casa, insalatina verde, cipolla fresca in julienne, cream, habanero e/o peperoncino fresco, avocado, paprika dolce, riso bianco",
+        "en": "tacos filled with pulled pork, bathed in the house sauce, small green salad, fresh onion, julienned, cream, habanero and/or fresh chilli, avocado, sweet paprika, white rice",
+        "de": "Tacos gefüllt mit Pulled Pork, mit Haussauce übergossen, kleiner grüner Salat, frische Zwiebel in feinen Streifen, Creme, Habanero und/oder frische Chili, Avocado, edelsüßer Paprika, weißer Reis",
+        "fr": "tacos garnis de porc effiloché, nappés de sauce maison, petite salade verte, oignon frais en julienne, crème, habanero et/ou piment frais, avocat, paprika doux, riz blanc",
+        "es": "tacos rellenos de cerdo deshebrado, bañados en la salsa de la casa, ensaladita verde, cebolla fresca en juliana, crema, habanero y/o guindilla fresca, aguacate, pimentón dulce, arroz blanco"
+      },
+      "priceEUR": 15,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [
+        "spicy"
+      ],
+      "note": null,
+      "sourceTextIt": "PORK tacos ripieni con pulled pork, bagnati con la salsa della casa, insalatina verde, cipolla fresca in julienne, cream, habanero e/o peperoncino fresco, avocado, paprika dolce, riso bianco.",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [
+        {
+          "term": "n_pork",
+          "note": "Menu uses the English word 'Pork' for pulled-pork variants; translated by meaning."
+        },
+        {
+          "term": "cream",
+          "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "alambre-suino",
+      "category": "piatti-unici",
+      "name": {
+        "it": "Alambre suino",
+        "en": "Pork alambre",
+        "de": "Alambre vom Schwein",
+        "fr": "Alambre de porc",
+        "es": "Alambre de cerdo"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "pulled pork (in succo di frutti esotici, spezie e peperoncini importati), cotto al vapore, insalata verde, avocado, riso, tortillas",
+        "en": "pulled pork (in exotic fruit juice, spices and imported chillies), steam-cooked, green salad, avocado, rice, tortillas",
+        "de": "Pulled Pork (in exotischem Fruchtsaft, Gewürzen und importierten Chilis), gedämpft, grüner Salat, Avocado, Reis, Tortillas",
+        "fr": "porc effiloché (au jus de fruits exotiques, épices et piments importés), cuit à la vapeur, salade verte, avocat, riz, tortillas",
+        "es": "cerdo deshebrado (en jugo de frutas exóticas, especias y chiles importados), cocinado al vapor, ensalada verde, aguacate, arroz, tortillas"
+      },
+      "priceEUR": 16,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "ALAMBRE SUINO pulled pork (in succo di frutti esotici, spezie e peperoncini importati), cotto al vapore, insalata verde, avocado, riso, tortillas.",
+      "legacyEnglishPdfPriceEUR": 15.5,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "alambre-pollo",
+      "category": "piatti-unici",
+      "name": {
+        "it": "Alambre di pollo",
+        "en": "Chicken alambre",
+        "de": "Alambre vom Hähnchen",
+        "fr": "Alambre de poulet",
+        "es": "Alambre de pollo"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "straccetti di pollo marinati (in succo di frutti esotici, spezie e peperoncini importati), peperoni, cipolla, formaggio affumicato, insalata verde, avocado, riso, tortillas",
+        "en": "marinated chicken strips (in exotic fruit juice, spices and imported chillies), bell peppers, onion, smoked cheese, green salad, avocado, rice, tortillas",
+        "de": "marinierte Hähnchenstreifen (in exotischem Fruchtsaft, Gewürzen und importierten Chilis), Paprikaschoten, Zwiebel, Räucherkäse, grüner Salat, Avocado, Reis, Tortillas",
+        "fr": "lanières de poulet marinées (au jus de fruits exotiques, épices et piments importés), poivrons, oignon, fromage fumé, salade verte, avocat, riz, tortillas",
+        "es": "tiras de pollo marinadas (en jugo de frutas exóticas, especias y chiles importados), pimientos, cebolla, queso ahumado, ensalada verde, aguacate, arroz, tortillas"
+      },
+      "priceEUR": 16,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "ALAMBRE DI POLLO straccetti di pollo marinati (in succo di frutti esotici, spezie e peperoncini importati), peperoni, cipolla, formaggio affumicato, insalata verde, avocado, riso, tortillas.",
+      "legacyEnglishPdfPriceEUR": 15.5,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "fajitas-manzo",
+      "category": "piatti-unici",
+      "name": {
+        "it": "Fajitas di manzo",
+        "en": "Beef fajitas",
+        "de": "Rinder-Fajitas",
+        "fr": "Fajitas de bœuf",
+        "es": "Fajitas de ternera"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "straccetti di manzo, peperoni, cipolla, formaggio affumicato, insalata verde, tortillas",
+        "en": "beef strips, bell peppers, onion, smoked cheese, green salad, tortillas",
+        "de": "Rindfleischstreifen, Paprikaschoten, Zwiebel, Räucherkäse, grüner Salat, Tortillas",
+        "fr": "lanières de bœuf, poivrons, oignon, fromage fumé, salade verte, tortillas",
+        "es": "tiras de ternera, pimientos, cebolla, queso ahumado, ensalada verde, tortillas"
+      },
+      "priceEUR": 18,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "FAJITAS DI MANZO straccetti di manzo, peperoni, cipolla, formaggio affumicato, insalata verde, tortillas.",
+      "legacyEnglishPdfPriceEUR": 16,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "tagliata",
+      "category": "piatti-unici",
+      "name": {
+        "it": "Tagliata di manzo",
+        "en": "Sliced beef steak (tagliata)",
+        "de": "Tagliata vom Rind",
+        "fr": "Tagliata de bœuf",
+        "es": "Tagliata de ternera"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "bistecca di bovino, insalata verde, tortillas",
+        "en": "beef steak, green salad, tortillas",
+        "de": "Rindersteak, grüner Salat, Tortillas",
+        "fr": "steak de bœuf, salade verte, tortillas",
+        "es": "bistec de ternera, ensalada verde, tortillas"
+      },
+      "priceEUR": 20,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "TAGLIATA DI MANZO bistecca di bovino, insalata verde, tortillas.",
+      "legacyEnglishPdfPriceEUR": 16,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "polpo-messicana",
+      "category": "piatti-unici",
+      "name": {
+        "it": "Polpo alla messicana",
+        "en": "Mexican-style octopus",
+        "de": "Oktopus nach mexikanischer Art",
+        "fr": "Poulpe à la mexicaine",
+        "es": "Pulpo a la mexicana"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "polpo* e/o totano* scottato e saltato con la salsa della casa (leggermente piccante), cipolla, salsa chimichurri, insalata verde",
+        "en": "octopus* and/or flying squid*, seared and sautéed in the house sauce (mildly spicy), onion, chimichurri sauce, green salad",
+        "de": "Oktopus* und/oder Kalmar*, angebraten und in der Haussauce geschwenkt (leicht scharf), Zwiebel, Chimichurri-Sauce, grüner Salat",
+        "fr": "poulpe* et/ou encornet*, saisi et sauté dans la sauce maison (légèrement piquante), oignon, sauce chimichurri, salade verte",
+        "es": "pulpo* y/o pota*, marcado y salteado con la salsa de la casa (ligeramente picante), cebolla, salsa chimichurri, ensalada verde"
+      },
+      "priceEUR": 22,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": true,
+      "tags": [
+        "seafood"
+      ],
+      "note": null,
+      "sourceTextIt": "POLPO ALLA MESSICANA polpo* e/o totano* scottato e saltato con la salsa della casa (leggermente piccante), cipolla, salsa chimichurri, insalata verde.",
+      "legacyEnglishPdfPriceEUR": 18,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "piatto-chilli",
+      "category": "piatti-unici",
+      "name": {
+        "it": "Piatto di chilli",
+        "en": "Chilli plate",
+        "de": "Chili-Teller",
+        "fr": "Assiette de chili",
+        "es": "Plato de chili"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "terrina con carne (macinato misto di suino e manzo, fagioli, cipolla, olio di semi, spezie), formaggio filante, salsa della casa e terrina con insalata verde, avocado, cream accompagnati da tortillas",
+        "en": "a bowl of meat (mixed minced pork and beef, beans, onion, seed oil, spices), melting cheese and house sauce, plus a bowl of green salad, avocado and cream, served with tortillas",
+        "de": "eine Schale Fleisch (gemischtes Hack von Schwein und Rind, Bohnen, Zwiebel, Pflanzenöl, Gewürze), schmelzender Käse und Haussauce, dazu eine Schale grüner Salat, Avocado und Creme, mit Tortillas",
+        "fr": "une terrine de viande (haché mixte porc et bœuf, haricots, oignon, huile végétale, épices), fromage fondant et sauce maison, et une terrine de salade verte, avocat et crème, servies avec des tortillas",
+        "es": "una cazuelita de carne (picada mixta de cerdo y ternera, frijoles, cebolla, aceite de semillas, especias), queso fundente y salsa de la casa, y otra de ensalada verde, aguacate y crema, con tortillas"
+      },
+      "priceEUR": 16,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "PIATTO DI CHILLI terrina con carne (macinato misto di suino e manzo, fagioli, cipolla, olio di semi, spezie), formaggio filante, salsa della casa e terrina con insalata verde, avocado, cream accompagnati da tortillas.",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "menu-chef",
+      "category": "menu-chef",
+      "name": {
+        "it": "Menù dello Chef",
+        "en": "Chef's menu",
+        "de": "Menü des Chefs",
+        "fr": "Menu du Chef",
+        "es": "Menú del Chef"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "Guacamole o fonduta · Tacos + nopal · Piatto principale o burritos",
+        "en": "Guacamole or queso fundido · Tacos + nopal · Main course or burritos",
+        "de": "Guacamole oder Queso fundido · Tacos + Nopal · Hauptgericht oder Burritos",
+        "fr": "Guacamole ou queso fundido · Tacos + nopal · Plat principal ou burritos",
+        "es": "Guacamole o queso fundido · Tacos + nopal · Plato principal o burritos"
+      },
+      "priceEUR": null,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": true,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "MENU DELLO CHEF: GUACAMOLE O FONDUTA / TACOS + NOPAL / PIATTO PRINCIPALE O BURRITOS (no price printed)",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "dolci-casa",
+      "category": "dolci",
+      "name": {
+        "it": "Selezione della casa",
+        "en": "House selection",
+        "de": "Auswahl des Hauses",
+        "fr": "Sélection de la maison",
+        "es": "Selección de la casa"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 6.5,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "DOLCI SELEZIONE DELLA CASA €6.50",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "sangria",
+      "category": "sangria",
+      "name": {
+        "it": "Sangria della casa",
+        "en": "House sangria",
+        "de": "Hausgemachte Sangria",
+        "fr": "Sangria maison",
+        "es": "Sangría de la casa"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": null,
+      "priceVariants": [
+        {
+          "label": {
+            "it": "Calice",
+            "en": "Glass",
+            "de": "Glas",
+            "fr": "Verre",
+            "es": "Copa"
+          },
+          "priceEUR": 5
+        },
+        {
+          "label": {
+            "it": "½ litro",
+            "en": "½ litre",
+            "de": "½ Liter",
+            "fr": "½ litre",
+            "es": "½ litro"
+          },
+          "priceEUR": 9
+        },
+        {
+          "label": {
+            "it": "1 litro",
+            "en": "1 litre",
+            "de": "1 Liter",
+            "fr": "1 litre",
+            "es": "1 litro"
+          },
+          "priceEUR": 16
+        }
+      ],
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "SANGRIA DELLA CASA CALICE € 5.00 | ½ LITRO € 9.00 | 1 LITRO € 16.00",
+      "legacyEnglishPdfPriceEUR": "4 / 7.5 / 12",
+      "reviewNotes": [
+        {
+          "term": "n_sangria",
+          "note": "'della casa' = house recipe; 'homemade' is used by the older English menu."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "margarita",
+      "category": "cocktail",
+      "name": {
+        "it": "Margarita",
+        "en": "Margarita",
+        "de": "Margarita",
+        "fr": "Margarita",
+        "es": "Margarita"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "Tequila Jose Cuervo Especial, Triple Sec, succo di lime; disponibile nei gusti classico, mango, frutto della passione, tamarindo, fragola, mandarino verde",
+        "en": "Tequila Jose Cuervo Especial, triple sec, lime juice; flavours: classic, mango, passion fruit, tamarind, strawberry, green mandarin",
+        "de": "Tequila Jose Cuervo Especial, Triple Sec, Limettensaft; Sorten: klassisch, Mango, Maracuja, Tamarinde, Erdbeere, grüne Mandarine",
+        "fr": "Tequila Jose Cuervo Especial, triple sec, jus de citron vert ; parfums : classique, mangue, fruit de la passion, tamarin, fraise, mandarine verte",
+        "es": "Tequila Jose Cuervo Especial, triple sec, zumo de lima; sabores: clásico, mango, maracuyá, tamarindo, fresa, mandarina verde"
+      },
+      "priceEUR": null,
+      "priceVariants": [
+        {
+          "label": null,
+          "priceEUR": 8
+        },
+        {
+          "label": {
+            "it": "Premium",
+            "en": "Premium",
+            "de": "Premium",
+            "fr": "Premium",
+            "es": "Premium"
+          },
+          "priceEUR": 12
+        }
+      ],
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Margarita € 8.00 / Margarita premium € 12.00 — Tequila Jose Cuervo Especial, Triple Sec, Succo di Lime; disponibile nei gusti classico, mango, frutto della passione, tamarindo, fragola, mandarino verde.",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "gin-tonic",
+      "category": "cocktail",
+      "name": {
+        "it": "Gin tonic",
+        "en": "Gin & tonic",
+        "de": "Gin Tonic",
+        "fr": "Gin tonic",
+        "es": "Gin-tonic"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": null,
+      "priceVariants": [
+        {
+          "label": null,
+          "priceEUR": 8
+        },
+        {
+          "label": {
+            "it": "Premium",
+            "en": "Premium",
+            "de": "Premium",
+            "fr": "Premium",
+            "es": "Premium"
+          },
+          "priceEUR": 12
+        }
+      ],
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Gin Tonic: € 8.00 Premium: € 12.00",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "pinky-promise",
+      "category": "cocktail",
+      "name": {
+        "it": "Pinky Promise",
+        "en": "Pinky Promise",
+        "de": "Pinky Promise",
+        "fr": "Pinky Promise",
+        "es": "Pinky Promise"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "Gin, succo di pompelmo rosa, tonica, pepe nero",
+        "en": "Gin, pink grapefruit juice, tonic, black pepper",
+        "de": "Gin, rosa Grapefruitsaft, Tonic, schwarzer Pfeffer",
+        "fr": "Gin, jus de pamplemousse rose, tonic, poivre noir",
+        "es": "Ginebra, zumo de pomelo rosa, tónica, pimienta negra"
+      },
+      "priceEUR": 10,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Pinky Promise € 10.00 Gin, Succo di Pompelmo Rosa, Tonica, Pepe Nero.",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "long-island",
+      "category": "cocktail",
+      "name": {
+        "it": "Long Island",
+        "en": "Long Island",
+        "de": "Long Island",
+        "fr": "Long Island",
+        "es": "Long Island"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "Tequila Jose Cuervo Especial, gin, vodka, Triple Sec, sciroppo di zucchero, dash bitter, Coca-Cola",
+        "en": "Tequila Jose Cuervo Especial, gin, vodka, triple sec, sugar syrup, dash of bitters, Coca-Cola",
+        "de": "Tequila Jose Cuervo Especial, Gin, Wodka, Triple Sec, Zuckersirup, Spritzer Bitter, Coca-Cola",
+        "fr": "Tequila Jose Cuervo Especial, gin, vodka, triple sec, sirop de sucre, trait d'amer, Coca-Cola",
+        "es": "Tequila Jose Cuervo Especial, ginebra, vodka, triple sec, sirope de azúcar, unas gotas de bitter, Coca-Cola"
+      },
+      "priceEUR": 10,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Long Island € 10.00",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "mezcal-negroni",
+      "category": "cocktail",
+      "name": {
+        "it": "Mezcal Negroni",
+        "en": "Mezcal Negroni",
+        "de": "Mezcal Negroni",
+        "fr": "Mezcal Negroni",
+        "es": "Mezcal Negroni"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "Campari, Martini Rosso, mezcal, cacao amaro",
+        "en": "Campari, Martini Rosso, mezcal, bitter cocoa",
+        "de": "Campari, Martini Rosso, Mezcal, Kakao",
+        "fr": "Campari, Martini Rosso, mezcal, cacao amer",
+        "es": "Campari, Martini Rosso, mezcal, cacao amargo"
+      },
+      "priceEUR": 10,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Mezcal Negroni € 10.00 Campari, Martini Rosso, Mezcal, Cacao Amaro",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "aperol-spritz",
+      "category": "cocktail",
+      "name": {
+        "it": "Aperol Spritz",
+        "en": "Aperol Spritz",
+        "de": "Aperol Spritz",
+        "fr": "Aperol Spritz",
+        "es": "Aperol Spritz"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 8,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Aperol Spritz € 8.00",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "vodka-tonic",
+      "category": "cocktail",
+      "name": {
+        "it": "Vodka Tonic",
+        "en": "Vodka Tonic",
+        "de": "Vodka Tonic",
+        "fr": "Vodka Tonic",
+        "es": "Vodka Tonic"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 8,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Vodka Tonic € 8.00",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "negroni",
+      "category": "cocktail",
+      "name": {
+        "it": "Negroni",
+        "en": "Negroni",
+        "de": "Negroni",
+        "fr": "Negroni",
+        "es": "Negroni"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "Campari, gin, Martini Rosso, fetta d'arancia",
+        "en": "Campari, gin, Martini Rosso, orange slice",
+        "de": "Campari, Gin, Martini Rosso, Orangenscheibe",
+        "fr": "Campari, gin, Martini Rosso, tranche d'orange",
+        "es": "Campari, ginebra, Martini Rosso, rodaja de naranja"
+      },
+      "priceEUR": 8,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Negroni € 8.00",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "negroni-sbagliato",
+      "category": "cocktail",
+      "name": {
+        "it": "Negroni Sbagliato",
+        "en": "Negroni Sbagliato",
+        "de": "Negroni Sbagliato",
+        "fr": "Negroni Sbagliato",
+        "es": "Negroni Sbagliato"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "Campari, Martini Rosso, vino spumoso dolce, fetta d'arancia",
+        "en": "Campari, Martini Rosso, sweet sparkling wine, orange slice",
+        "de": "Campari, Martini Rosso, süßer Schaumwein, Orangenscheibe",
+        "fr": "Campari, Martini Rosso, vin mousseux doux, tranche d'orange",
+        "es": "Campari, Martini Rosso, vino espumoso dulce, rodaja de naranja"
+      },
+      "priceEUR": 8,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Negroni Sbagliato € 8.00",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "caipiroska",
+      "category": "cocktail",
+      "name": {
+        "it": "Caipiroska",
+        "en": "Caipiroska",
+        "de": "Caipiroska",
+        "fr": "Caipiroska",
+        "es": "Caipiroska"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "Vodka, zucchero di canna, lime; disponibile nei gusti classico, mango, frutto della passione, tamarindo, fragola, mandarino verde",
+        "en": "Vodka, cane sugar, lime; flavours: classic, mango, passion fruit, tamarind, strawberry, green mandarin",
+        "de": "Wodka, Rohrzucker, Limette; Sorten: klassisch, Mango, Maracuja, Tamarinde, Erdbeere, grüne Mandarine",
+        "fr": "Vodka, sucre de canne, citron vert ; parfums : classique, mangue, fruit de la passion, tamarin, fraise, mandarine verte",
+        "es": "Vodka, azúcar de caña, lima; sabores: clásico, mango, maracuyá, tamarindo, fresa, mandarina verde"
+      },
+      "priceEUR": 10,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Caipiroska € 10.00",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "cuba-libre",
+      "category": "cocktail",
+      "name": {
+        "it": "Cuba Libre",
+        "en": "Cuba Libre",
+        "de": "Cuba Libre",
+        "fr": "Cuba Libre",
+        "es": "Cuba Libre"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "Rum scuro, Coca-Cola, dash bitter, succo di lime, fetta di lime",
+        "en": "Dark rum, Coca-Cola, dash of bitters, lime juice, lime slice",
+        "de": "Dunkler Rum, Coca-Cola, Spritzer Bitter, Limettensaft, Limettenscheibe",
+        "fr": "Rhum ambré, Coca-Cola, trait d'amer, jus de citron vert, rondelle de citron vert",
+        "es": "Ron oscuro, Coca-Cola, unas gotas de bitter, zumo de lima, rodaja de lima"
+      },
+      "priceEUR": 8,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Cuba Libre € 8.00",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "mojito",
+      "category": "cocktail",
+      "name": {
+        "it": "Mojito",
+        "en": "Mojito",
+        "de": "Mojito",
+        "fr": "Mojito",
+        "es": "Mojito"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "Rum chiaro, succo di lime, tonica, zucchero di canna, menta, dash bitter",
+        "en": "White rum, lime juice, tonic, cane sugar, mint, dash of bitters",
+        "de": "Weißer Rum, Limettensaft, Tonic, Rohrzucker, Minze, Spritzer Bitter",
+        "fr": "Rhum blanc, jus de citron vert, tonic, sucre de canne, menthe, trait d'amer",
+        "es": "Ron blanco, zumo de lima, tónica, azúcar de caña, hierbabuena, unas gotas de bitter"
+      },
+      "priceEUR": 10,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Mojito € 10.00",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "rum-coca",
+      "category": "cocktail",
+      "name": {
+        "it": "Rum & Coca",
+        "en": "Rum & Coca",
+        "de": "Rum & Coca",
+        "fr": "Rum & Coca",
+        "es": "Rum & Coca"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 8,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Rum & Coca € 8.00",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "pina-colada",
+      "category": "cocktail",
+      "name": {
+        "it": "Piña Colada",
+        "en": "Piña Colada",
+        "de": "Piña Colada",
+        "fr": "Piña Colada",
+        "es": "Piña Colada"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "Succo d'ananas, succo d'arancia, Batida de Coco, succo di lime",
+        "en": "Pineapple juice, orange juice, Batida de Coco, lime juice",
+        "de": "Ananassaft, Orangensaft, Batida de Coco, Limettensaft",
+        "fr": "Jus d'ananas, jus d'orange, Batida de Coco, jus de citron vert",
+        "es": "Zumo de piña, zumo de naranja, Batida de Coco, zumo de lima"
+      },
+      "priceEUR": 8,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Piña Colada € 8.00",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "malibu-pina",
+      "category": "cocktail",
+      "name": {
+        "it": "Malibù con piña",
+        "en": "Malibù con piña",
+        "de": "Malibù con piña",
+        "fr": "Malibù con piña",
+        "es": "Malibù con piña"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 8,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Malibù con piña € 8.00",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "daiquiri",
+      "category": "cocktail",
+      "name": {
+        "it": "Daiquiri",
+        "en": "Daiquiri",
+        "de": "Daiquiri",
+        "fr": "Daiquiri",
+        "es": "Daiquiri"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "Rum scuro, Triple Sec, succo di lime; disponibile nei gusti classico, mango, frutto della passione, tamarindo, fragola, mandarino verde",
+        "en": "Dark rum, triple sec, lime juice; flavours: classic, mango, passion fruit, tamarind, strawberry, green mandarin",
+        "de": "Dunkler Rum, Triple Sec, Limettensaft; Sorten: klassisch, Mango, Maracuja, Tamarinde, Erdbeere, grüne Mandarine",
+        "fr": "Rhum ambré, triple sec, jus de citron vert ; parfums : classique, mangue, fruit de la passion, tamarin, fraise, mandarine verte",
+        "es": "Ron oscuro, triple sec, zumo de lima; sabores: clásico, mango, maracuyá, tamarindo, fresa, mandarina verde"
+      },
+      "priceEUR": 8,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Daiquiri € 8.00",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "sunrise-mimosa",
+      "category": "cocktail",
+      "name": {
+        "it": "Tequila Sunrise Mimosa",
+        "en": "Tequila Sunrise Mimosa",
+        "de": "Tequila Sunrise Mimosa",
+        "fr": "Tequila Sunrise Mimosa",
+        "es": "Tequila Sunrise Mimosa"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "Tequila Jose Cuervo Especial, succo d'arancia, vino spumoso dolce, fetta d'arancia",
+        "en": "Tequila Jose Cuervo Especial, orange juice, sweet sparkling wine, orange slice",
+        "de": "Tequila Jose Cuervo Especial, Orangensaft, süßer Schaumwein, Orangenscheibe",
+        "fr": "Tequila Jose Cuervo Especial, jus d'orange, vin mousseux doux, tranche d'orange",
+        "es": "Tequila Jose Cuervo Especial, zumo de naranja, vino espumoso dulce, rodaja de naranja"
+      },
+      "priceEUR": 8,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Tequila Sunrise Mimosa € 8.00",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "moscow-mule",
+      "category": "cocktail",
+      "name": {
+        "it": "Moscow Mule",
+        "en": "Moscow Mule",
+        "de": "Moscow Mule",
+        "fr": "Moscow Mule",
+        "es": "Moscow Mule"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "Vodka, ginger beer, succo di lime, fetta di lime",
+        "en": "Vodka, ginger beer, lime juice, lime slice",
+        "de": "Wodka, Ginger Beer, Limettensaft, Limettenscheibe",
+        "fr": "Vodka, ginger beer, jus de citron vert, rondelle de citron vert",
+        "es": "Vodka, ginger beer, zumo de lima, rodaja de lima"
+      },
+      "priceEUR": 8,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Moscow Mule € 8.00",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "mexican-mule",
+      "category": "cocktail",
+      "name": {
+        "it": "Mexican Mule",
+        "en": "Mexican Mule",
+        "de": "Mexican Mule",
+        "fr": "Mexican Mule",
+        "es": "Mexican Mule"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "Tequila Jose Cuervo Especial, ginger beer, succo di lime",
+        "en": "Tequila Jose Cuervo Especial, ginger beer, lime juice",
+        "de": "Tequila Jose Cuervo Especial, Ginger Beer, Limettensaft",
+        "fr": "Tequila Jose Cuervo Especial, ginger beer, jus de citron vert",
+        "es": "Tequila Jose Cuervo Especial, ginger beer, zumo de lima"
+      },
+      "priceEUR": 10,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Mexican Mule € 10.00",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "siciliano-messico",
+      "category": "cocktail",
+      "name": {
+        "it": "Un Siciliano in Messico",
+        "en": "Un Siciliano in Messico",
+        "de": "Un Siciliano in Messico",
+        "fr": "Un Siciliano in Messico",
+        "es": "Un Siciliano in Messico"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "Mezcal, ginger beer, succo di lime, sciroppo di passion fruit, salsa chamoy, semi di cardamomo, vino spumoso dolce (ispirato da Martino Tomaselli)",
+        "en": "Mezcal, ginger beer, lime juice, passion fruit syrup, chamoy sauce, cardamom seeds, sweet sparkling wine (inspired by Martino Tomaselli)",
+        "de": "Mezcal, Ginger Beer, Limettensaft, Maracujasirup, Chamoy-Sauce, Kardamomsamen, süßer Schaumwein (inspiriert von Martino Tomaselli)",
+        "fr": "Mezcal, ginger beer, jus de citron vert, sirop de fruit de la passion, sauce chamoy, graines de cardamome, vin mousseux doux (inspiré par Martino Tomaselli)",
+        "es": "Mezcal, ginger beer, zumo de lima, sirope de maracuyá, salsa chamoy, semillas de cardamomo, vino espumoso dulce (inspirado por Martino Tomaselli)"
+      },
+      "priceEUR": 12,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Un Siciliano In Messico (Inspirato da Martino Tomaselli) € 12.00",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "calavera-passion",
+      "category": "cocktail",
+      "name": {
+        "it": "La Calavera Passion",
+        "en": "La Calavera Passion",
+        "de": "La Calavera Passion",
+        "fr": "La Calavera Passion",
+        "es": "La Calavera Passion"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "Passoã, Sprite",
+        "en": "Passoã, Sprite",
+        "de": "Passoã, Sprite",
+        "fr": "Passoã, Sprite",
+        "es": "Passoã, Sprite"
+      },
+      "priceEUR": 8,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "La Calavera Passion € 8.00 Passoã, Sprite",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "virgin-mojito",
+      "category": "analcolici",
+      "name": {
+        "it": "Mojito analcolico",
+        "en": "Virgin mojito",
+        "de": "Alkoholfreier Mojito",
+        "fr": "Mojito sans alcool",
+        "es": "Mojito sin alcohol"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "Sprite, lime, succo di lime, zucchero di canna, menta",
+        "en": "Sprite, lime, lime juice, cane sugar, mint",
+        "de": "Sprite, Limette, Limettensaft, Rohrzucker, Minze",
+        "fr": "Sprite, citron vert, jus de citron vert, sucre de canne, menthe",
+        "es": "Sprite, lima, zumo de lima, azúcar de caña, hierbabuena"
+      },
+      "priceEUR": 6,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "COCKTAIL \"VERGINI\" Mojito € 6.00 Sprite, Lime, Succo di Lime, Zucchero di Canna, Menta.",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [
+        {
+          "term": "n_mojito_virgin",
+          "note": "The menu lists these under 'Cocktail \"vergini\"'."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "virgin-pina",
+      "category": "analcolici",
+      "name": {
+        "it": "Piña colada \"vergine\"",
+        "en": "\"Virgin\" piña colada",
+        "de": "\"Virgin\" Piña Colada",
+        "fr": "Piña colada « virgin »",
+        "es": "Piña colada \"virgen\""
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "Succo d'ananas, succo d'arancia, Batida de Coco, succo di lime",
+        "en": "Pineapple juice, orange juice, Batida de Coco, lime juice",
+        "de": "Ananassaft, Orangensaft, Batida de Coco, Limettensaft",
+        "fr": "Jus d'ananas, jus d'orange, Batida de Coco, jus de citron vert",
+        "es": "Zumo de piña, zumo de naranja, Batida de Coco, zumo de lima"
+      },
+      "priceEUR": 6,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "COCKTAIL \"VERGINI\" Piña Colada € 6.00 Succo D'Ananas, Succo D'Arancia, Batida de Coco, Succo di Lime.",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [
+        {
+          "term": "n_pina_virgin",
+          "note": "WARNING: the printed recipe includes 'Batida de Coco', which is normally an ALCOHOLIC coconut liqueur. Do not label as alcohol-free until the owner confirms."
+        }
+      ],
+      "flags": [
+        "alcohol-uncertain"
+      ]
+    },
+    {
+      "id": "mezcal-casa",
+      "category": "mezcal-tequila",
+      "name": {
+        "it": "Mezcal · Selezione della casa",
+        "en": "Mezcal · House selection",
+        "de": "Mezcal · Hausauswahl",
+        "fr": "Mezcal · Sélection maison",
+        "es": "Mezcal · Selección de la casa"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 5,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Mezcal selezione della casa € 5.00",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "mezcal-medium",
+      "category": "mezcal-tequila",
+      "name": {
+        "it": "Mezcal Medium",
+        "en": "Mezcal Medium",
+        "de": "Mezcal Medium",
+        "fr": "Mezcal Medium",
+        "es": "Mezcal Medium"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 7.5,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Mezcal Medium € 7.50",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "mezcal-premium",
+      "category": "mezcal-tequila",
+      "name": {
+        "it": "Mezcal Premium",
+        "en": "Mezcal Premium",
+        "de": "Mezcal Premium",
+        "fr": "Mezcal Premium",
+        "es": "Mezcal Premium"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 10,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Mezcal Premium € 10.00",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "tequila-casa",
+      "category": "mezcal-tequila",
+      "name": {
+        "it": "Tequila · Selezione della casa",
+        "en": "Tequila · House selection",
+        "de": "Tequila · Hausauswahl",
+        "fr": "Tequila · Sélection maison",
+        "es": "Tequila · Selección de la casa"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 5,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Tequila selezione della casa € 5.00",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "tequila-medium",
+      "category": "mezcal-tequila",
+      "name": {
+        "it": "Tequila Medium",
+        "en": "Tequila Medium",
+        "de": "Tequila Medium",
+        "fr": "Tequila Medium",
+        "es": "Tequila Medium"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 7.5,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Tequila Medium € 7.50",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "tequila-premium",
+      "category": "mezcal-tequila",
+      "name": {
+        "it": "Tequila Premium",
+        "en": "Tequila Premium",
+        "de": "Tequila Premium",
+        "fr": "Tequila Premium",
+        "es": "Tequila Premium"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 10,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Tequila Premium € 10.00",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "corona",
+      "category": "birre",
+      "name": {
+        "it": "Corona",
+        "en": "Corona",
+        "de": "Corona",
+        "fr": "Corona",
+        "es": "Corona"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 4,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Corona: € 4.00",
+      "legacyEnglishPdfPriceEUR": 3.5,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "corona-condita",
+      "category": "birre",
+      "name": {
+        "it": "Corona condita",
+        "en": "Corona with lime & salt",
+        "de": "Corona mit Limette & Salz",
+        "fr": "Corona citron vert & sel",
+        "es": "Corona con lima y sal"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 4.5,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Corona Condita: € 4.50",
+      "legacyEnglishPdfPriceEUR": 4,
+      "reviewNotes": [
+        {
+          "term": "n_corona_condita",
+          "note": "Meaning confirmed by the older English menu: 'Corona (lime and salt)'."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "corona-michelada",
+      "category": "birre",
+      "name": {
+        "it": "Corona Michelada",
+        "en": "Corona Michelada",
+        "de": "Corona Michelada",
+        "fr": "Corona Michelada",
+        "es": "Corona Michelada"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "birra alla messicana",
+        "en": "Mexican-style beer cocktail",
+        "de": "Bier nach mexikanischer Art",
+        "fr": "bière à la mexicaine",
+        "es": "cerveza preparada a la mexicana"
+      },
+      "priceEUR": null,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": true,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Corona Michelada: birra alla messicana (no price printed)",
+      "legacyEnglishPdfPriceEUR": 4,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "heineken",
+      "category": "birre",
+      "name": {
+        "it": "Heineken 66 cl",
+        "en": "Heineken 66 cl",
+        "de": "Heineken 66 cl",
+        "fr": "Heineken 66 cl",
+        "es": "Heineken 66 cl"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 6,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Heineken 66cl: € 6.00",
+      "legacyEnglishPdfPriceEUR": 5,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "artigianali",
+      "category": "birre",
+      "name": {
+        "it": "Birre artigianali",
+        "en": "Craft beers",
+        "de": "Craft-Biere",
+        "fr": "Bières artisanales",
+        "es": "Cervezas artesanales"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 7.5,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Birre Artigianali: € 7.50",
+      "legacyEnglishPdfPriceEUR": 6.5,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "franziskaner",
+      "category": "birre",
+      "name": {
+        "it": "Franziskaner 50 cl",
+        "en": "Franziskaner 50 cl",
+        "de": "Franziskaner 50 cl",
+        "fr": "Franziskaner 50 cl",
+        "es": "Franziskaner 50 cl"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 6,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Franziskaner 50cl: € 6.00",
+      "legacyEnglishPdfPriceEUR": 5.5,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "leffe",
+      "category": "birre",
+      "name": {
+        "it": "Leffe Blonde / Ambrée / Rouge",
+        "en": "Leffe Blonde / Ambrée / Rouge",
+        "de": "Leffe Blonde / Ambrée / Rouge",
+        "fr": "Leffe Blonde / Ambrée / Rouge",
+        "es": "Leffe Blonde / Ambrée / Rouge"
+      },
+      "nameKeptOriginal": true,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 6,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Leffe Blonde/Ambrée Rouge: € 6.00",
+      "legacyEnglishPdfPriceEUR": 5.5,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "vini-casa",
+      "category": "vini",
+      "name": {
+        "it": "Selezione della casa (bottiglia)",
+        "en": "House selection (bottle)",
+        "de": "Hausauswahl (Flasche)",
+        "fr": "Sélection maison (bouteille)",
+        "es": "Selección de la casa (botella)"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "bianco, rosso · prosecco, spumante",
+        "en": "white, red · prosecco, sparkling",
+        "de": "Weiß, Rot · Prosecco, Schaumwein",
+        "fr": "blanc, rouge · prosecco, mousseux",
+        "es": "blanco, tinto · prosecco, espumoso"
+      },
+      "priceEUR": 20,
+      "priceVariants": null,
+      "priceIsMinimum": true,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "VINI selezione della casa a partire da € 20.00 BIANCO, ROSSO | PROSECCO, SPUMANTE",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [
+        {
+          "term": "n_vini_casa",
+          "note": "Menu: 'selezione della casa a partire da € 20.00' — 'bottle' inferred from context (a glass is listed separately). Owner to confirm."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "calice-vino",
+      "category": "vini",
+      "name": {
+        "it": "Calice bianco / rosso",
+        "en": "Glass of white / red",
+        "de": "Glas Weiß / Rot",
+        "fr": "Verre de blanc / rouge",
+        "es": "Copa de blanco / tinto"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 6,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Calice bianco/rosso: € 6.00",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "acqua-piccola",
+      "category": "bevande",
+      "name": {
+        "it": "Acqua naturale piccola",
+        "en": "Still water, small",
+        "de": "Stilles Wasser, klein",
+        "fr": "Eau plate, petite",
+        "es": "Agua sin gas, pequeña"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 1.5,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Acqua naturale piccola: € 1.50",
+      "legacyEnglishPdfPriceEUR": 1,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "acqua-grande",
+      "category": "bevande",
+      "name": {
+        "it": "Acqua naturale grande",
+        "en": "Still water, large",
+        "de": "Stilles Wasser, groß",
+        "fr": "Eau plate, grande",
+        "es": "Agua sin gas, grande"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 2.5,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Acqua naturale grande: € 2.50",
+      "legacyEnglishPdfPriceEUR": 2,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "frizzante-grande",
+      "category": "bevande",
+      "name": {
+        "it": "Acqua frizzante grande",
+        "en": "Sparkling water, large",
+        "de": "Mineralwasser mit Kohlensäure, groß",
+        "fr": "Eau gazeuse, grande",
+        "es": "Agua con gas, grande"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 2.5,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Acqua frizzante grande: € 2.50",
+      "legacyEnglishPdfPriceEUR": 2,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "bevanda-vetro",
+      "category": "bevande",
+      "name": {
+        "it": "Bevanda in vetro 33 cl",
+        "en": "Soft drink, glass bottle 33 cl",
+        "de": "Softdrink in der Glasflasche 33 cl",
+        "fr": "Boisson en bouteille verre 33 cl",
+        "es": "Refresco en botella de vidrio 33 cl"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 3,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Bevanda in vetro 33cl: € 3.00",
+      "legacyEnglishPdfPriceEUR": 2,
+      "reviewNotes": [
+        {
+          "term": "n_bevanda_vetro",
+          "note": "Older English menu: 'Drinks in the glass 33cl' — interpreted as soft drinks in glass bottles."
+        }
+      ],
+      "flags": []
+    },
+    {
+      "id": "coca-grande",
+      "category": "bevande",
+      "name": {
+        "it": "Coca-Cola grande",
+        "en": "Coca-Cola, large",
+        "de": "Coca-Cola, groß",
+        "fr": "Coca-Cola, grande",
+        "es": "Coca-Cola, grande"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 5,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "Coca Cola grande: € 5.00",
+      "legacyEnglishPdfPriceEUR": 4.5,
+      "reviewNotes": [],
+      "flags": []
+    },
+    {
+      "id": "amari",
+      "category": "fine-pasto",
+      "name": {
+        "it": "Amari e liquori",
+        "en": "Amari & liqueurs",
+        "de": "Amari & Liköre",
+        "fr": "Amers & liqueurs",
+        "es": "Amargos y licores"
+      },
+      "nameKeptOriginal": false,
+      "description": {
+        "it": "",
+        "en": "",
+        "de": "",
+        "fr": "",
+        "es": ""
+      },
+      "priceEUR": 3.5,
+      "priceVariants": null,
+      "priceIsMinimum": false,
+      "unit": null,
+      "priceMissingOnMenu": false,
+      "containsFrozenIngredient": false,
+      "tags": [],
+      "note": null,
+      "sourceTextIt": "FINE PASTO Amari e liquori € 3.50",
+      "legacyEnglishPdfPriceEUR": null,
+      "reviewNotes": [],
+      "flags": []
+    }
+  ],
+  "notes": {
+    "addons": {
+      "it": "Aggiunte € 3 cad.: guacamole, pico de gallo, riso, fagioli, nopal (pala di fico d'India), formaggio",
+      "en": "Extras € 3 each: guacamole, pico de gallo, rice, beans, nopal (prickly-pear cactus pad), cheese",
+      "de": "Extras je 3 €: Guacamole, Pico de Gallo, Reis, Bohnen, Nopal (Feigenkaktus-Blatt), Käse",
+      "fr": "Suppléments 3 € chacun : guacamole, pico de gallo, riz, haricots, nopal (raquette de figuier de Barbarie), fromage",
+      "es": "Extras 3 € cada uno: guacamole, pico de gallo, arroz, frijoles, nopal, queso"
+    },
+    "frozen": {
+      "it": "* prodotto surgelato",
+      "en": "* frozen product",
+      "de": "* tiefgekühltes Produkt",
+      "fr": "* produit surgelé",
+      "es": "* producto congelado"
+    },
+    "cover": {
+      "it": "Coperto € 2,50 — il coperto include ogni posto occupato, anche senza consumazione",
+      "en": "Cover charge € 2.50 per seat occupied, even without ordering",
+      "de": "Gedeck 2,50 € pro besetztem Platz, auch ohne Bestellung",
+      "fr": "Couvert 2,50 € par place occupée, même sans consommation",
+      "es": "Cubierto 2,50 € por plaza ocupada, aunque no se consuma"
+    },
+    "each_min3": {
+      "it": "cad. · minimo 3 pezzi",
+      "en": "each · minimum 3 pieces",
+      "de": "pro Stück · mind. 3 Stück",
+      "fr": "pièce · minimum 3",
+      "es": "c/u · mínimo 3 unidades"
+    },
+    "from": {
+      "it": "da",
+      "en": "from",
+      "de": "ab",
+      "fr": "à partir de",
+      "es": "desde"
+    },
+    "priceMissing": {
+      "it": "Prezzo non indicato sul menù — chiedere allo staff",
+      "en": "Price not shown on the menu — please ask the staff",
+      "de": "Preis nicht auf der Karte angegeben – bitte beim Personal erfragen",
+      "fr": "Prix non indiqué sur la carte — demandez au personnel",
+      "es": "Precio no indicado en la carta: pregunte al personal"
+    },
+    "alcoholUncertain": {
+      "it": "Contiene Batida de Coco: chiedere allo staff se è analcolica",
+      "en": "Contains Batida de Coco — ask the staff whether it is alcohol-free",
+      "de": "Enthält Batida de Coco – bitte erfragen, ob alkoholfrei",
+      "fr": "Contient de la Batida de Coco — demandez si elle est sans alcool",
+      "es": "Contiene Batida de Coco: pregunte si es sin alcohol"
+    },
+    "allergensIntro": {
+      "it": "Il menù elenca le 14 categorie di allergeni presenti nei nostri alimenti e bevande, ma non le indica piatto per piatto. Per allergie, intolleranze, celiachia o dieta vegana chiedete sempre allo staff prima di ordinare.",
+      "en": "The menu lists the 14 allergen groups present in the food and drinks, but not dish by dish. For allergies, intolerances, coeliac disease or a vegan diet, always ask the staff before ordering.",
+      "de": "Die Karte nennt die 14 Allergengruppen, die in Speisen und Getränken vorkommen, jedoch nicht pro Gericht. Bei Allergien, Unverträglichkeiten, Zöliakie oder veganer Ernährung bitte vor der Bestellung das Personal fragen.",
+      "fr": "La carte indique les 14 groupes d'allergènes présents dans les plats et boissons, mais pas plat par plat. En cas d'allergie, d'intolérance, de maladie cœliaque ou de régime végétalien, demandez toujours au personnel avant de commander.",
+      "es": "La carta indica los 14 grupos de alérgenos presentes en comidas y bebidas, pero no plato por plato. En caso de alergias, intolerancias, celiaquía o dieta vegana, pregunte siempre al personal antes de pedir."
+    },
+    "vegName": {
+      "it": "Vegetariano nel nome del piatto — confermare gli ingredienti con lo staff",
+      "en": "Named vegetarian on the menu — please confirm ingredients with the staff",
+      "de": "Laut Karte vegetarisch – Zutaten bitte beim Personal bestätigen",
+      "fr": "Indiqué végétarien sur la carte — confirmez les ingrédients auprès du personnel",
+      "es": "Vegetariano según la carta: confirme los ingredientes con el personal"
+    }
+  },
+  "allergens": [
+    {
+      "it": "Cereali contenenti glutine",
+      "en": "Cereals containing gluten",
+      "de": "Glutenhaltiges Getreide",
+      "fr": "Céréales contenant du gluten",
+      "es": "Cereales que contienen gluten"
+    },
+    {
+      "it": "Crostacei",
+      "en": "Crustaceans",
+      "de": "Krebstiere",
+      "fr": "Crustacés",
+      "es": "Crustáceos"
+    },
+    {
+      "it": "Uova",
+      "en": "Eggs",
+      "de": "Eier",
+      "fr": "Œufs",
+      "es": "Huevos"
+    },
+    {
+      "it": "Pesce",
+      "en": "Fish",
+      "de": "Fisch",
+      "fr": "Poissons",
+      "es": "Pescado"
+    },
+    {
+      "it": "Arachidi",
+      "en": "Peanuts",
+      "de": "Erdnüsse",
+      "fr": "Arachides",
+      "es": "Cacahuetes"
+    },
+    {
+      "it": "Soia",
+      "en": "Soybeans",
+      "de": "Soja",
+      "fr": "Soja",
+      "es": "Soja"
+    },
+    {
+      "it": "Latte (incluso lattosio)",
+      "en": "Milk (including lactose)",
+      "de": "Milch (einschließlich Laktose)",
+      "fr": "Lait (y compris lactose)",
+      "es": "Leche (incluida la lactosa)"
+    },
+    {
+      "it": "Frutta a guscio",
+      "en": "Nuts",
+      "de": "Schalenfrüchte",
+      "fr": "Fruits à coque",
+      "es": "Frutos de cáscara"
+    },
+    {
+      "it": "Sedano",
+      "en": "Celery",
+      "de": "Sellerie",
+      "fr": "Céleri",
+      "es": "Apio"
+    },
+    {
+      "it": "Senape",
+      "en": "Mustard",
+      "de": "Senf",
+      "fr": "Moutarde",
+      "es": "Mostaza"
+    },
+    {
+      "it": "Semi di sesamo",
+      "en": "Sesame seeds",
+      "de": "Sesamsamen",
+      "fr": "Graines de sésame",
+      "es": "Granos de sésamo"
+    },
+    {
+      "it": "Anidride solforosa e solfiti",
+      "en": "Sulphur dioxide and sulphites",
+      "de": "Schwefeldioxid und Sulphite",
+      "fr": "Anhydride sulfureux et sulfites",
+      "es": "Dióxido de azufre y sulfitos"
+    },
+    {
+      "it": "Lupini",
+      "en": "Lupin",
+      "de": "Lupinen",
+      "fr": "Lupin",
+      "es": "Altramuces"
+    },
+    {
+      "it": "Molluschi",
+      "en": "Molluscs",
+      "de": "Weichtiere",
+      "fr": "Mollusques",
+      "es": "Moluscos"
+    }
+  ],
+  "glossary": {
+    "n_pollo": {
+      "it": "Pollo",
+      "en": "Chicken",
+      "de": "Hähnchen",
+      "fr": "Poulet",
+      "es": "Pollo"
+    },
+    "n_manzo": {
+      "it": "Manzo",
+      "en": "Beef",
+      "de": "Rind",
+      "fr": "Bœuf",
+      "es": "Ternera",
+      "review": "es: 'Ternera' (Spain) chosen over Mexican 'res' for European readers."
+    },
+    "n_suino": {
+      "it": "Suino",
+      "en": "Pork",
+      "de": "Schwein",
+      "fr": "Porc",
+      "es": "Cerdo"
+    },
+    "n_pork": {
+      "it": "Pork",
+      "en": "Pulled pork",
+      "de": "Pulled Pork",
+      "fr": "Porc effiloché",
+      "es": "Cerdo deshebrado",
+      "review": "Menu uses the English word 'Pork' for pulled-pork variants; translated by meaning."
+    },
+    "n_chilli": {
+      "it": "Chilli",
+      "en": "Chilli",
+      "de": "Chili",
+      "fr": "Chili",
+      "es": "Chili",
+      "review": "On this menu 'Chilli' = spiced minced meat with beans (chili con carne style), not a single pepper."
+    },
+    "n_veg_m": {
+      "it": "Vegetariano",
+      "en": "Vegetarian",
+      "de": "Vegetarisch",
+      "fr": "Végétarien",
+      "es": "Vegetariano"
+    },
+    "n_veg_f": {
+      "it": "Vegetariana",
+      "en": "Vegetarian",
+      "de": "Vegetarisch",
+      "fr": "Végétarienne",
+      "es": "Vegetariana"
+    },
+    "n_salsiccia": {
+      "it": "Salsiccia",
+      "en": "Sausage",
+      "de": "Wurst",
+      "fr": "Saucisse",
+      "es": "Salchicha"
+    },
+    "n_bistecca": {
+      "it": "Bistecca",
+      "en": "Steak",
+      "de": "Steak",
+      "fr": "Steak",
+      "es": "Bistec"
+    },
+    "n_gamberi": {
+      "it": "Gamberi",
+      "en": "Shrimp",
+      "de": "Garnelen",
+      "fr": "Crevettes",
+      "es": "Gambas"
+    },
+    "n_gamberi_pastor": {
+      "it": "Gamberi al pastor",
+      "en": "Shrimp al pastor",
+      "de": "Garnelen al pastor",
+      "fr": "Crevettes al pastor",
+      "es": "Gambas al pastor"
+    },
+    "n_polpo": {
+      "it": "Polpo",
+      "en": "Octopus",
+      "de": "Oktopus",
+      "fr": "Poulpe",
+      "es": "Pulpo"
+    },
+    "n_polpo_pastor": {
+      "it": "Polpo al pastor",
+      "en": "Octopus al pastor",
+      "de": "Oktopus al pastor",
+      "fr": "Poulpe al pastor",
+      "es": "Pulpo al pastor",
+      "review": "Printed menu reads 'POLPO AL PASTRE' — treated as a typo of 'al pastor'. Owner to confirm."
+    },
+    "n_patate_salsiccia": {
+      "it": "Patate e salsiccia",
+      "en": "Potatoes & sausage",
+      "de": "Kartoffeln & Wurst",
+      "fr": "Pommes de terre & saucisse",
+      "es": "Patatas y salchicha"
+    },
+    "n_manzo_pistacchio": {
+      "it": "Manzo e pistacchio",
+      "en": "Beef & pistachio",
+      "de": "Rind & Pistazie",
+      "fr": "Bœuf & pistache",
+      "es": "Ternera y pistacho"
+    },
+    "n_pistacchio": {
+      "it": "Pistacchio",
+      "en": "Pistachio",
+      "de": "Pistazie",
+      "fr": "Pistache",
+      "es": "Pistacho"
+    },
+    "n_manzo_suino": {
+      "it": "Manzo e suino",
+      "en": "Beef & pork",
+      "de": "Rind & Schwein",
+      "fr": "Bœuf & porc",
+      "es": "Ternera y cerdo"
+    },
+    "n_nachos_veg": {
+      "it": "Veg.",
+      "en": "Veggie",
+      "de": "Vegetarisch",
+      "fr": "Végétariens",
+      "es": "Vegetarianos"
+    },
+    "n_jalapeno_ripieno": {
+      "it": "Jalapeño ripieno",
+      "en": "Stuffed jalapeño",
+      "de": "Gefüllte Jalapeño",
+      "fr": "Jalapeño farci",
+      "es": "Jalapeño relleno"
+    },
+    "n_tartare": {
+      "it": "Tartare di carne scelta",
+      "en": "Selected meat tartare",
+      "de": "Tatar vom ausgewählten Fleisch",
+      "fr": "Tartare de viande sélectionnée",
+      "es": "Tartar de carne seleccionada"
+    },
+    "n_patatine": {
+      "it": "Patatine fritte",
+      "en": "French fries",
+      "de": "Pommes frites",
+      "fr": "Frites",
+      "es": "Patatas fritas"
+    },
+    "n_queso": {
+      "it": "Queso fundido (fonduta)",
+      "en": "Queso fundido (melted cheese)",
+      "de": "Queso fundido (Käsefondue)",
+      "fr": "Queso fundido (fondue de fromage)",
+      "es": "Queso fundido"
+    },
+    "n_alambre_suino": {
+      "it": "Alambre suino",
+      "en": "Pork alambre",
+      "de": "Alambre vom Schwein",
+      "fr": "Alambre de porc",
+      "es": "Alambre de cerdo"
+    },
+    "n_alambre_pollo": {
+      "it": "Alambre di pollo",
+      "en": "Chicken alambre",
+      "de": "Alambre vom Hähnchen",
+      "fr": "Alambre de poulet",
+      "es": "Alambre de pollo"
+    },
+    "n_fajitas_manzo": {
+      "it": "Fajitas di manzo",
+      "en": "Beef fajitas",
+      "de": "Rinder-Fajitas",
+      "fr": "Fajitas de bœuf",
+      "es": "Fajitas de ternera"
+    },
+    "n_tagliata": {
+      "it": "Tagliata di manzo",
+      "en": "Sliced beef steak (tagliata)",
+      "de": "Tagliata vom Rind",
+      "fr": "Tagliata de bœuf",
+      "es": "Tagliata de ternera"
+    },
+    "n_polpo_messicana": {
+      "it": "Polpo alla messicana",
+      "en": "Mexican-style octopus",
+      "de": "Oktopus nach mexikanischer Art",
+      "fr": "Poulpe à la mexicaine",
+      "es": "Pulpo a la mexicana"
+    },
+    "n_piatto_chilli": {
+      "it": "Piatto di chilli",
+      "en": "Chilli plate",
+      "de": "Chili-Teller",
+      "fr": "Assiette de chili",
+      "es": "Plato de chili"
+    },
+    "n_dolci_casa": {
+      "it": "Selezione della casa",
+      "en": "House selection",
+      "de": "Auswahl des Hauses",
+      "fr": "Sélection de la maison",
+      "es": "Selección de la casa"
+    },
+    "n_menu_chef": {
+      "it": "Menù dello Chef",
+      "en": "Chef's menu",
+      "de": "Menü des Chefs",
+      "fr": "Menu du Chef",
+      "es": "Menú del Chef"
+    },
+    "n_calice": {
+      "it": "Calice",
+      "en": "Glass",
+      "de": "Glas",
+      "fr": "Verre",
+      "es": "Copa"
+    },
+    "n_mezzo_litro": {
+      "it": "½ litro",
+      "en": "½ litre",
+      "de": "½ Liter",
+      "fr": "½ litre",
+      "es": "½ litro"
+    },
+    "n_litro": {
+      "it": "1 litro",
+      "en": "1 litre",
+      "de": "1 Liter",
+      "fr": "1 litre",
+      "es": "1 litro"
+    },
+    "n_sangria": {
+      "it": "Sangria della casa",
+      "en": "House sangria",
+      "de": "Hausgemachte Sangria",
+      "fr": "Sangria maison",
+      "es": "Sangría de la casa",
+      "review": "'della casa' = house recipe; 'homemade' is used by the older English menu."
+    },
+    "n_selezione_casa": {
+      "it": "Selezione della casa",
+      "en": "House selection",
+      "de": "Hausauswahl",
+      "fr": "Sélection maison",
+      "es": "Selección de la casa"
+    },
+    "n_medium": {
+      "it": "Medium",
+      "en": "Medium",
+      "de": "Medium",
+      "fr": "Medium",
+      "es": "Medium"
+    },
+    "n_premium": {
+      "it": "Premium",
+      "en": "Premium",
+      "de": "Premium",
+      "fr": "Premium",
+      "es": "Premium"
+    },
+    "n_acqua_piccola": {
+      "it": "Acqua naturale piccola",
+      "en": "Still water, small",
+      "de": "Stilles Wasser, klein",
+      "fr": "Eau plate, petite",
+      "es": "Agua sin gas, pequeña"
+    },
+    "n_acqua_grande": {
+      "it": "Acqua naturale grande",
+      "en": "Still water, large",
+      "de": "Stilles Wasser, groß",
+      "fr": "Eau plate, grande",
+      "es": "Agua sin gas, grande"
+    },
+    "n_frizzante_grande": {
+      "it": "Acqua frizzante grande",
+      "en": "Sparkling water, large",
+      "de": "Mineralwasser mit Kohlensäure, groß",
+      "fr": "Eau gazeuse, grande",
+      "es": "Agua con gas, grande"
+    },
+    "n_bevanda_vetro": {
+      "it": "Bevanda in vetro 33 cl",
+      "en": "Soft drink, glass bottle 33 cl",
+      "de": "Softdrink in der Glasflasche 33 cl",
+      "fr": "Boisson en bouteille verre 33 cl",
+      "es": "Refresco en botella de vidrio 33 cl",
+      "review": "Older English menu: 'Drinks in the glass 33cl' — interpreted as soft drinks in glass bottles."
+    },
+    "n_coca_grande": {
+      "it": "Coca-Cola grande",
+      "en": "Coca-Cola, large",
+      "de": "Coca-Cola, groß",
+      "fr": "Coca-Cola, grande",
+      "es": "Coca-Cola, grande"
+    },
+    "n_corona_condita": {
+      "it": "Corona condita",
+      "en": "Corona with lime & salt",
+      "de": "Corona mit Limette & Salz",
+      "fr": "Corona citron vert & sel",
+      "es": "Corona con lima y sal",
+      "review": "Meaning confirmed by the older English menu: 'Corona (lime and salt)'."
+    },
+    "n_birre_artigianali": {
+      "it": "Birre artigianali",
+      "en": "Craft beers",
+      "de": "Craft-Biere",
+      "fr": "Bières artisanales",
+      "es": "Cervezas artesanales"
+    },
+    "n_vini_casa": {
+      "it": "Selezione della casa (bottiglia)",
+      "en": "House selection (bottle)",
+      "de": "Hausauswahl (Flasche)",
+      "fr": "Sélection maison (bouteille)",
+      "es": "Selección de la casa (botella)",
+      "review": "Menu: 'selezione della casa a partire da € 20.00' — 'bottle' inferred from context (a glass is listed separately). Owner to confirm."
+    },
+    "n_calice_vino": {
+      "it": "Calice bianco / rosso",
+      "en": "Glass of white / red",
+      "de": "Glas Weiß / Rot",
+      "fr": "Verre de blanc / rouge",
+      "es": "Copa de blanco / tinto"
+    },
+    "n_amari": {
+      "it": "Amari e liquori",
+      "en": "Amari & liqueurs",
+      "de": "Amari & Liköre",
+      "fr": "Amers & liqueurs",
+      "es": "Amargos y licores"
+    },
+    "n_gin_tonic": {
+      "it": "Gin tonic",
+      "en": "Gin & tonic",
+      "de": "Gin Tonic",
+      "fr": "Gin tonic",
+      "es": "Gin-tonic"
+    },
+    "n_gin_tonic_premium": {
+      "it": "Gin tonic premium",
+      "en": "Premium gin & tonic",
+      "de": "Gin Tonic Premium",
+      "fr": "Gin tonic premium",
+      "es": "Gin-tonic premium"
+    },
+    "n_mojito_virgin": {
+      "it": "Mojito analcolico",
+      "en": "Virgin mojito",
+      "de": "Alkoholfreier Mojito",
+      "fr": "Mojito sans alcool",
+      "es": "Mojito sin alcohol",
+      "review": "The menu lists these under 'Cocktail \"vergini\"'."
+    },
+    "n_pina_virgin": {
+      "it": "Piña colada \"vergine\"",
+      "en": "\"Virgin\" piña colada",
+      "de": "\"Virgin\" Piña Colada",
+      "fr": "Piña colada « virgin »",
+      "es": "Piña colada \"virgen\"",
+      "review": "WARNING: the printed recipe includes 'Batida de Coco', which is normally an ALCOHOLIC coconut liqueur. Do not label as alcohol-free until the owner confirms."
+    },
+    "cheese_mix": {
+      "it": "mix di formaggi selezionati della casa",
+      "en": "house selection of mixed cheeses",
+      "de": "Mischung ausgewählter Käsesorten des Hauses",
+      "fr": "mélange de fromages sélectionnés par la maison",
+      "es": "mezcla de quesos seleccionados de la casa"
+    },
+    "tortilla_chips": {
+      "it": "tortillas chips",
+      "en": "tortilla chips",
+      "de": "Tortilla-Chips",
+      "fr": "chips de tortilla",
+      "es": "totopos (chips de tortilla)"
+    },
+    "sweet_paprika": {
+      "it": "paprika dolce",
+      "en": "sweet paprika",
+      "de": "edelsüßer Paprika",
+      "fr": "paprika doux",
+      "es": "pimentón dulce"
+    },
+    "fresh_avocado": {
+      "it": "avocado fresco",
+      "en": "fresh avocado",
+      "de": "frische Avocado",
+      "fr": "avocat frais",
+      "es": "aguacate fresco"
+    },
+    "fresh_chives": {
+      "it": "cipollina fresca",
+      "en": "fresh chives",
+      "de": "frischer Schnittlauch",
+      "fr": "ciboulette fraîche",
+      "es": "cebollino fresco",
+      "review": "'cipollina' could also mean spring onion; 'chives' follows the restaurant's own English menu."
+    },
+    "coriander": {
+      "it": "coriandolo in polvere o fresco",
+      "en": "fresh or ground coriander (cilantro)",
+      "de": "Koriander, frisch oder gemahlen",
+      "fr": "coriandre fraîche ou en poudre",
+      "es": "cilantro fresco o en polvo"
+    },
+    "lemon_lime": {
+      "it": "succo di limone/lime",
+      "en": "lemon/lime juice",
+      "de": "Zitronen-/Limettensaft",
+      "fr": "jus de citron/citron vert",
+      "es": "zumo de limón/lima"
+    },
+    "sunflower_oil": {
+      "it": "olio di semi di girasole",
+      "en": "sunflower oil",
+      "de": "Sonnenblumenöl",
+      "fr": "huile de tournesol",
+      "es": "aceite de girasol"
+    },
+    "fresh_jalapeno": {
+      "it": "jalapeño fresco",
+      "en": "fresh jalapeño",
+      "de": "frische Jalapeño",
+      "fr": "jalapeño frais",
+      "es": "jalapeño fresco"
+    },
+    "jalapeno_pickle": {
+      "it": "jalapeño pickle",
+      "en": "pickled jalapeños",
+      "de": "eingelegte Jalapeños",
+      "fr": "jalapeños au vinaigre",
+      "es": "jalapeños encurtidos"
+    },
+    "cheese": {
+      "it": "formaggio",
+      "en": "cheese",
+      "de": "Käse",
+      "fr": "fromage",
+      "es": "queso"
+    },
+    "rustic_sauce": {
+      "it": "salsa rustica della casa (la base di pomodoro fresco, peperoncino e/o chile fresco importato, cipolla, aglio, olio di semi)",
+      "en": "rustic house sauce (fresh tomato base, chilli pepper and/or fresh imported chiles, onion, garlic, seed oil)",
+      "de": "rustikale Haussauce (Basis aus frischen Tomaten, Peperoncino und/oder frischen importierten Chilis, Zwiebel, Knoblauch, Pflanzenöl)",
+      "fr": "sauce rustique maison (base de tomate fraîche, piment et/ou chiles frais importés, oignon, ail, huile végétale)",
+      "es": "salsa rústica de la casa (base de tomate fresco, guindilla y/o chiles frescos importados, cebolla, ajo, aceite de semillas)"
+    },
+    "cream": {
+      "it": "cream",
+      "en": "cream",
+      "de": "Creme",
+      "fr": "crème",
+      "es": "crema",
+      "review": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+    },
+    "avocado": {
+      "it": "avocado",
+      "en": "avocado",
+      "de": "Avocado",
+      "fr": "avocat",
+      "es": "aguacate"
+    },
+    "minced_mix": {
+      "it": "carne trita mista insaporita con spezie importate, fagioli e cipolla",
+      "en": "mixed minced meat seasoned with imported spices, beans and onion",
+      "de": "gemischtes Hackfleisch mit importierten Gewürzen, Bohnen und Zwiebeln",
+      "fr": "viande hachée mixte relevée d'épices importées, haricots et oignon",
+      "es": "carne picada mixta sazonada con especias importadas, frijoles y cebolla"
+    },
+    "pulled_pork": {
+      "it": "pulled pork",
+      "en": "pulled pork",
+      "de": "Pulled Pork",
+      "fr": "porc effiloché (pulled pork)",
+      "es": "cerdo deshebrado (pulled pork)"
+    },
+    "beef_sous_vide": {
+      "it": "carne scelta cotta sotto vuoto per mantenere intatto il sapore e renderla più morbida al masticarla",
+      "en": "selected meat cooked sous-vide to keep its flavour intact and make it more tender",
+      "de": "ausgewähltes Fleisch, sous-vide gegart, damit der Geschmack erhalten bleibt und es zarter wird",
+      "fr": "viande sélectionnée cuite sous vide pour préserver sa saveur et la rendre plus tendre",
+      "es": "carne seleccionada cocinada al vacío para conservar su sabor y hacerla más tierna"
+    },
+    "chicken_fajita": {
+      "it": "pollo in fajitas (straccetti) marinato e saltato in padella",
+      "en": "chicken in fajita strips, marinated and pan-sautéed",
+      "de": "Hähnchen in Fajita-Streifen, mariniert und in der Pfanne gebraten",
+      "fr": "poulet en lanières façon fajitas, mariné et sauté à la poêle",
+      "es": "pollo en tiras estilo fajitas, marinado y salteado en sartén"
+    },
+    "al_pastor": {
+      "it": "suino in stile Città del Messico con una marinatura leggermente piccante e ananas",
+      "en": "Mexico City–style pork in a mildly spicy marinade, with pineapple",
+      "de": "Schweinefleisch nach Art von Mexiko-Stadt in leicht scharfer Marinade, mit Ananas",
+      "fr": "porc façon Mexico, mariné et légèrement relevé, avec ananas",
+      "es": "cerdo al estilo de Ciudad de México con un adobo ligeramente picante y piña"
+    },
+    "tartare_desc": {
+      "it": "carne cruda selezionata dallo Chef, condita ad hoc con cipolla fresca, olio affumicato naturalmente, maionese al chipotle, tortillas chips",
+      "en": "raw meat selected by the Chef, dressed to order with fresh onion, naturally smoked oil, chipotle mayonnaise, tortilla chips",
+      "de": "rohes, vom Chef ausgewähltes Fleisch, individuell angemacht mit frischer Zwiebel, natürlich geräuchertem Öl, Chipotle-Mayonnaise, Tortilla-Chips",
+      "fr": "viande crue sélectionnée par le Chef, assaisonnée à la minute avec oignon frais, huile naturellement fumée, mayonnaise au chipotle, chips de tortilla",
+      "es": "carne cruda seleccionada por el Chef, aliñada al momento con cebolla fresca, aceite ahumado de forma natural, mayonesa de chipotle, totopos",
+      "review": "'condita ad hoc' rendered as 'dressed to order'."
+    },
+    "grilled_veg": {
+      "it": "ortaggi* grigliati",
+      "en": "grilled vegetables*",
+      "de": "gegrilltes Gemüse*",
+      "fr": "légumes* grillés",
+      "es": "verduras* a la parrilla"
+    },
+    "pasta_filata": {
+      "it": "formaggio a pasta filata",
+      "en": "stretched-curd cheese",
+      "de": "Filata-Käse (Brühkäse)",
+      "fr": "fromage à pâte filée",
+      "es": "queso de pasta hilada"
+    },
+    "chicken_pan": {
+      "it": "pollo marinato e saltato in padella",
+      "en": "marinated chicken, pan-sautéed",
+      "de": "mariniertes Hähnchen, in der Pfanne gebraten",
+      "fr": "poulet mariné, sauté à la poêle",
+      "es": "pollo marinado y salteado en sartén"
+    },
+    "chorizo_style": {
+      "it": "salsiccia in stile \"chorizo\", insaporita con spezie importate e dal tocco leggermente piccante",
+      "en": "\"chorizo\"-style sausage seasoned with imported spices, mildly spicy",
+      "de": "Wurst nach \"Chorizo\"-Art mit importierten Gewürzen, leicht scharf",
+      "fr": "saucisse façon « chorizo », relevée d'épices importées, légèrement piquante",
+      "es": "salchicha estilo \"chorizo\", sazonada con especias importadas y ligeramente picante"
+    },
+    "meat_low_temp": {
+      "it": "carne selezionata, cotta a bassa temperatura",
+      "en": "selected meat, slow-cooked at low temperature",
+      "de": "ausgewähltes Fleisch, bei niedriger Temperatur gegart",
+      "fr": "viande sélectionnée, cuite à basse température",
+      "es": "carne seleccionada, cocinada a baja temperatura"
+    },
+    "chicken_and_meat": {
+      "it": "pollo e carne",
+      "en": "chicken and meat",
+      "de": "Hähnchen und Fleisch",
+      "fr": "poulet et viande",
+      "es": "pollo y carne",
+      "review": "Older English menu: 'chicken and steak'."
+    },
+    "tortilla_cheese": {
+      "it": "tortilla ripiena di formaggio filante",
+      "en": "tortilla filled with melting cheese",
+      "de": "Tortilla gefüllt mit schmelzendem Käse",
+      "fr": "tortilla garnie de fromage fondant",
+      "es": "tortilla rellena de queso fundente"
+    },
+    "ham": {
+      "it": "prosciutto cotto",
+      "en": "cooked ham",
+      "de": "Kochschinken",
+      "fr": "jambon cuit",
+      "es": "jamón cocido"
+    },
+    "green_salad": {
+      "it": "insalata verde",
+      "en": "green salad",
+      "de": "grüner Salat",
+      "fr": "salade verte",
+      "es": "ensalada verde"
+    },
+    "chicken_strips": {
+      "it": "straccetti di pollo marinato",
+      "en": "marinated chicken strips",
+      "de": "marinierte Hähnchenstreifen",
+      "fr": "lanières de poulet mariné",
+      "es": "tiras de pollo marinado"
+    },
+    "veg_provola": {
+      "it": "ortaggi* grigliati ricoperti da un lenzuolo di provola affumicata",
+      "en": "grilled vegetables* under a blanket of smoked provola cheese",
+      "de": "gegrilltes Gemüse* unter einer Decke aus geräuchertem Provola-Käse",
+      "fr": "légumes* grillés nappés d'une couche de provola fumée",
+      "es": "verduras* a la parrilla cubiertas con una lámina de provola ahumada"
+    },
+    "potatoes": {
+      "it": "patate",
+      "en": "potatoes",
+      "de": "Kartoffeln",
+      "fr": "pommes de terre",
+      "es": "patatas"
+    },
+    "chorizo_spiced": {
+      "it": "chorizo (salsiccia speziata)",
+      "en": "chorizo (spiced sausage)",
+      "de": "Chorizo (gewürzte Wurst)",
+      "fr": "chorizo (saucisse épicée)",
+      "es": "chorizo (salchicha especiada)"
+    },
+    "selected_meat": {
+      "it": "carne scelta",
+      "en": "selected meat",
+      "de": "ausgewähltes Fleisch",
+      "fr": "viande sélectionnée",
+      "es": "carne seleccionada"
+    },
+    "pistachio_pesto": {
+      "it": "pesto al pistacchio",
+      "en": "pistachio pesto",
+      "de": "Pistazienpesto",
+      "fr": "pesto de pistache",
+      "es": "pesto de pistacho"
+    },
+    "pistachio_flour": {
+      "it": "farina di pistacchio",
+      "en": "pistachio flour",
+      "de": "Pistazienmehl",
+      "fr": "poudre de pistache",
+      "es": "harina de pistacho"
+    },
+    "shrimp_pan": {
+      "it": "gamberi* saltati in padella",
+      "en": "pan-sautéed shrimp*",
+      "de": "in der Pfanne gebratene Garnelen*",
+      "fr": "crevettes* sautées à la poêle",
+      "es": "gambas* salteadas en sartén"
+    },
+    "octopus_seared": {
+      "it": "polpo* e/o totano* scottato e saltato in padella",
+      "en": "octopus* and/or flying squid*, seared and pan-sautéed",
+      "de": "Oktopus* und/oder Kalmar*, scharf angebraten und in der Pfanne geschwenkt",
+      "fr": "poulpe* et/ou encornet*, saisi et sauté à la poêle",
+      "es": "pulpo* y/o pota*, marcado y salteado en sartén",
+      "review": "'totano' = European flying squid (Todarodes); de 'Kalmar' and es 'pota' are the closest common market names."
+    },
+    "beans": {
+      "it": "fagioli",
+      "en": "beans",
+      "de": "Bohnen",
+      "fr": "haricots",
+      "es": "frijoles"
+    },
+    "rice": {
+      "it": "riso",
+      "en": "rice",
+      "de": "Reis",
+      "fr": "riz",
+      "es": "arroz"
+    },
+    "onion": {
+      "it": "cipolla",
+      "en": "onion",
+      "de": "Zwiebel",
+      "fr": "oignon",
+      "es": "cebolla"
+    },
+    "house_sauce": {
+      "it": "salsa della casa",
+      "en": "house sauce",
+      "de": "Haussauce",
+      "fr": "sauce maison",
+      "es": "salsa de la casa"
+    },
+    "melting_cheese": {
+      "it": "formaggio filante",
+      "en": "melting cheese",
+      "de": "schmelzender Käse",
+      "fr": "fromage fondant",
+      "es": "queso fundente"
+    },
+    "corn": {
+      "it": "mais",
+      "en": "corn",
+      "de": "Mais",
+      "fr": "maïs",
+      "es": "maíz"
+    },
+    "tortilla_chilli_mince": {
+      "it": "tortilla ripiena di carne (macinato misto di suino e manzo, fagioli, cipolla, olio di semi, spezie)",
+      "en": "tortilla filled with meat (mixed minced pork and beef, beans, onion, seed oil, spices)",
+      "de": "Tortilla gefüllt mit Fleisch (gemischtes Hack von Schwein und Rind, Bohnen, Zwiebel, Pflanzenöl, Gewürze)",
+      "fr": "tortilla garnie de viande (haché mixte porc et bœuf, haricots, oignon, huile végétale, épices)",
+      "es": "tortilla rellena de carne (picada mixta de cerdo y ternera, frijoles, cebolla, aceite de semillas, especias)"
+    },
+    "tortilla_chicken_strips": {
+      "it": "tortilla ripiena di straccetti di pollo marinato",
+      "en": "tortilla filled with marinated chicken strips",
+      "de": "Tortilla gefüllt mit marinierten Hähnchenstreifen",
+      "fr": "tortilla garnie de lanières de poulet mariné",
+      "es": "tortilla rellena de tiras de pollo marinado"
+    },
+    "tortilla_beef_strips": {
+      "it": "tortilla ripiena di straccetti di manzo",
+      "en": "tortilla filled with beef strips",
+      "de": "Tortilla gefüllt mit Rindfleischstreifen",
+      "fr": "tortilla garnie de lanières de bœuf",
+      "es": "tortilla rellena de tiras de ternera"
+    },
+    "tortilla_pistachio": {
+      "it": "tortilla ripiena di carne (macinato misto manzo e suino) insieme ad un cremoso pesto al pistacchio e granella rustica di pistacchio",
+      "en": "tortilla filled with meat (mixed minced beef and pork) with a creamy pistachio pesto and rustic chopped pistachios",
+      "de": "Tortilla gefüllt mit Fleisch (gemischtes Hack von Rind und Schwein) mit cremigem Pistazienpesto und grob gehackten Pistazien",
+      "fr": "tortilla garnie de viande (haché mixte bœuf et porc) avec un pesto de pistache crémeux et des éclats de pistache",
+      "es": "tortilla rellena de carne (picada mixta de ternera y cerdo) con un cremoso pesto de pistacho y pistacho troceado"
+    },
+    "philadelphia": {
+      "it": "tocchetti di Philadelphia",
+      "en": "pieces of Philadelphia cream cheese",
+      "de": "Stückchen Philadelphia-Frischkäse",
+      "fr": "dés de Philadelphia (fromage frais)",
+      "es": "daditos de queso Philadelphia"
+    },
+    "tortilla_mixto": {
+      "it": "tortilla ripiena di straccetti di pollo e manzo",
+      "en": "tortilla filled with chicken and beef strips",
+      "de": "Tortilla gefüllt mit Hähnchen- und Rindfleischstreifen",
+      "fr": "tortilla garnie de lanières de poulet et de bœuf",
+      "es": "tortilla rellena de tiras de pollo y ternera"
+    },
+    "tortilla_maialino": {
+      "it": "tortilla ripiena di maialino cotto al forno, straccetti di carne scelta",
+      "en": "tortilla filled with oven-roasted young pork and strips of selected meat",
+      "de": "Tortilla gefüllt mit im Ofen gegartem Spanferkel und Streifen vom ausgewählten Fleisch",
+      "fr": "tortilla garnie de cochon de lait rôti au four et de lanières de viande sélectionnée",
+      "es": "tortilla rellena de cochinillo al horno y tiras de carne seleccionada",
+      "review": "'maialino' = young/suckling pig."
+    },
+    "tortilla_mexican_sausage": {
+      "it": "tortilla ripiena di salsiccia alla messicana",
+      "en": "tortilla filled with Mexican-style sausage",
+      "de": "Tortilla gefüllt mit Wurst nach mexikanischer Art",
+      "fr": "tortilla garnie de saucisse à la mexicaine",
+      "es": "tortilla rellena de salchicha a la mexicana"
+    },
+    "tortilla_pulled": {
+      "it": "tortilla ripiena di pulled pork",
+      "en": "tortilla filled with pulled pork",
+      "de": "Tortilla gefüllt mit Pulled Pork",
+      "fr": "tortilla garnie de porc effiloché",
+      "es": "tortilla rellena de cerdo deshebrado"
+    },
+    "ench_chicken": {
+      "it": "tacos ripieni di straccetti di pollo (marinati con peperoncini importati, frutti esotici e spezie), bagnati con la salsa della casa",
+      "en": "tacos filled with chicken strips (marinated with imported chillies, exotic fruit and spices), bathed in the house sauce",
+      "de": "Tacos gefüllt mit Hähnchenstreifen (mariniert mit importierten Chilis, exotischen Früchten und Gewürzen), mit Haussauce übergossen",
+      "fr": "tacos garnis de lanières de poulet (marinées aux piments importés, fruits exotiques et épices), nappés de sauce maison",
+      "es": "tacos rellenos de tiras de pollo (marinadas con chiles importados, frutas exóticas y especias), bañados en la salsa de la casa"
+    },
+    "ench_beef": {
+      "it": "tacos ripieni con straccetti di manzo (carne selezionata), bagnati con la salsa della casa",
+      "en": "tacos filled with beef strips (selected meat), bathed in the house sauce",
+      "de": "Tacos gefüllt mit Rindfleischstreifen (ausgewähltes Fleisch), mit Haussauce übergossen",
+      "fr": "tacos garnis de lanières de bœuf (viande sélectionnée), nappés de sauce maison",
+      "es": "tacos rellenos de tiras de ternera (carne seleccionada), bañados en la salsa de la casa"
+    },
+    "ench_pork": {
+      "it": "tacos ripieni con pulled pork, bagnati con la salsa della casa",
+      "en": "tacos filled with pulled pork, bathed in the house sauce",
+      "de": "Tacos gefüllt mit Pulled Pork, mit Haussauce übergossen",
+      "fr": "tacos garnis de porc effiloché, nappés de sauce maison",
+      "es": "tacos rellenos de cerdo deshebrado, bañados en la salsa de la casa"
+    },
+    "small_salad": {
+      "it": "insalatina verde",
+      "en": "small green salad",
+      "de": "kleiner grüner Salat",
+      "fr": "petite salade verte",
+      "es": "ensaladita verde"
+    },
+    "onion_julienne": {
+      "it": "cipolla fresca in julienne",
+      "en": "fresh onion, julienned",
+      "de": "frische Zwiebel in feinen Streifen",
+      "fr": "oignon frais en julienne",
+      "es": "cebolla fresca en juliana"
+    },
+    "habanero_jalapeno": {
+      "it": "habanero e/o jalapeño fresco",
+      "en": "habanero and/or fresh jalapeño",
+      "de": "Habanero und/oder frische Jalapeño",
+      "fr": "habanero et/ou jalapeño frais",
+      "es": "habanero y/o jalapeño fresco"
+    },
+    "habanero_chilli": {
+      "it": "habanero e/o peperoncino fresco",
+      "en": "habanero and/or fresh chilli",
+      "de": "Habanero und/oder frische Chili",
+      "fr": "habanero et/ou piment frais",
+      "es": "habanero y/o guindilla fresca"
+    },
+    "white_rice": {
+      "it": "riso bianco",
+      "en": "white rice",
+      "de": "weißer Reis",
+      "fr": "riz blanc",
+      "es": "arroz blanco"
+    },
+    "alambre_pork": {
+      "it": "pulled pork (in succo di frutti esotici, spezie e peperoncini importati), cotto al vapore",
+      "en": "pulled pork (in exotic fruit juice, spices and imported chillies), steam-cooked",
+      "de": "Pulled Pork (in exotischem Fruchtsaft, Gewürzen und importierten Chilis), gedämpft",
+      "fr": "porc effiloché (au jus de fruits exotiques, épices et piments importés), cuit à la vapeur",
+      "es": "cerdo deshebrado (en jugo de frutas exóticas, especias y chiles importados), cocinado al vapor"
+    },
+    "alambre_chicken": {
+      "it": "straccetti di pollo marinati (in succo di frutti esotici, spezie e peperoncini importati)",
+      "en": "marinated chicken strips (in exotic fruit juice, spices and imported chillies)",
+      "de": "marinierte Hähnchenstreifen (in exotischem Fruchtsaft, Gewürzen und importierten Chilis)",
+      "fr": "lanières de poulet marinées (au jus de fruits exotiques, épices et piments importés)",
+      "es": "tiras de pollo marinadas (en jugo de frutas exóticas, especias y chiles importados)"
+    },
+    "peppers": {
+      "it": "peperoni",
+      "en": "bell peppers",
+      "de": "Paprikaschoten",
+      "fr": "poivrons",
+      "es": "pimientos"
+    },
+    "smoked_cheese": {
+      "it": "formaggio affumicato",
+      "en": "smoked cheese",
+      "de": "Räucherkäse",
+      "fr": "fromage fumé",
+      "es": "queso ahumado"
+    },
+    "tortillas": {
+      "it": "tortillas",
+      "en": "tortillas",
+      "de": "Tortillas",
+      "fr": "tortillas",
+      "es": "tortillas"
+    },
+    "beef_strips": {
+      "it": "straccetti di manzo",
+      "en": "beef strips",
+      "de": "Rindfleischstreifen",
+      "fr": "lanières de bœuf",
+      "es": "tiras de ternera"
+    },
+    "beef_steak": {
+      "it": "bistecca di bovino",
+      "en": "beef steak",
+      "de": "Rindersteak",
+      "fr": "steak de bœuf",
+      "es": "bistec de ternera"
+    },
+    "octopus_mex": {
+      "it": "polpo* e/o totano* scottato e saltato con la salsa della casa (leggermente piccante)",
+      "en": "octopus* and/or flying squid*, seared and sautéed in the house sauce (mildly spicy)",
+      "de": "Oktopus* und/oder Kalmar*, angebraten und in der Haussauce geschwenkt (leicht scharf)",
+      "fr": "poulpe* et/ou encornet*, saisi et sauté dans la sauce maison (légèrement piquante)",
+      "es": "pulpo* y/o pota*, marcado y salteado con la salsa de la casa (ligeramente picante)"
+    },
+    "chimichurri": {
+      "it": "salsa chimichurri",
+      "en": "chimichurri sauce",
+      "de": "Chimichurri-Sauce",
+      "fr": "sauce chimichurri",
+      "es": "salsa chimichurri"
+    },
+    "chilli_terrine": {
+      "it": "terrina con carne (macinato misto di suino e manzo, fagioli, cipolla, olio di semi, spezie), formaggio filante, salsa della casa e terrina con insalata verde, avocado, cream accompagnati da tortillas",
+      "en": "a bowl of meat (mixed minced pork and beef, beans, onion, seed oil, spices), melting cheese and house sauce, plus a bowl of green salad, avocado and cream, served with tortillas",
+      "de": "eine Schale Fleisch (gemischtes Hack von Schwein und Rind, Bohnen, Zwiebel, Pflanzenöl, Gewürze), schmelzender Käse und Haussauce, dazu eine Schale grüner Salat, Avocado und Creme, mit Tortillas",
+      "fr": "une terrine de viande (haché mixte porc et bœuf, haricots, oignon, huile végétale, épices), fromage fondant et sauce maison, et une terrine de salade verte, avocat et crème, servies avec des tortillas",
+      "es": "una cazuelita de carne (picada mixta de cerdo y ternera, frijoles, cebolla, aceite de semillas, especias), queso fundente y salsa de la casa, y otra de ensalada verde, aguacate y crema, con tortillas"
+    },
+    "chef_menu_desc": {
+      "it": "Guacamole o fonduta · Tacos + nopal · Piatto principale o burritos",
+      "en": "Guacamole or queso fundido · Tacos + nopal · Main course or burritos",
+      "de": "Guacamole oder Queso fundido · Tacos + Nopal · Hauptgericht oder Burritos",
+      "fr": "Guacamole ou queso fundido · Tacos + nopal · Plat principal ou burritos",
+      "es": "Guacamole o queso fundido · Tacos + nopal · Plato principal o burritos"
+    },
+    "d_margarita": {
+      "it": "Tequila Jose Cuervo Especial, Triple Sec, succo di lime; disponibile nei gusti classico, mango, frutto della passione, tamarindo, fragola, mandarino verde",
+      "en": "Tequila Jose Cuervo Especial, triple sec, lime juice; flavours: classic, mango, passion fruit, tamarind, strawberry, green mandarin",
+      "de": "Tequila Jose Cuervo Especial, Triple Sec, Limettensaft; Sorten: klassisch, Mango, Maracuja, Tamarinde, Erdbeere, grüne Mandarine",
+      "fr": "Tequila Jose Cuervo Especial, triple sec, jus de citron vert ; parfums : classique, mangue, fruit de la passion, tamarin, fraise, mandarine verte",
+      "es": "Tequila Jose Cuervo Especial, triple sec, zumo de lima; sabores: clásico, mango, maracuyá, tamarindo, fresa, mandarina verde"
+    },
+    "d_pinky": {
+      "it": "Gin, succo di pompelmo rosa, tonica, pepe nero",
+      "en": "Gin, pink grapefruit juice, tonic, black pepper",
+      "de": "Gin, rosa Grapefruitsaft, Tonic, schwarzer Pfeffer",
+      "fr": "Gin, jus de pamplemousse rose, tonic, poivre noir",
+      "es": "Ginebra, zumo de pomelo rosa, tónica, pimienta negra"
+    },
+    "d_long_island": {
+      "it": "Tequila Jose Cuervo Especial, gin, vodka, Triple Sec, sciroppo di zucchero, dash bitter, Coca-Cola",
+      "en": "Tequila Jose Cuervo Especial, gin, vodka, triple sec, sugar syrup, dash of bitters, Coca-Cola",
+      "de": "Tequila Jose Cuervo Especial, Gin, Wodka, Triple Sec, Zuckersirup, Spritzer Bitter, Coca-Cola",
+      "fr": "Tequila Jose Cuervo Especial, gin, vodka, triple sec, sirop de sucre, trait d'amer, Coca-Cola",
+      "es": "Tequila Jose Cuervo Especial, ginebra, vodka, triple sec, sirope de azúcar, unas gotas de bitter, Coca-Cola"
+    },
+    "d_mezcal_negroni": {
+      "it": "Campari, Martini Rosso, mezcal, cacao amaro",
+      "en": "Campari, Martini Rosso, mezcal, bitter cocoa",
+      "de": "Campari, Martini Rosso, Mezcal, Kakao",
+      "fr": "Campari, Martini Rosso, mezcal, cacao amer",
+      "es": "Campari, Martini Rosso, mezcal, cacao amargo"
+    },
+    "d_negroni": {
+      "it": "Campari, gin, Martini Rosso, fetta d'arancia",
+      "en": "Campari, gin, Martini Rosso, orange slice",
+      "de": "Campari, Gin, Martini Rosso, Orangenscheibe",
+      "fr": "Campari, gin, Martini Rosso, tranche d'orange",
+      "es": "Campari, ginebra, Martini Rosso, rodaja de naranja"
+    },
+    "d_sbagliato": {
+      "it": "Campari, Martini Rosso, vino spumoso dolce, fetta d'arancia",
+      "en": "Campari, Martini Rosso, sweet sparkling wine, orange slice",
+      "de": "Campari, Martini Rosso, süßer Schaumwein, Orangenscheibe",
+      "fr": "Campari, Martini Rosso, vin mousseux doux, tranche d'orange",
+      "es": "Campari, Martini Rosso, vino espumoso dulce, rodaja de naranja"
+    },
+    "d_caipiroska": {
+      "it": "Vodka, zucchero di canna, lime; disponibile nei gusti classico, mango, frutto della passione, tamarindo, fragola, mandarino verde",
+      "en": "Vodka, cane sugar, lime; flavours: classic, mango, passion fruit, tamarind, strawberry, green mandarin",
+      "de": "Wodka, Rohrzucker, Limette; Sorten: klassisch, Mango, Maracuja, Tamarinde, Erdbeere, grüne Mandarine",
+      "fr": "Vodka, sucre de canne, citron vert ; parfums : classique, mangue, fruit de la passion, tamarin, fraise, mandarine verte",
+      "es": "Vodka, azúcar de caña, lima; sabores: clásico, mango, maracuyá, tamarindo, fresa, mandarina verde"
+    },
+    "d_cuba": {
+      "it": "Rum scuro, Coca-Cola, dash bitter, succo di lime, fetta di lime",
+      "en": "Dark rum, Coca-Cola, dash of bitters, lime juice, lime slice",
+      "de": "Dunkler Rum, Coca-Cola, Spritzer Bitter, Limettensaft, Limettenscheibe",
+      "fr": "Rhum ambré, Coca-Cola, trait d'amer, jus de citron vert, rondelle de citron vert",
+      "es": "Ron oscuro, Coca-Cola, unas gotas de bitter, zumo de lima, rodaja de lima"
+    },
+    "d_mojito": {
+      "it": "Rum chiaro, succo di lime, tonica, zucchero di canna, menta, dash bitter",
+      "en": "White rum, lime juice, tonic, cane sugar, mint, dash of bitters",
+      "de": "Weißer Rum, Limettensaft, Tonic, Rohrzucker, Minze, Spritzer Bitter",
+      "fr": "Rhum blanc, jus de citron vert, tonic, sucre de canne, menthe, trait d'amer",
+      "es": "Ron blanco, zumo de lima, tónica, azúcar de caña, hierbabuena, unas gotas de bitter"
+    },
+    "d_pina": {
+      "it": "Succo d'ananas, succo d'arancia, Batida de Coco, succo di lime",
+      "en": "Pineapple juice, orange juice, Batida de Coco, lime juice",
+      "de": "Ananassaft, Orangensaft, Batida de Coco, Limettensaft",
+      "fr": "Jus d'ananas, jus d'orange, Batida de Coco, jus de citron vert",
+      "es": "Zumo de piña, zumo de naranja, Batida de Coco, zumo de lima"
+    },
+    "d_daiquiri": {
+      "it": "Rum scuro, Triple Sec, succo di lime; disponibile nei gusti classico, mango, frutto della passione, tamarindo, fragola, mandarino verde",
+      "en": "Dark rum, triple sec, lime juice; flavours: classic, mango, passion fruit, tamarind, strawberry, green mandarin",
+      "de": "Dunkler Rum, Triple Sec, Limettensaft; Sorten: klassisch, Mango, Maracuja, Tamarinde, Erdbeere, grüne Mandarine",
+      "fr": "Rhum ambré, triple sec, jus de citron vert ; parfums : classique, mangue, fruit de la passion, tamarin, fraise, mandarine verte",
+      "es": "Ron oscuro, triple sec, zumo de lima; sabores: clásico, mango, maracuyá, tamarindo, fresa, mandarina verde"
+    },
+    "d_sunrise_mimosa": {
+      "it": "Tequila Jose Cuervo Especial, succo d'arancia, vino spumoso dolce, fetta d'arancia",
+      "en": "Tequila Jose Cuervo Especial, orange juice, sweet sparkling wine, orange slice",
+      "de": "Tequila Jose Cuervo Especial, Orangensaft, süßer Schaumwein, Orangenscheibe",
+      "fr": "Tequila Jose Cuervo Especial, jus d'orange, vin mousseux doux, tranche d'orange",
+      "es": "Tequila Jose Cuervo Especial, zumo de naranja, vino espumoso dulce, rodaja de naranja"
+    },
+    "d_moscow": {
+      "it": "Vodka, ginger beer, succo di lime, fetta di lime",
+      "en": "Vodka, ginger beer, lime juice, lime slice",
+      "de": "Wodka, Ginger Beer, Limettensaft, Limettenscheibe",
+      "fr": "Vodka, ginger beer, jus de citron vert, rondelle de citron vert",
+      "es": "Vodka, ginger beer, zumo de lima, rodaja de lima"
+    },
+    "d_mexican_mule": {
+      "it": "Tequila Jose Cuervo Especial, ginger beer, succo di lime",
+      "en": "Tequila Jose Cuervo Especial, ginger beer, lime juice",
+      "de": "Tequila Jose Cuervo Especial, Ginger Beer, Limettensaft",
+      "fr": "Tequila Jose Cuervo Especial, ginger beer, jus de citron vert",
+      "es": "Tequila Jose Cuervo Especial, ginger beer, zumo de lima"
+    },
+    "d_siciliano": {
+      "it": "Mezcal, ginger beer, succo di lime, sciroppo di passion fruit, salsa chamoy, semi di cardamomo, vino spumoso dolce (ispirato da Martino Tomaselli)",
+      "en": "Mezcal, ginger beer, lime juice, passion fruit syrup, chamoy sauce, cardamom seeds, sweet sparkling wine (inspired by Martino Tomaselli)",
+      "de": "Mezcal, Ginger Beer, Limettensaft, Maracujasirup, Chamoy-Sauce, Kardamomsamen, süßer Schaumwein (inspiriert von Martino Tomaselli)",
+      "fr": "Mezcal, ginger beer, jus de citron vert, sirop de fruit de la passion, sauce chamoy, graines de cardamome, vin mousseux doux (inspiré par Martino Tomaselli)",
+      "es": "Mezcal, ginger beer, zumo de lima, sirope de maracuyá, salsa chamoy, semillas de cardamomo, vino espumoso dulce (inspirado por Martino Tomaselli)"
+    },
+    "d_calavera": {
+      "it": "Passoã, Sprite",
+      "en": "Passoã, Sprite",
+      "de": "Passoã, Sprite",
+      "fr": "Passoã, Sprite",
+      "es": "Passoã, Sprite"
+    },
+    "d_virgin_mojito": {
+      "it": "Sprite, lime, succo di lime, zucchero di canna, menta",
+      "en": "Sprite, lime, lime juice, cane sugar, mint",
+      "de": "Sprite, Limette, Limettensaft, Rohrzucker, Minze",
+      "fr": "Sprite, citron vert, jus de citron vert, sucre de canne, menthe",
+      "es": "Sprite, lima, zumo de lima, azúcar de caña, hierbabuena"
+    },
+    "d_michelada": {
+      "it": "birra alla messicana",
+      "en": "Mexican-style beer cocktail",
+      "de": "Bier nach mexikanischer Art",
+      "fr": "bière à la mexicaine",
+      "es": "cerveza preparada a la mexicana"
+    },
+    "d_wines": {
+      "it": "bianco, rosso · prosecco, spumante",
+      "en": "white, red · prosecco, sparkling",
+      "de": "Weiß, Rot · Prosecco, Schaumwein",
+      "fr": "blanc, rouge · prosecco, mousseux",
+      "es": "blanco, tinto · prosecco, espumoso"
+    }
+  },
+  "reviewQueue": [
+    {
+      "item": "guacamole",
+      "term": "fresh_chives",
+      "note": "'cipollina' could also mean spring onion; 'chives' follows the restaurant's own English menu."
+    },
+    {
+      "item": "tartare",
+      "term": "tartare_desc",
+      "note": "'condita ad hoc' rendered as 'dressed to order'."
+    },
+    {
+      "item": "nachos-veg",
+      "term": "cream",
+      "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+    },
+    {
+      "item": "nachos-chilli",
+      "term": "n_chilli",
+      "note": "On this menu 'Chilli' = spiced minced meat with beans (chili con carne style), not a single pepper."
+    },
+    {
+      "item": "nachos-pork",
+      "term": "n_pork",
+      "note": "Menu uses the English word 'Pork' for pulled-pork variants; translated by meaning."
+    },
+    {
+      "item": "nachos-manzo",
+      "term": "n_manzo",
+      "note": "es: 'Ternera' (Spain) chosen over Mexican 'res' for European readers."
+    },
+    {
+      "item": "tacos-chilli",
+      "term": "n_chilli",
+      "note": "On this menu 'Chilli' = spiced minced meat with beans (chili con carne style), not a single pepper."
+    },
+    {
+      "item": "tacos-campechano",
+      "term": "chicken_and_meat",
+      "note": "Older English menu: 'chicken and steak'."
+    },
+    {
+      "item": "tacos-polpo-pastor",
+      "term": "n_polpo_pastor",
+      "note": "Printed menu reads 'POLPO AL PASTRE' — treated as a typo of 'al pastor'. Owner to confirm."
+    },
+    {
+      "item": "q-sincronizada",
+      "term": "cream",
+      "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+    },
+    {
+      "item": "q-pollo",
+      "term": "cream",
+      "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+    },
+    {
+      "item": "q-vegetariana",
+      "term": "cream",
+      "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+    },
+    {
+      "item": "q-patate-salsiccia",
+      "term": "cream",
+      "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+    },
+    {
+      "item": "q-manzo-pistacchio",
+      "term": "cream",
+      "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+    },
+    {
+      "item": "q-gamberi",
+      "term": "cream",
+      "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+    },
+    {
+      "item": "q-polpo",
+      "term": "octopus_seared",
+      "note": "'totano' = European flying squid (Todarodes); de 'Kalmar' and es 'pota' are the closest common market names."
+    },
+    {
+      "item": "q-polpo",
+      "term": "cream",
+      "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+    },
+    {
+      "item": "b-vegetariana",
+      "term": "cream",
+      "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+    },
+    {
+      "item": "b-chilli",
+      "term": "n_chilli",
+      "note": "On this menu 'Chilli' = spiced minced meat with beans (chili con carne style), not a single pepper."
+    },
+    {
+      "item": "b-chilli",
+      "term": "cream",
+      "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+    },
+    {
+      "item": "b-pollo",
+      "term": "cream",
+      "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+    },
+    {
+      "item": "b-manzo",
+      "term": "n_manzo",
+      "note": "es: 'Ternera' (Spain) chosen over Mexican 'res' for European readers."
+    },
+    {
+      "item": "b-manzo",
+      "term": "cream",
+      "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+    },
+    {
+      "item": "b-pistacchio",
+      "term": "cream",
+      "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+    },
+    {
+      "item": "b-mixto",
+      "term": "cream",
+      "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+    },
+    {
+      "item": "b-manzo-suino",
+      "term": "tortilla_maialino",
+      "note": "'maialino' = young/suckling pig."
+    },
+    {
+      "item": "b-manzo-suino",
+      "term": "cream",
+      "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+    },
+    {
+      "item": "b-chorizo",
+      "term": "cream",
+      "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+    },
+    {
+      "item": "b-pork",
+      "term": "n_pork",
+      "note": "Menu uses the English word 'Pork' for pulled-pork variants; translated by meaning."
+    },
+    {
+      "item": "b-pork",
+      "term": "cream",
+      "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+    },
+    {
+      "item": "e-pollo",
+      "term": "cream",
+      "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+    },
+    {
+      "item": "e-manzo",
+      "term": "n_manzo",
+      "note": "es: 'Ternera' (Spain) chosen over Mexican 'res' for European readers."
+    },
+    {
+      "item": "e-manzo",
+      "term": "cream",
+      "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+    },
+    {
+      "item": "e-pork",
+      "term": "n_pork",
+      "note": "Menu uses the English word 'Pork' for pulled-pork variants; translated by meaning."
+    },
+    {
+      "item": "e-pork",
+      "term": "cream",
+      "note": "The Italian menu uses the English word 'cream'. Likely a sour-cream style topping (crema) — owner to confirm before translating more specifically."
+    },
+    {
+      "item": "sangria",
+      "term": "n_sangria",
+      "note": "'della casa' = house recipe; 'homemade' is used by the older English menu."
+    },
+    {
+      "item": "virgin-mojito",
+      "term": "n_mojito_virgin",
+      "note": "The menu lists these under 'Cocktail \"vergini\"'."
+    },
+    {
+      "item": "virgin-pina",
+      "term": "n_pina_virgin",
+      "note": "WARNING: the printed recipe includes 'Batida de Coco', which is normally an ALCOHOLIC coconut liqueur. Do not label as alcohol-free until the owner confirms."
+    },
+    {
+      "item": "corona-condita",
+      "term": "n_corona_condita",
+      "note": "Meaning confirmed by the older English menu: 'Corona (lime and salt)'."
+    },
+    {
+      "item": "vini-casa",
+      "term": "n_vini_casa",
+      "note": "Menu: 'selezione della casa a partire da € 20.00' — 'bottle' inferred from context (a glass is listed separately). Owner to confirm."
+    },
+    {
+      "item": "bevanda-vetro",
+      "term": "n_bevanda_vetro",
+      "note": "Older English menu: 'Drinks in the glass 33cl' — interpreted as soft drinks in glass bottles."
+    }
+  ]
+}
