@@ -12,7 +12,7 @@ Pe telefon, în aceeași rețea Wi-Fi: rulați pe laptop `HOST=0.0.0.0 node tool
 
 **Varianta B, direct din fișier:** deschideți `dist/index.html` în browser. Funcționează și cu `file://`; doar redirectarea automată a limbii folosește `…/index.html` în loc de URL-uri „curate”.
 
-**Pagina înainte/după:** `dist/review/index.html` (slider pe fiecare fotografie + cadre video).
+**Pagina înainte/după (privată):** `review-private/index.html` din pachetul ZIP (slider pe fiecare fotografie + cadre video). Nu este inclusă în site-ul public de pe Netlify.
 
 ## Scenarii de testat (≈15 minute)
 

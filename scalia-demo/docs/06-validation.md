@@ -1,8 +1,8 @@
 # Validare în browser și performanță (build local, configurație Netlify emulată)
 
-Rulat cu `node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-11-27 21:07 UTC. Rezultate brute: `06-validation-results.json`.
+Rulat cu `node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-11-27 21:24 UTC. Rezultate brute: `06-validation-results.json`.
 
-**Rezultat: 85/85 verificări trecute.**
+**Rezultat: 94/94 verificări trecute.**
 
 ## Verificări funcționale
 
@@ -69,14 +69,23 @@ Rulat cu `node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-1
 | public demo stays out of search engines (X-Robots-Tag noindex + meta) | ✅ |  |
 | /de redirects to /de/ | ✅ | 301 → /de/ |
 | custom 404 page | ✅ |  |
+| internal material NOT served publicly: /review/ | ✅ | 404 |
+| internal material NOT served publicly: /review/index.html | ✅ | 404 |
+| internal material NOT served publicly: /assets/menu.json | ✅ | 404 |
+| internal material NOT served publicly: /review/img/chef-before.jpg | ✅ | 404 |
+| deploy allowlist: public build contains only customer-facing files, all referenced | ✅ | 173 files |
 | asset reachable /assets/video/hero-848.av1.mp4 | ✅ | 200 video/mp4 |
 | asset reachable /assets/video/hero-848.mp4 | ✅ | 200 video/mp4 |
 | asset reachable /assets/img/chef-800.avif | ✅ | 200 image/avif |
 | asset reachable /assets/fonts/manrope-latin-wght-normal.woff2 | ✅ | 200 font/woff2 |
-| asset reachable /review/ | ✅ | 200 text/html; charset=utf-8 |
+| asset reachable /it/ | ✅ | 200 text/html; charset=utf-8 |
+| asset reachable /en/ | ✅ | 200 text/html; charset=utf-8 |
+| asset reachable /de/ | ✅ | 200 text/html; charset=utf-8 |
+| asset reachable /fr/ | ✅ | 200 text/html; charset=utf-8 |
+| asset reachable /es/ | ✅ | 200 text/html; charset=utf-8 |
 | menu uncertainties preserved (2 missing prices, alcohol warning, 14 allergens, 12 frozen markers, price disclaimer) | ✅ | {"missing":2,"alcohol":1,"allergens":14,"frozen":12,"disclaimer":true,"reviewsQuotes":0,"credit":true,"ribbon":true} |
 | no third-party review quotes; video credit + demo ribbon present | ✅ |  |
-| desktop hero video plays (muted, inline) | ✅ | hero-848.av1.mp4 t=3.06s |
+| desktop hero video plays (muted, inline) | ✅ | hero-848.av1.mp4 t=3.01s |
 | video pause control works | ✅ |  |
 | gallery lightbox opens | ✅ |  |
 | lightbox keyboard navigation | ✅ |  |
@@ -89,10 +98,10 @@ Rulat cu `node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-1
 | axe WCAG 2.1 AA · desktop · dark: no critical/serious violations | ✅ | 0 violations |
 | axe WCAG 2.1 AA · mobile · light: no critical/serious violations | ✅ | 0 violations |
 | axe WCAG 2.1 AA · mobile · dark: no critical/serious violations | ✅ | 0 violations |
-| perf mobile-4G: LCP 2164 ms (target < 2500) | ✅ | FCP 732 ms · 603 KB / 9 req before scroll |
-| perf mobile-4G: CLS 0.0113 (target < 0.1) | ✅ |  |
+| perf mobile-4G: LCP 2176 ms (target < 2500) | ✅ | FCP 696 ms · 603 KB / 9 req before scroll |
+| perf mobile-4G: CLS 0.0139 (target < 0.1) | ✅ |  |
 | perf desktop-cable: LCP 272 ms (target < 2500) | ✅ | FCP 272 ms · 924 KB / 10 req before scroll |
-| perf desktop-cable: CLS 0.0075 (target < 0.1) | ✅ |  |
+| perf desktop-cable: CLS 0.0073 (target < 0.1) | ✅ |  |
 
 ## Accesibilitate (axe-core 4.10 · WCAG 2.0/2.1 A + AA + best practices)
 
@@ -109,8 +118,8 @@ Implementat: skip link, landmark-uri, ierarhie de titluri, `lang` pe pagină și
 
 | Profil | LCP | FCP | CLS | Transfer inițial | Cereri |
 |---|---|---|---|---|---|
-| Mobil Pixel 7 · ~2,4 Mbps / 150 ms RTT · CPU 4× | **2164 ms** | 732 ms | 0.0113 | 603 KB | 9 |
-| Desktop 1440 · 5 Mbps / 28 ms · CPU 1× | **272 ms** | 272 ms | 0.0075 | 924 KB (incl. începutul video AV1) | 10 |
+| Mobil Pixel 7 · ~2,4 Mbps / 150 ms RTT · CPU 4× | **2176 ms** | 696 ms | 0.0139 | 603 KB | 9 |
+| Desktop 1440 · 5 Mbps / 28 ms · CPU 1× | **272 ms** | 272 ms | 0.0073 | 924 KB (incl. începutul video AV1) | 10 |
 
 - HTML per limbă: 151 KB brut / **29 KB gzip** (CSS + JS inline, meniul complet randat static, sprite SVG). Fără framework și fără dependențe la rulare.
 - LCP pe mobil: fotografia autentică a chef-ului (AVIF, preîncărcată cu `imagesrcset` și `fetchpriority=high`). Pe desktop: posterul video (13 KB AVIF).

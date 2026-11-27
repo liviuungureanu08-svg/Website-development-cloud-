@@ -491,11 +491,14 @@ rmSync(DIST, { recursive: true, force: true });
 mkdirSync(join(DIST, "assets", "fonts"), { recursive: true });
 mkdirSync(join(DIST, "assets", "img"), { recursive: true });
 cpSync(join(ROOT, "src", "fonts"), join(DIST, "assets", "fonts"), { recursive: true });
+// pages are generated first so only media actually referenced by a page is copied (no stray public files)
+const PAGES = Object.fromEntries(LANGS.map((l) => [l, page(l)]));
+const ALL_HTML = Object.values(PAGES).join("\n");
 if (HAS_MEDIA) {
-  for (const f of readdirSync(ENH)) if (/\.(avif|webp|jpg|png)$/.test(f)) cpSync(join(ENH, f), join(DIST, "assets", "img", f));
+  for (const f of readdirSync(ENH)) if (/\.(avif|webp|jpg|png)$/.test(f) && ALL_HTML.includes(`assets/img/${f}`)) cpSync(join(ENH, f), join(DIST, "assets", "img", f));
   if (existsSync(join(ENH, "video"))) cpSync(join(ENH, "video"), join(DIST, "assets", "video"), { recursive: true });
 }
-for (const l of LANGS) { mkdirSync(join(DIST, l), { recursive: true }); writeFileSync(join(DIST, l, "index.html"), page(l)); }
+for (const l of LANGS) { mkdirSync(join(DIST, l), { recursive: true }); writeFileSync(join(DIST, l, "index.html"), PAGES[l]); }
 writeFileSync(join(DIST, "index.html"), rootPage());
 writeFileSync(join(DIST, "robots.txt"), PRODUCTION ? `User-agent: *\nAllow: /\n${SITE_URL ? `Sitemap: ${SITE_URL}/sitemap.xml\n` : ""}` : "User-agent: *\nDisallow: /\n");
 // ------------------------------------------------------------------ Netlify (static hosting) config
@@ -527,7 +530,6 @@ writeFileSync(join(DIST, "_redirects"), `# bare language paths -> canonical trai
 /de  /de/  301
 /fr  /fr/  301
 /es  /es/  301
-/review  /review/  301
 # convenience aliases
 /menu  /#menu  302
 /:lang/menu  /:lang/#menu  302
@@ -540,13 +542,16 @@ writeFileSync(join(DIST, "404.html"), `<!doctype html><html lang="it"><head><met
 if (SITE_URL) writeFileSync(join(DIST, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">${LANGS.map((l) => `<url><loc>${SITE_URL}/${l}/</loc>${LANGS.map((a) => `<xhtml:link rel="alternate" hreflang="${a}" href="${SITE_URL}/${a}/"/>`).join("")}</url>`).join("")}</urlset>\n`);
 
 // ------------------------------------------------------------------ owner review page (before/after)
+// PRIVATE: written OUTSIDE dist/ so it can never reach the public deployment (review-private/ is gitignored)
 const CMP = join(ROOT, "media", "compare");
+const REVIEW = join(ROOT, "review-private");
 if (existsSync(CMP)) {
-  mkdirSync(join(DIST, "review", "img"), { recursive: true });
-  for (const f of readdirSync(CMP)) if (/(-before|-after)\.jpg$|^video-frame-.*\.jpg$/.test(f)) cpSync(join(CMP, f), join(DIST, "review", "img", f));
+  rmSync(REVIEW, { recursive: true, force: true });
+  mkdirSync(join(REVIEW, "img"), { recursive: true });
+  for (const f of readdirSync(CMP)) if (/(-before|-after)\.jpg$|^video-frame-.*\.jpg$/.test(f)) cpSync(join(CMP, f), join(REVIEW, "img", f));
   const pairs = media.images.filter((m) => existsSync(join(CMP, `${m.id}-before.jpg`)));
   const frames = readdirSync(CMP).filter((f) => f.startsWith("video-frame-")).sort();
-  writeFileSync(join(DIST, "review", "index.html"), `<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Scalia · Prima / Dopo</title>
+  writeFileSync(join(REVIEW, "index.html"), `<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Scalia · Prima / Dopo</title>
 <style>${minifyCss(`body{margin:0;background:#16110e;color:#f4ecdf;font:16px/1.6 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:2rem 1rem 4rem}h1{font:400 2.4rem Georgia,serif;margin:.2em 0}p{color:#c7b6a4;max-width:70ch}
 .ba{position:relative;margin:2.5rem 0 .5rem;border-radius:10px;overflow:hidden;user-select:none;touch-action:pan-y}.ba img{display:block;width:100%;height:auto}.ba .after{position:absolute;inset:0;clip-path:inset(0 0 0 var(--x,50%))}
 .ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}.ba .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;background:#d8a443;pointer-events:none}.ba .bar::after{content:"⇆";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#d8a443;color:#16110e;border-radius:50%;width:38px;height:38px;display:grid;place-items:center;font-weight:700}
@@ -563,6 +568,6 @@ ${pairs.map((m) => `<figure><div class="ba" style="--x:50%"><img src="img/${m.id
 
 const ds = menuDataset();
 writeFileSync(join(ROOT, "data", "menu.json"), JSON.stringify(ds, null, 2));
-writeFileSync(join(DIST, "assets", "menu.json"), JSON.stringify(ds));
+// data/menu.json (with review queue, source texts, legacy prices) is internal: NOT copied to dist/
 writeFileSync(join(ROOT, "docs", "04-translation-coverage.md"), translationReport(ds));
 console.log(`built ${LANGS.length} pages · ${ds.items.length} menu items · ${Object.keys(G).length} glossary terms · media=${HAS_MEDIA}`);

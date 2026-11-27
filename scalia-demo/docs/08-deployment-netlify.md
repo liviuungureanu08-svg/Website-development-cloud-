@@ -5,10 +5,24 @@
 - **Ce se publică:** exact folderul `dist/` validat local (85/85 verificări), arhivat și trimis prin **Netlify API**. Netlify nu rulează niciun build, așa că ce s-a testat este exact ce ajunge online.
 - **Configurație:** `dist/_headers` (CSP, HSTS, `X-Robots-Tag: noindex`, cache), `dist/_redirects` (`/de` → `/de/`, `/menu` → `/#menu`) și `dist/404.html`. Fișierele sunt în folderul publicat, deci Netlify le aplică la orice tip de deploy.
 - **HTTPS:** automat. Subdomeniul `*.netlify.app` are certificat TLS, iar Netlify redirecționează `http://` → `https://`. HSTS e setat în `_headers`.
-- **Rutare:** `/` alege limba (browser sau preferința salvată); `/it/`, `/en/`, `/de/`, `/fr/`, `/es/` sunt adrese directe; `/?lang=fr` forțează franceza; `/review/` este pagina înainte/după.
+- **Rutare:** `/` alege limba (browser sau preferința salvată); `/it/`, `/en/`, `/de/`, `/fr/`, `/es/` sunt adrese directe; `/?lang=fr` forțează franceza. Materialele interne (pagina înainte/după, comparațiile, setul de date cu coada de revizuire) **nu** sunt publicate.
 - **Siguranță:** scriptul `tools/deploy_netlify.mjs` **refuză** să publice dacă lipsește bannerul demo sau `noindex`, dacă vreun test pică, dacă rezultatele testelor sunt mai vechi decât build-ul, sau dacă lipsește flag-ul explicit `--confirm-publish`.
 
 De ce nu prin GitHub: repository-ul este public, iar media nu sunt commise (vezi `02`). În plus, pipeline-ul de imagini și video are nevoie de OpenCV și ffmpeg, care nu există în build-ul Netlify. Deploy-ul direct din build-ul validat e mai sigur și nu cere un PC.
+
+## Ce se publică, exact (allowlist)
+
+Scriptul de deploy **nu** arhivează folderul întreg. Arhivează doar fișierele care trec un allowlist strict:
+
+| Permis | Fișiere |
+|---|---|
+| Pagini | `index.html` (alegerea limbii), `it/ en/ de/ fr/ es/index.html`, `404.html` |
+| Configurație Netlify | `_headers`, `_redirects`, `robots.txt` |
+| Media site | `assets/img/*` (doar variantele referite de pagini), `assets/video/hero-*` și posterul, `assets/fonts/*.woff2` + licențele OFL |
+
+Publicarea este **refuzată** dacă în `dist/` apare orice alt fișier, sau ceva care conține `review`, `before`, `after`, `compare`, `screenshot`, `originals` ori `menu.json`, ori fișiere `.md`, `.csv`, `.pdf`. Este refuzată și dacă un fișier media nu e folosit de nicio pagină, sau dacă arhiva diferă de manifest. Lista exactă, cu mărime și hash pentru fiecare fișier: `docs/08-public-deploy-manifest.txt` (**173 de fișiere, ~17 MB**).
+
+Rămân **doar în pachetul privat**: `review-private/` (înainte/după), `media/compare/`, `media/screenshots*/`, `data/menu.json` (cu `reviewQueue`, textele sursă și prețurile vechi) și rapoartele din `docs/`.
 
 ## Pașii dvs. pe telefon (≈5 minute)
 
@@ -17,9 +31,10 @@ De ce nu prin GitHub: repository-ul este public, iar media nu sunt commise (vezi
    - *Description*: `Scalia demo deploy`
    - *Expiration*: cea mai scurtă opțiune disponibilă (de ex. 7 zile)
    - **Generate token** → **Copy**. Tokenul apare o singură dată.
-3. **Trimiteți tokenul în siguranță.** În conversația cu mine, scrieți **„APROB PUBLICAREA”** și, opțional, numele dorit pentru site (implicit `scalia-concept-demo` → `https://scalia-concept-demo.netlify.app`). Vă voi afișa un **formular securizat** pentru `api.netlify.com`: lipiți tokenul **acolo, nu în chat**. Eu nu văd valoarea; proxy-ul sesiunii o adaugă automat la cererile către Netlify.
-4. **Aprobați accesul la rețea.** Când vă cer să permit domeniul site-ului (`scalia-concept-demo.netlify.app`), aprobați. Altfel nu pot verifica site-ul public.
-5. **După publicare:** primiți URL-ul HTTPS și raportul de verificare (mobil și desktop). Recomandat apoi: **revocați tokenul** (User settings → Applications → Personal access tokens → Delete). Site-ul rămâne online.
+3. **Introduceți tokenul în formularul securizat.** Formularul aparține platformei Claude și este afișat pentru `api.netlify.com`. Lipiți tokenul **doar acolo, niciodată în chat**. Eu nu văd valoarea: tokenul e salvat criptat în mediul sesiunii, iar proxy-ul îl adaugă automat doar la cererile către `api.netlify.com`. Pot verifica doar că tokenul funcționează (citesc numele contului), fără să public nimic.
+4. **Aprobați publicarea:** scrieți exact **„APROB PUBLICAREA”** (opțional cu numele dorit pentru site; implicit `scalia-concept-demo` → `https://scalia-concept-demo.netlify.app`).
+5. **Aprobați accesul la rețea.** Când vă cer să permit domeniul site-ului (`scalia-concept-demo.netlify.app`), aprobați. Altfel nu pot verifica site-ul public.
+6. **După publicare:** primiți URL-ul HTTPS și raportul de verificare (mobil și desktop). Recomandat apoi: **revocați tokenul** (User settings → Applications → Personal access tokens → Delete). Site-ul rămâne online.
 
 ## Ce fac eu după aprobare
 

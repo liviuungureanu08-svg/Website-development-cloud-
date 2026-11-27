@@ -17,7 +17,7 @@ Toți pașii sunt **globali sau tonali**, deterministici și reproductibili. **N
 
 Rezultat: 17 imagini × 2–3 lățimi × 3 formate, în total aproximativ 14 MB pentru toate variantele. Un telefon descarcă doar varianta potrivită: de exemplu, `chef-800.avif` are aproximativ 60 KB.
 
-**Comparații înainte/după:** `media/compare/*-before-after.jpg` (side-by-side) și pagina interactivă cu slider `dist/review/index.html`.
+**Comparații înainte/după:** `media/compare/*-before-after.jpg` (side-by-side) și pagina interactivă cu slider `review-private/index.html` (**privată**: nu face parte din site-ul public, ci doar din pachetul de revizuire).
 
 **Evaluare onestă:** sursele sunt deja fotografii de telefon bune, cu zgomot mic (σ mediu ~1). Îmbunătățirea este **subtilă**: curăță zgomotul și artefactele JPEG, dă un contrast puțin mai bun și o culoare mai coerentă între imagini. **Nu crește rezoluția reală.** Cea mai mare imagine utilă are 2048 px. Cea mai slabă sursă folosită este `spread` (581×725), afișată doar în galerie, la dimensiune mică.
 

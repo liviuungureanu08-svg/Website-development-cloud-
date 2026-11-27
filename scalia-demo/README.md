@@ -43,6 +43,6 @@ docs/   01 asset inventory · 02 provenance & rights · 03 menu dataset · 04 tr
 
 ## Deployment (Netlify)
 
-The validated `dist/` is deployed as-is via the Netlify API: `tools/deploy_netlify.mjs` (dry run by default; it publishes only with `--confirm-publish` and refuses if any check fails or the demo ribbon/noindex is missing). `dist/_headers` sets CSP/HSTS/noindex and `dist/_redirects` handles routing. Android-only guide: `docs/08-deployment-netlify.md`. Live verification: `BASE_URL=https://… node tools/validate.mjs`.
+The validated `dist/` is deployed as-is via the Netlify API: `tools/deploy_netlify.mjs` (dry run by default; it publishes only with `--confirm-publish` and refuses if any check fails or the demo ribbon/noindex is missing). `dist/_headers` sets CSP/HSTS/noindex and `dist/_redirects` handles routing. Only allowlisted customer-facing files are uploaded (manifest: `docs/08-public-deploy-manifest.txt`); internal review material (`review-private/`, before/after, `data/menu.json`) never reaches the public site. Android-only guide: `docs/08-deployment-netlify.md`. Live verification: `BASE_URL=https://… node tools/validate.mjs`.
 
 Official-site build (removes demo ribbon and `noindex`, adds canonical/hreflang/sitemap): `SITE_URL=https://… node tools/build.mjs --production`.

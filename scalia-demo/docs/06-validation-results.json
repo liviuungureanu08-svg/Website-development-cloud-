@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-27T21:07:25.318Z",
+  "date": "2026-11-27T21:24:00.781Z",
   "target": "http://127.0.0.1:8799",
   "browser": "Chromium 158.0.8127.36",
   "checks": [
@@ -309,6 +309,31 @@
       "detail": ""
     },
     {
+      "name": "internal material NOT served publicly: /review/",
+      "ok": true,
+      "detail": "404"
+    },
+    {
+      "name": "internal material NOT served publicly: /review/index.html",
+      "ok": true,
+      "detail": "404"
+    },
+    {
+      "name": "internal material NOT served publicly: /assets/menu.json",
+      "ok": true,
+      "detail": "404"
+    },
+    {
+      "name": "internal material NOT served publicly: /review/img/chef-before.jpg",
+      "ok": true,
+      "detail": "404"
+    },
+    {
+      "name": "deploy allowlist: public build contains only customer-facing files, all referenced",
+      "ok": true,
+      "detail": "173 files"
+    },
+    {
       "name": "asset reachable /assets/video/hero-848.av1.mp4",
       "ok": true,
       "detail": "200 video/mp4"
@@ -329,7 +354,27 @@
       "detail": "200 font/woff2"
     },
     {
-      "name": "asset reachable /review/",
+      "name": "asset reachable /it/",
+      "ok": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "asset reachable /en/",
+      "ok": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "asset reachable /de/",
+      "ok": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "asset reachable /fr/",
+      "ok": true,
+      "detail": "200 text/html; charset=utf-8"
+    },
+    {
+      "name": "asset reachable /es/",
       "ok": true,
       "detail": "200 text/html; charset=utf-8"
     },
@@ -346,7 +391,7 @@
     {
       "name": "desktop hero video plays (muted, inline)",
       "ok": true,
-      "detail": "hero-848.av1.mp4 t=3.06s"
+      "detail": "hero-848.av1.mp4 t=3.01s"
     },
     {
       "name": "video pause control works",
@@ -409,12 +454,12 @@
       "detail": "0 violations"
     },
     {
-      "name": "perf mobile-4G: LCP 2164 ms (target < 2500)",
+      "name": "perf mobile-4G: LCP 2176 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 732 ms · 603 KB / 9 req before scroll"
+      "detail": "FCP 696 ms · 603 KB / 9 req before scroll"
     },
     {
-      "name": "perf mobile-4G: CLS 0.0113 (target < 0.1)",
+      "name": "perf mobile-4G: CLS 0.0139 (target < 0.1)",
       "ok": true,
       "detail": ""
     },
@@ -424,19 +469,19 @@
       "detail": "FCP 272 ms · 924 KB / 10 req before scroll"
     },
     {
-      "name": "perf desktop-cable: CLS 0.0075 (target < 0.1)",
+      "name": "perf desktop-cable: CLS 0.0073 (target < 0.1)",
       "ok": true,
       "detail": ""
     }
   ],
   "perf": {
     "mobile-4G": {
-      "lcp": 2164,
-      "cls": 0.0113,
+      "lcp": 2176,
+      "cls": 0.0139,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 732,
-      "dom": 658,
-      "loadEventMs": 2322,
+      "fcp": 696,
+      "dom": 624,
+      "loadEventMs": 2348,
       "initialTransferKB": 603,
       "requests": 9,
       "byType": {
@@ -453,11 +498,11 @@
     },
     "desktop-cable": {
       "lcp": 272,
-      "cls": 0.0075,
+      "cls": 0.0073,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
       "fcp": 272,
-      "dom": 212,
-      "loadEventMs": 756,
+      "dom": 216,
+      "loadEventMs": 758,
       "initialTransferKB": 924,
       "requests": 10,
       "byType": {

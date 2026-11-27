@@ -4,13 +4,15 @@
 //
 //   node tools/deploy_netlify.mjs --check                       verify token / API access only
 //   node tools/deploy_netlify.mjs --site scalia-concept-demo    dry run: shows what would be deployed
+//        [--list] prints every public file · [--save-zip <path>] keeps a copy of the exact public zip
 //   node tools/deploy_netlify.mjs --site scalia-concept-demo --confirm-publish   creates/reuses the site and PUBLISHES
 //
 // Auth: NETLIFY_AUTH_TOKEN env var (personal access token). In the Claude Code cloud session the
 // token is injected by the network proxy, so a placeholder value is used here and never logged.
 // Requires Node >= 22.21 with NODE_USE_ENV_PROXY=1 when running behind an HTTPS proxy.
 import { execFileSync } from "node:child_process";
-import { readFileSync, existsSync, statSync, writeFileSync, mkdtempSync } from "node:fs";
+import { readFileSync, existsSync, statSync, writeFileSync, mkdtempSync, readdirSync, copyFileSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { join, dirname } from "node:path";
 import { tmpdir } from "node:os";
 import { fileURLToPath } from "node:url";
@@ -30,6 +32,34 @@ async function api(path, init = {}) {
   let body; try { body = JSON.parse(text); } catch { body = text; }
   if (!r.ok) throw new Error(`${init.method || "GET"} ${path} → ${r.status} ${typeof body === "string" ? body.slice(0, 200) : JSON.stringify(body).slice(0, 300)}`);
   return body;
+}
+
+// ---- PUBLIC FILE ALLOWLIST: only customer-facing website files may ever be uploaded.
+const ALLOW = [
+  /^index\.html$/, /^(it|en|de|fr|es)\/index\.html$/, /^404\.html$/, /^_headers$/, /^_redirects$/, /^robots\.txt$/,
+  /^assets\/img\/[a-z0-9-]+-\d+\.(avif|webp|jpg|png)$/,
+  /^assets\/video\/hero-(848|640)(\.av1)?\.(mp4|webm)$/, /^assets\/video\/hero-poster-848\.(avif|webp|jpg)$/,
+  /^assets\/fonts\/[a-z0-9-]+\.woff2$/, /^assets\/fonts\/OFL-[A-Za-z]+\.txt$/,
+];
+const DENY = /(review|before|after|compare|screenshot|originals|menu\.json|\.md$|\.csv$|\.pdf$|\.log$|\.zip$|\.mjs$|\.py$|\.sh$)/i;
+
+function walk(dir, base = "") {
+  return readdirSync(join(dir, base), { withFileTypes: true }).flatMap((e) => {
+    const rel = base ? `${base}/${e.name}` : e.name;
+    return e.isDirectory() ? walk(dir, rel) : [rel];
+  });
+}
+
+export function publicManifest() {
+  const files = walk(DIST).sort();
+  const denied = files.filter((f) => DENY.test(f));
+  const unexpected = files.filter((f) => !ALLOW.some((re) => re.test(f)));
+  if (denied.length || unexpected.length) throw new Error(`refusing: non-public files in dist/: ${[...new Set([...denied, ...unexpected])].join(", ")}`);
+  // every image/video/font must be referenced by a page (no orphaned or stray media)
+  const pages = ["index.html", "404.html", ...["it", "en", "de", "fr", "es"].map((l) => `${l}/index.html`)].map((f) => readFileSync(join(DIST, f), "utf8")).join("\n");
+  const orphans = files.filter((f) => f.startsWith("assets/") && !f.endsWith(".txt") && !pages.includes(f.replace(/^assets\//, "assets/").split("/").pop()));
+  if (orphans.length) throw new Error(`refusing: assets not referenced by any page: ${orphans.join(", ")}`);
+  return files.map((f) => { const b = readFileSync(join(DIST, f)); return { path: f, bytes: b.length, sha256: createHash("sha256").update(b).digest("hex").slice(0, 16) }; });
 }
 
 function preflight() {
@@ -55,11 +85,24 @@ async function main() {
   const name = opt("--site");
   if (!name || !/^[a-z0-9-]{3,63}$/.test(name)) throw new Error("use --site <lowercase-name> (letters, digits, dashes)");
   const nChecks = preflight();
+  const manifest = publicManifest();
   const tmp = mkdtempSync(join(tmpdir(), "scalia-deploy-"));
   const zip = join(tmp, "site.zip");
-  execFileSync("zip", ["-qr", "-X", zip, "."], { cwd: DIST });
+  // zip ONLY the allowlisted files, by explicit path (never the whole folder)
+  writeFileSync(join(tmp, "files.txt"), manifest.map((m) => m.path).join("\n") + "\n");
+  execFileSync("zip", ["-q", "-X", zip, "-@"], { cwd: DIST, input: readFileSync(join(tmp, "files.txt")) });
+  const inZip = execFileSync("unzip", ["-Z1", zip]).toString().trim().split("\n").sort();
+  if (JSON.stringify(inZip) !== JSON.stringify(manifest.map((m) => m.path))) throw new Error("refusing: zip content differs from the public manifest");
   const size = statSync(zip).size;
-  console.log(`preflight OK (${nChecks} validation checks passing) · package ${(size / 1048576).toFixed(1)} MB · target https://${name}.netlify.app`);
+  const total = manifest.reduce((a, m) => a + m.bytes, 0);
+  writeFileSync(join(ROOT, "docs", "08-public-deploy-manifest.txt"),
+    `# Public Netlify deployment manifest — the ONLY files uploaded (${manifest.length} files, ${(total / 1048576).toFixed(1)} MB)\n# generated ${new Date().toISOString()} by tools/deploy_netlify.mjs · path  bytes  sha256[0:16]\n` +
+    manifest.map((m) => `${m.path}\t${m.bytes}\t${m.sha256}`).join("\n") + "\n");
+  const byDir = manifest.reduce((a, m) => { const k = m.path.includes("/") ? m.path.split("/").slice(0, 2).join("/") : "(root)"; a[k] = (a[k] || 0) + 1; return a; }, {});
+  console.log(`public manifest: ${manifest.length} files · ${JSON.stringify(byDir)}`);
+  console.log(`preflight OK (${nChecks} validation checks passing) · zip ${(size / 1048576).toFixed(1)} MB · target https://${name}.netlify.app`);
+  if (flag("--list")) { console.log(manifest.map((m) => "  " + m.path).join("\n")); }
+  if (opt("--save-zip")) { copyFileSync(zip, opt("--save-zip")); console.log(`public zip saved: ${opt("--save-zip")}`); }
   if (!flag("--confirm-publish")) { console.log("DRY RUN — nothing published. Add --confirm-publish after explicit approval."); return; }
 
   let site = (await api(`/sites?name=${encodeURIComponent(name)}&filter=all`)).find((s) => s.name === name);
@@ -75,4 +118,4 @@ async function main() {
   console.log(`PUBLISHED ${out.url}\nadmin: ${out.admin_url}`);
 }
 
-main().catch((e) => { console.error("ERROR:", e.message.replace(TOKEN, "***")); process.exitCode = 1; });
+if (import.meta.url === `file://${process.argv[1]}`) main().catch((e) => { console.error("ERROR:", e.message.replace(TOKEN, "***")); process.exitCode = 1; });

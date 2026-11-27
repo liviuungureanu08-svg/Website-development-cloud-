@@ -3,6 +3,7 @@
 # Re-create them locally with `npm run media` (see docs/02 and docs/08).
 media/
 dist/
+review-private/
 node_modules/
 *.zip
 .DS_Store
