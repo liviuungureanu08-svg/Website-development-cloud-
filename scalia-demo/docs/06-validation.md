@@ -1,6 +1,6 @@
 # Validare în browser și performanță (build local, configurație Netlify emulată)
 
-Rulat cu `node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-11-28 13:29 UTC. Rezultate brute: `06-validation-results.json`.
+Rulat cu `node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-11-28 13:34 UTC. Rezultate brute: `06-validation-results.json`.
 
 **Rezultat: 162/162 verificări trecute.**
 
@@ -132,7 +132,7 @@ Rulat cu `node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-1
 | asset reachable /es/ | ✅ | 200 text/html; charset=utf-8 |
 | menu uncertainties preserved (2 missing prices, alcohol warning, 14 allergens, 12 frozen markers, price disclaimer) | ✅ | {"missing":2,"alcohol":1,"allergens":14,"frozen":12,"disclaimer":true,"reviewsQuotes":0,"credit":true,"ribbon":true} |
 | no third-party review quotes; video credit + demo ribbon present | ✅ |  |
-| 25 languages: identical prices to the Italian menu (all items, all variants) | ✅ | 97 prices × 25 |
+| 25 languages: identical prices to the Italian menu, all shown with the € symbol | ✅ | 97 prices × 25 |
 | 25 languages: 95 items, 14 allergens (+Italian names), 12 frozen, 2 missing prices, alcohol warning, translation notice, 25-language selector | ✅ |  |
 | 25 languages: no horizontal overflow at 360, 390 and 1440 px | ✅ |  |
 | 25 languages: menu CTA visible on the first mobile screen | ✅ |  |
@@ -145,7 +145,7 @@ Rulat cu `node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-1
 | selector: keyboard (type + arrows + Enter) switches language | ✅ |  |
 | selector choice is remembered on the next visit (overrides browser language) | ✅ |  |
 | selector dialog: axe WCAG 2.1 AA, no violations | ✅ |  |
-| desktop hero video plays (muted, inline) | ✅ | hero-848.av1.mp4 t=3.01s |
+| desktop hero video plays (muted, inline) | ✅ | hero-848.av1.mp4 t=3.04s |
 | video pause control works | ✅ |  |
 | gallery lightbox opens | ✅ |  |
 | lightbox keyboard navigation | ✅ |  |
@@ -162,14 +162,14 @@ Rulat cu `node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-1
 | axe WCAG 2.1 AA · mobile · ja: no critical/serious violations | ✅ | 0 violations |
 | axe WCAG 2.1 AA · mobile · ru: no critical/serious violations | ✅ | 0 violations |
 | axe WCAG 2.1 AA · mobile · zh-hant: no critical/serious violations | ✅ | 0 violations |
-| perf mobile-4G: LCP 2008 ms (target < 2500) | ✅ | FCP 952 ms · 649 KB / 12 req before scroll |
-| perf mobile-4G: CLS 0.0305 (target < 0.1) | ✅ |  |
-| perf mobile-4G-ar: LCP 1892 ms (target < 2500) | ✅ | FCP 1144 ms · 666 KB / 12 req before scroll |
+| perf mobile-4G: LCP 2020 ms (target < 2500) | ✅ | FCP 1016 ms · 649 KB / 12 req before scroll |
+| perf mobile-4G: CLS 0.0004 (target < 0.1) | ✅ |  |
+| perf mobile-4G-ar: LCP 1860 ms (target < 2500) | ✅ | FCP 1268 ms · 666 KB / 12 req before scroll |
 | perf mobile-4G-ar: CLS 0.0005 (target < 0.1) | ✅ |  |
-| perf mobile-4G-ja: LCP 1632 ms (target < 2500) | ✅ | FCP 1252 ms · 574 KB / 11 req before scroll |
+| perf mobile-4G-ja: LCP 1408 ms (target < 2500) | ✅ | FCP 1388 ms · 574 KB / 11 req before scroll |
 | perf mobile-4G-ja: CLS 0 (target < 0.1) | ✅ |  |
-| perf desktop-cable: LCP 380 ms (target < 2500) | ✅ | FCP 380 ms · 970 KB / 13 req before scroll |
-| perf desktop-cable: CLS 0.0061 (target < 0.1) | ✅ |  |
+| perf desktop-cable: LCP 364 ms (target < 2500) | ✅ | FCP 364 ms · 970 KB / 13 req before scroll |
+| perf desktop-cable: CLS 0.0072 (target < 0.1) | ✅ |  |
 
 ## Accesibilitate (axe-core 4.10 · WCAG 2.0/2.1 A + AA + best practices)
 
@@ -190,8 +190,8 @@ Implementat: skip link, landmark-uri, ierarhie de titluri, `lang` pe pagină și
 
 | Profil | LCP | FCP | CLS | Transfer inițial | Cereri |
 |---|---|---|---|---|---|
-| Mobil Pixel 7 · ~2,4 Mbps / 150 ms RTT · CPU 4× | **2008 ms** | 952 ms | 0.0305 | 649 KB | 12 |
-| Desktop 1440 · 5 Mbps / 28 ms · CPU 1× | **380 ms** | 380 ms | 0.0061 | 970 KB (incl. începutul video AV1) | 13 |
+| Mobil Pixel 7 · ~2,4 Mbps / 150 ms RTT · CPU 4× | **2020 ms** | 1016 ms | 0.0004 | 649 KB | 12 |
+| Desktop 1440 · 5 Mbps / 28 ms · CPU 1× | **364 ms** | 364 ms | 0.0072 | 970 KB (incl. începutul video AV1) | 13 |
 
 - HTML per limbă: 175 KB brut / **34 KB gzip** (CSS + JS inline, meniul complet randat static, sprite SVG). Fără framework și fără dependențe la rulare.
 - LCP pe mobil: fotografia autentică a chef-ului (AVIF, preîncărcată cu `imagesrcset` și `fetchpriority=high`). Pe desktop: posterul video (13 KB AVIF).
