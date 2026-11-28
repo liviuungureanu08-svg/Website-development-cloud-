@@ -14,7 +14,7 @@ export const LANG_META = {
 export const UI = {
   it: {
     metaTitle: "Scalia Comida Mexicana · Ristorante messicano a Catania, Via Umberto I",
-    metaDesc: "Cucina messicana autentica dello chef Manuel Scalia nel centro di Catania. Menù in 5 lingue, tacos, burritos, enchiladas, mezcal e sangria della casa.",
+    metaDesc: "Cucina messicana autentica dello chef Manuel Scalia nel centro di Catania. Menù in 25 lingue, tacos, burritos, enchiladas, mezcal e sangria della casa.",
     reviewsLink: "Leggi le recensioni",
     menuDisclaimer: "Trascrizione del men\u00f9 in sala: prezzi e disponibilit\u00e0 possono variare, fa fede il men\u00f9 del ristorante.",
     skip: "Vai al contenuto",
@@ -110,7 +110,7 @@ export const UI = {
   },
   en: {
     metaTitle: "Scalia Comida Mexicana · Mexican restaurant in Catania, Via Umberto I",
-    metaDesc: "Authentic Mexican cooking by chef Manuel Scalia in central Catania. Menu in 5 languages: tacos, burritos, enchiladas, mezcal and house sangria.",
+    metaDesc: "Authentic Mexican cooking by chef Manuel Scalia in central Catania. Menu in 25 languages: tacos, burritos, enchiladas, mezcal and house sangria.",
     reviewsLink: "Read the reviews",
     menuDisclaimer: "Transcribed from the in-house menu: prices and availability may change; the restaurant's own menu prevails.",
     skip: "Skip to content",
@@ -206,7 +206,7 @@ export const UI = {
   },
   de: {
     metaTitle: "Scalia Comida Mexicana · Mexikanisches Restaurant in Catania, Via Umberto I",
-    metaDesc: "Authentische mexikanische Küche von Chef Manuel Scalia im Zentrum von Catania. Speisekarte in 5 Sprachen: Tacos, Burritos, Enchiladas, Mezcal und Haus-Sangria.",
+    metaDesc: "Authentische mexikanische Küche von Chef Manuel Scalia im Zentrum von Catania. Speisekarte in 25 Sprachen: Tacos, Burritos, Enchiladas, Mezcal und Haus-Sangria.",
     reviewsLink: "Bewertungen lesen",
     menuDisclaimer: "Abschrift der Speisekarte im Restaurant: Preise und Verf\u00fcgbarkeit k\u00f6nnen sich \u00e4ndern; ma\u00dfgeblich ist die Karte vor Ort.",
     skip: "Zum Inhalt springen",
@@ -302,7 +302,7 @@ export const UI = {
   },
   fr: {
     metaTitle: "Scalia Comida Mexicana · Restaurant mexicain à Catane, Via Umberto I",
-    metaDesc: "Cuisine mexicaine authentique du chef Manuel Scalia au centre de Catane. Carte en 5 langues : tacos, burritos, enchiladas, mezcal et sangria maison.",
+    metaDesc: "Cuisine mexicaine authentique du chef Manuel Scalia au centre de Catane. Carte en 25 langues : tacos, burritos, enchiladas, mezcal et sangria maison.",
     reviewsLink: "Lire les avis",
     menuDisclaimer: "Transcription de la carte du restaurant : prix et disponibilit\u00e9s peuvent varier ; la carte sur place fait foi.",
     skip: "Aller au contenu",
@@ -398,7 +398,7 @@ export const UI = {
   },
   es: {
     metaTitle: "Scalia Comida Mexicana · Restaurante mexicano en Catania, Via Umberto I",
-    metaDesc: "Auténtica cocina mexicana del chef Manuel Scalia en el centro de Catania. Carta en 5 idiomas: tacos, burritos, enchiladas, mezcal y sangría de la casa.",
+    metaDesc: "Auténtica cocina mexicana del chef Manuel Scalia en el centro de Catania. Carta en 25 idiomas: tacos, burritos, enchiladas, mezcal y sangría de la casa.",
     reviewsLink: "Leer las rese\u00f1as",
     menuDisclaimer: "Transcripci\u00f3n de la carta del restaurante: precios y disponibilidad pueden variar; prevalece la carta del local.",
     skip: "Ir al contenido",

@@ -1,0 +1,1342 @@
+{
+ "ui.metaTitle": {
+  "it": "Scalia Comida Mexicana · Ristorante messicano a Catania, Via Umberto I",
+  "en": "Scalia Comida Mexicana · Mexican restaurant in Catania, Via Umberto I"
+ },
+ "ui.metaDesc": {
+  "it": "Cucina messicana autentica dello chef Manuel Scalia nel centro di Catania. Menù in 25 lingue, tacos, burritos, enchiladas, mezcal e sangria della casa.",
+  "en": "Authentic Mexican cooking by chef Manuel Scalia in central Catania. Menu in 25 languages: tacos, burritos, enchiladas, mezcal and house sangria."
+ },
+ "ui.reviewsLink": {
+  "it": "Leggi le recensioni",
+  "en": "Read the reviews"
+ },
+ "ui.menuDisclaimer": {
+  "it": "Trascrizione del menù in sala: prezzi e disponibilità possono variare, fa fede il menù del ristorante.",
+  "en": "Transcribed from the in-house menu: prices and availability may change; the restaurant's own menu prevails."
+ },
+ "ui.skip": {
+  "it": "Vai al contenuto",
+  "en": "Skip to content"
+ },
+ "ui.nav.story": {
+  "it": "Storia",
+  "en": "Story"
+ },
+ "ui.nav.menu": {
+  "it": "Menù",
+  "en": "Menu"
+ },
+ "ui.nav.gallery": {
+  "it": "Galleria",
+  "en": "Gallery"
+ },
+ "ui.nav.visit": {
+  "it": "Visita",
+  "en": "Visit"
+ },
+ "ui.langLabel": {
+  "it": "Lingua",
+  "en": "Language"
+ },
+ "ui.demoRibbon": {
+  "it": "Concept demo indipendente · non è il sito ufficiale",
+  "en": "Independent concept demo · not the official website"
+ },
+ "ui.heroEyebrow": {
+  "it": "Scalia Comida Mexicana · Catania",
+  "en": "Scalia Comida Mexicana · Catania"
+ },
+ "ui.heroTitle.0": {
+  "it": "Il cuore messicano",
+  "en": "The Mexican heart"
+ },
+ "ui.heroTitle.1": {
+  "it": "a Catania",
+  "en": "of Catania"
+ },
+ "ui.heroLead": {
+  "it": "Cucina messicana autentica dello chef Manuel Scalia, in Via Umberto I dal 2019. Ogni piatto nasce sul momento, e il piccante lo decidi tu.",
+  "en": "Authentic Mexican cooking by chef Manuel Scalia, on Via Umberto I since 2019. Every dish is made to order, and you choose the heat."
+ },
+ "ui.ctaMenu": {
+  "it": "Sfoglia il menù",
+  "en": "Browse the menu"
+ },
+ "ui.ctaCall": {
+  "it": "Chiama",
+  "en": "Call"
+ },
+ "ui.ctaWhatsapp": {
+  "it": "Scrivi su WhatsApp",
+  "en": "Message on WhatsApp"
+ },
+ "ui.ctaMap": {
+  "it": "Indicazioni",
+  "en": "Directions"
+ },
+ "ui.videoPause": {
+  "it": "Metti in pausa il video",
+  "en": "Pause video"
+ },
+ "ui.videoPlay": {
+  "it": "Riproduci il video",
+  "en": "Play video"
+ },
+ "ui.videoCredit": {
+  "it": "Riprese originali: Depth of Focus per Scalia Comida Mexicana",
+  "en": "Original footage: Depth of Focus for Scalia Comida Mexicana"
+ },
+ "ui.open.now": {
+  "it": "Aperto ora · fino alle {close}",
+  "en": "Open now · until {close}"
+ },
+ "ui.open.later": {
+  "it": "Oggi apriamo alle {open}",
+  "en": "Opening today at {open}"
+ },
+ "ui.open.closedToday": {
+  "it": "Martedì riposo · riapriamo domani alle {open}",
+  "en": "Closed on Tuesdays · back tomorrow at {open}"
+ },
+ "ui.open.closedNow": {
+  "it": "Chiuso ora · riapriamo alle {open}",
+  "en": "Closed now · opening at {open}"
+ },
+ "ui.storyKicker": {
+  "it": "La storia",
+  "en": "Our story"
+ },
+ "ui.storyTitle": {
+  "it": "Chef Manuel Scalia",
+  "en": "Chef Manuel Scalia"
+ },
+ "ui.storyQuote": {
+  "it": "Una cucina autentica, rispettata, raccontata con verità.",
+  "en": "Authentic cooking, treated with respect and told truthfully."
+ },
+ "ui.storyBody.0": {
+  "it": "Nato a Catania, ai piedi dell'Etna. A 18 anni parte, lontano, e apre il suo primo ristorante a Bogotá. Seguono tredici anni tra cucine nel mondo, cinque dei quali in Messico, a studiarne la cucina e respirarne l'anima.",
+  "en": "Born in Catania, at the foot of Mount Etna. At 18 he left, far away, and opened his first restaurant in Bogotá. Thirteen years in kitchens around the world followed, five of them in Mexico, studying its cooking and breathing in its soul."
+ },
+ "ui.storyBody.1": {
+  "it": "Dopo vent'anni da cuoco e maestro pizzaiolo, in oltre cinque paesi, torna a ciò che sente casa. Nel 2019 nasce Scalia Comida Mexicana: un luogo dove ogni piatto è un viaggio, anche restando vicino.",
+  "en": "After twenty years as a cook and master pizza maker in more than five countries, he came back to what feels like home. In 2019 Scalia Comida Mexicana was born: a place where every dish is a journey, without going far."
+ },
+ "ui.timeline.0.0": {
+  "it": "Catania",
+  "en": "Catania"
+ },
+ "ui.timeline.0.1": {
+  "it": "Nato ai piedi dell'Etna",
+  "en": "Born at the foot of Etna"
+ },
+ "ui.timeline.1.0": {
+  "it": "18 anni",
+  "en": "Age 18"
+ },
+ "ui.timeline.1.1": {
+  "it": "Il primo ristorante, a Bogotá",
+  "en": "First restaurant, in Bogotá"
+ },
+ "ui.timeline.2.0": {
+  "it": "13 anni",
+  "en": "13 years"
+ },
+ "ui.timeline.2.1": {
+  "it": "Tra le cucine del mondo, 5 in Messico",
+  "en": "In kitchens worldwide, 5 in Mexico"
+ },
+ "ui.timeline.3.0": {
+  "it": "23",
+  "en": "23"
+ },
+ "ui.timeline.3.1": {
+  "it": "Ristoranti in Messico alla cui nascita ha contribuito",
+  "en": "Restaurants in Mexico he helped to open"
+ },
+ "ui.timeline.4.0": {
+  "it": "2019",
+  "en": "2019"
+ },
+ "ui.timeline.4.1": {
+  "it": "Nasce Scalia Comida Mexicana",
+  "en": "Scalia Comida Mexicana opens"
+ },
+ "ui.locationKicker": {
+  "it": "La location",
+  "en": "The place"
+ },
+ "ui.locationTitle": {
+  "it": "Un altrove vibrante, in Via Umberto I",
+  "en": "Somewhere else, right on Via Umberto I"
+ },
+ "ui.locationBody": {
+  "it": "Varcare la soglia significa lasciare Catania alle spalle ed entrare in un altrove dove ogni dettaglio racconta il Messico. Colori caldi, profumi importati, sorrisi, musica e un'atmosfera che parla tutte le lingue del mondo.",
+  "en": "Step through the door and you leave Catania behind for somewhere where every detail speaks of Mexico. Warm colours, imported aromas, smiles, music and an atmosphere that speaks every language in the world."
+ },
+ "ui.spiceKicker": {
+  "it": "La proposta",
+  "en": "The food"
+ },
+ "ui.spiceTitle": {
+  "it": "Il piccante non è un gusto, è una sensazione",
+  "en": "Heat isn't a flavour, it's a feeling"
+ },
+ "ui.spiceBody": {
+  "it": "La cucina di Scalia sfata il mito che la base della tradizione messicana sia la piccantezza: nei piatti può essere nulla o appena percettibile, oppure la regoli tu, con salse più decise o peperoncini selezionati, freschi o secchi, arrivati da lontano.",
+  "en": "Scalia's cooking breaks the myth that Mexican food is all about heat: in most dishes it can be absent or barely there, or you set it yourself, with bolder sauces or selected chillies, fresh or dried, brought from far away."
+ },
+ "ui.spiceScale.0": {
+  "it": "Nullo",
+  "en": "None"
+ },
+ "ui.spiceScale.1": {
+  "it": "Appena percettibile",
+  "en": "Barely there"
+ },
+ "ui.spiceScale.2": {
+  "it": "Lo regoli tu",
+  "en": "You decide"
+ },
+ "ui.menuKicker": {
+  "it": "Il menù",
+  "en": "The menu"
+ },
+ "ui.menuTitle": {
+  "it": "Menù",
+  "en": "Menu"
+ },
+ "ui.menuLead": {
+  "it": "Dal menù in sala aggiornato a marzo 2026. Nomi messicani originali, descrizioni nella tua lingua.",
+  "en": "From the dining-room menu updated March 2026. Original Mexican names, descriptions in your language."
+ },
+ "ui.tabFood": {
+  "it": "Cucina",
+  "en": "Kitchen"
+ },
+ "ui.tabBar": {
+  "it": "Bar",
+  "en": "Bar"
+ },
+ "ui.searchLabel": {
+  "it": "Cerca nel menù",
+  "en": "Search the menu"
+ },
+ "ui.searchPlaceholder": {
+  "it": "Cerca un piatto…",
+  "en": "Search dishes…"
+ },
+ "ui.filterLabel": {
+  "it": "Filtri",
+  "en": "Filters"
+ },
+ "ui.filters.veg-name": {
+  "it": "Vegetariano",
+  "en": "Vegetarian"
+ },
+ "ui.filters.seafood": {
+  "it": "Pesce e frutti di mare",
+  "en": "Fish & seafood"
+ },
+ "ui.filters.spicy": {
+  "it": "Piccante",
+  "en": "Spicy"
+ },
+ "ui.noResults": {
+  "it": "Nessun piatto corrisponde alla ricerca.",
+  "en": "No dishes match your search."
+ },
+ "ui.resultsCount": {
+  "it": "{n} risultati",
+  "en": "{n} results"
+ },
+ "ui.clear": {
+  "it": "Azzera",
+  "en": "Clear"
+ },
+ "ui.allergensTitle": {
+  "it": "Allergeni e diete",
+  "en": "Allergens & diets"
+ },
+ "ui.pdfTitle": {
+  "it": "Menù originali (PDF)",
+  "en": "Original menus (PDF)"
+ },
+ "ui.pdfIt": {
+  "it": "Menù in italiano (marzo 2026)",
+  "en": "Italian menu (March 2026)"
+ },
+ "ui.pdfEn": {
+  "it": "Menù in inglese (versione precedente: prezzi diversi)",
+  "en": "English menu (earlier edition, different prices)"
+ },
+ "ui.tagSpicy": {
+  "it": "Piccante",
+  "en": "Spicy"
+ },
+ "ui.tagFrozen": {
+  "it": "Surgelato",
+  "en": "Frozen"
+ },
+ "ui.tagVeg": {
+  "it": "Veg",
+  "en": "Veg"
+ },
+ "ui.tagSeafood": {
+  "it": "Mare",
+  "en": "Seafood"
+ },
+ "ui.priceFrom": {
+  "it": "da",
+  "en": "from"
+ },
+ "ui.galleryKicker": {
+  "it": "Cibo e atmosfera",
+  "en": "Food & atmosphere"
+ },
+ "ui.galleryTitle": {
+  "it": "Galleria",
+  "en": "Gallery"
+ },
+ "ui.galleryNote": {
+  "it": "Fotografie autentiche del ristorante, migliorate solo nella luce e nel colore.",
+  "en": "Authentic photographs of the restaurant, enhanced only in light and colour."
+ },
+ "ui.lightboxClose": {
+  "it": "Chiudi",
+  "en": "Close"
+ },
+ "ui.lightboxPrev": {
+  "it": "Foto precedente",
+  "en": "Previous photo"
+ },
+ "ui.lightboxNext": {
+  "it": "Foto successiva",
+  "en": "Next photo"
+ },
+ "ui.pressKicker": {
+  "it": "Dicono di Scalia",
+  "en": "In the press"
+ },
+ "ui.pressTitle": {
+  "it": "Stampa e riconoscimenti",
+  "en": "Press & recognition"
+ },
+ "ui.pressNote": {
+  "it": "Come pubblicati sul sito ufficiale. Alcuni articoli sono speciali redazionali promozionali.",
+  "en": "As published on the official website. Some articles are sponsored editorial features."
+ },
+ "ui.reviewsTitle": {
+  "it": "Recensioni",
+  "en": "Reviews"
+ },
+ "ui.reviewsNote": {
+  "it": "Le recensioni degli ospiti sono pubblicate sul sito ufficiale.",
+  "en": "Guest reviews are published on the official website."
+ },
+ "ui.visitKicker": {
+  "it": "Vieni a trovarci",
+  "en": "Come and see us"
+ },
+ "ui.visitTitle": {
+  "it": "Visita Scalia",
+  "en": "Visit Scalia"
+ },
+ "ui.address": {
+  "it": "Indirizzo",
+  "en": "Address"
+ },
+ "ui.hours": {
+  "it": "Orari",
+  "en": "Opening hours"
+ },
+ "ui.hoursNote": {
+  "it": "Martedì riposo settimanale, eccetto festività, ricorrenze ed eventi privati.",
+  "en": "Closed on Tuesdays, except public holidays, special occasions and private events."
+ },
+ "ui.contact": {
+  "it": "Contatti",
+  "en": "Contact"
+ },
+ "ui.groupsTitle": {
+  "it": "Gruppi, pranzo e brunch",
+  "en": "Groups, lunch & brunch"
+ },
+ "ui.groupsBody": {
+  "it": "Pranzo e brunch su richiesta, con prenotazione e minimo 10 persone. Promozione: Bottomless Mimosa + Brunch Entree a 30 €.",
+  "en": "Lunch and brunch on request, by reservation, for groups of at least 10. Offer: Bottomless Mimosa + Brunch Entree for €30."
+ },
+ "ui.bookTitle": {
+  "it": "Prenotazioni",
+  "en": "Reservations"
+ },
+ "ui.bookBody": {
+  "it": "Prenota con una telefonata o un messaggio WhatsApp.",
+  "en": "Book by phone or with a WhatsApp message."
+ },
+ "ui.openMaps": {
+  "it": "Apri in Google Maps",
+  "en": "Open in Google Maps"
+ },
+ "ui.openApple": {
+  "it": "Apri in Apple Maps",
+  "en": "Open in Apple Maps"
+ },
+ "ui.follow": {
+  "it": "Seguici",
+  "en": "Follow"
+ },
+ "ui.footerDisclaimer": {
+  "it": "Concept demo indipendente e non ufficiale, a scopo dimostrativo. Non è il sito ufficiale di Scalia Comida Mexicana: per informazioni aggiornate consultate scaliacomidamexicana.it. Foto, video, logo e menù © Scalia Comida Mexicana, utilizzati con il permesso del titolare. Riprese video originali: Depth of Focus.",
+  "en": "Independent, unofficial concept demo for demonstration purposes. This is not the official Scalia Comida Mexicana website; for up-to-date information see scaliacomidamexicana.it. Photos, video, logo and menu © Scalia Comida Mexicana, used with the owner's permission. Original video footage: Depth of Focus."
+ },
+ "ui.officialSite": {
+  "it": "Sito ufficiale",
+  "en": "Official website"
+ },
+ "ui.today": {
+  "it": "Oggi",
+  "en": "Today"
+ },
+ "ui.barMenu": {
+  "it": "Menù",
+  "en": "Menu"
+ },
+ "ui.barCall": {
+  "it": "Chiama",
+  "en": "Call"
+ },
+ "ui.barWhatsapp": {
+  "it": "WhatsApp",
+  "en": "WhatsApp"
+ },
+ "ui.barMap": {
+  "it": "Mappa",
+  "en": "Map"
+ },
+ "ui.langPrompt": {
+  "it": "Scegli la lingua",
+  "en": "Choose your language"
+ },
+ "ui.closedLabel": {
+  "it": "Riposo",
+  "en": "Closed"
+ },
+ "ui.translationNotice": {
+  "it": "Il testo di riferimento è il menù italiano del ristorante: in caso di dubbio fa fede il nome italiano indicato sotto ogni piatto.",
+  "en": "Translated from the restaurant's Italian menu without professional review: if in doubt, the Italian name shown under each dish prevails."
+ },
+ "ui.langDialogTitle": {
+  "it": "Scegli la lingua",
+  "en": "Choose your language"
+ },
+ "ui.langSearchLabel": {
+  "it": "Cerca una lingua",
+  "en": "Search for a language"
+ },
+ "ui.langSearchPlaceholder": {
+  "it": "Cerca: italiano, English, 日本語…",
+  "en": "Search: English, Deutsch, 日本語…"
+ },
+ "ui.langNoResults": {
+  "it": "Nessuna lingua trovata.",
+  "en": "No language found."
+ },
+ "ui.langCurrent": {
+  "it": "Lingua attuale",
+  "en": "Current language"
+ },
+ "ui.langClose": {
+  "it": "Chiudi",
+  "en": "Close"
+ },
+ "ui.langResults": {
+  "it": "{n} lingue",
+  "en": "{n} languages"
+ },
+ "g.n_pollo": {
+  "it": "Pollo",
+  "en": "Chicken"
+ },
+ "g.n_manzo": {
+  "it": "Manzo",
+  "en": "Beef"
+ },
+ "g.n_suino": {
+  "it": "Suino",
+  "en": "Pork"
+ },
+ "g.n_pork": {
+  "it": "Pork",
+  "en": "Pulled pork"
+ },
+ "g.n_chilli": {
+  "it": "Chilli",
+  "en": "Chilli"
+ },
+ "g.n_veg_m": {
+  "it": "Vegetariano",
+  "en": "Vegetarian"
+ },
+ "g.n_veg_f": {
+  "it": "Vegetariana",
+  "en": "Vegetarian"
+ },
+ "g.n_salsiccia": {
+  "it": "Salsiccia",
+  "en": "Sausage"
+ },
+ "g.n_bistecca": {
+  "it": "Bistecca",
+  "en": "Steak"
+ },
+ "g.n_gamberi": {
+  "it": "Gamberi",
+  "en": "Shrimp"
+ },
+ "g.n_gamberi_pastor": {
+  "it": "Gamberi al pastor",
+  "en": "Shrimp al pastor"
+ },
+ "g.n_polpo": {
+  "it": "Polpo",
+  "en": "Octopus"
+ },
+ "g.n_polpo_pastor": {
+  "it": "Polpo al pastor",
+  "en": "Octopus al pastor"
+ },
+ "g.n_patate_salsiccia": {
+  "it": "Patate e salsiccia",
+  "en": "Potatoes & sausage"
+ },
+ "g.n_manzo_pistacchio": {
+  "it": "Manzo e pistacchio",
+  "en": "Beef & pistachio"
+ },
+ "g.n_pistacchio": {
+  "it": "Pistacchio",
+  "en": "Pistachio"
+ },
+ "g.n_manzo_suino": {
+  "it": "Manzo e suino",
+  "en": "Beef & pork"
+ },
+ "g.n_nachos_veg": {
+  "it": "Veg.",
+  "en": "Veggie"
+ },
+ "g.n_jalapeno_ripieno": {
+  "it": "Jalapeño ripieno",
+  "en": "Stuffed jalapeño"
+ },
+ "g.n_tartare": {
+  "it": "Tartare di carne scelta",
+  "en": "Selected meat tartare"
+ },
+ "g.n_patatine": {
+  "it": "Patatine fritte",
+  "en": "French fries"
+ },
+ "g.n_queso": {
+  "it": "Queso fundido (fonduta)",
+  "en": "Queso fundido (melted cheese)"
+ },
+ "g.n_alambre_suino": {
+  "it": "Alambre suino",
+  "en": "Pork alambre"
+ },
+ "g.n_alambre_pollo": {
+  "it": "Alambre di pollo",
+  "en": "Chicken alambre"
+ },
+ "g.n_fajitas_manzo": {
+  "it": "Fajitas di manzo",
+  "en": "Beef fajitas"
+ },
+ "g.n_tagliata": {
+  "it": "Tagliata di manzo",
+  "en": "Sliced beef steak (tagliata)"
+ },
+ "g.n_polpo_messicana": {
+  "it": "Polpo alla messicana",
+  "en": "Mexican-style octopus"
+ },
+ "g.n_piatto_chilli": {
+  "it": "Piatto di chilli",
+  "en": "Chilli plate"
+ },
+ "g.n_dolci_casa": {
+  "it": "Selezione della casa",
+  "en": "House selection"
+ },
+ "g.n_menu_chef": {
+  "it": "Menù dello Chef",
+  "en": "Chef's menu"
+ },
+ "g.n_calice": {
+  "it": "Calice",
+  "en": "Glass"
+ },
+ "g.n_mezzo_litro": {
+  "it": "½ litro",
+  "en": "½ litre"
+ },
+ "g.n_litro": {
+  "it": "1 litro",
+  "en": "1 litre"
+ },
+ "g.n_sangria": {
+  "it": "Sangria della casa",
+  "en": "House sangria"
+ },
+ "g.n_selezione_casa": {
+  "it": "Selezione della casa",
+  "en": "House selection"
+ },
+ "g.n_medium": {
+  "it": "Medium",
+  "en": "Medium"
+ },
+ "g.n_premium": {
+  "it": "Premium",
+  "en": "Premium"
+ },
+ "g.n_acqua_piccola": {
+  "it": "Acqua naturale piccola",
+  "en": "Still water, small"
+ },
+ "g.n_acqua_grande": {
+  "it": "Acqua naturale grande",
+  "en": "Still water, large"
+ },
+ "g.n_frizzante_grande": {
+  "it": "Acqua frizzante grande",
+  "en": "Sparkling water, large"
+ },
+ "g.n_bevanda_vetro": {
+  "it": "Bevanda in vetro 33 cl",
+  "en": "Soft drink, glass bottle 33 cl"
+ },
+ "g.n_coca_grande": {
+  "it": "Coca-Cola grande",
+  "en": "Coca-Cola, large"
+ },
+ "g.n_corona_condita": {
+  "it": "Corona condita",
+  "en": "Corona with lime & salt"
+ },
+ "g.n_birre_artigianali": {
+  "it": "Birre artigianali",
+  "en": "Craft beers"
+ },
+ "g.n_vini_casa": {
+  "it": "Selezione della casa (bottiglia)",
+  "en": "House selection (bottle)"
+ },
+ "g.n_calice_vino": {
+  "it": "Calice bianco / rosso",
+  "en": "Glass of white / red"
+ },
+ "g.n_amari": {
+  "it": "Amari e liquori",
+  "en": "Amari & liqueurs"
+ },
+ "g.n_gin_tonic": {
+  "it": "Gin tonic",
+  "en": "Gin & tonic"
+ },
+ "g.n_gin_tonic_premium": {
+  "it": "Gin tonic premium",
+  "en": "Premium gin & tonic"
+ },
+ "g.n_mojito_virgin": {
+  "it": "Mojito analcolico",
+  "en": "Virgin mojito"
+ },
+ "g.n_pina_virgin": {
+  "it": "Piña colada \"vergine\"",
+  "en": "\"Virgin\" piña colada"
+ },
+ "g.cheese_mix": {
+  "it": "mix di formaggi selezionati della casa",
+  "en": "house selection of mixed cheeses"
+ },
+ "g.tortilla_chips": {
+  "it": "tortillas chips",
+  "en": "tortilla chips"
+ },
+ "g.sweet_paprika": {
+  "it": "paprika dolce",
+  "en": "sweet paprika"
+ },
+ "g.fresh_avocado": {
+  "it": "avocado fresco",
+  "en": "fresh avocado"
+ },
+ "g.fresh_chives": {
+  "it": "cipollina fresca",
+  "en": "fresh chives"
+ },
+ "g.coriander": {
+  "it": "coriandolo in polvere o fresco",
+  "en": "fresh or ground coriander (cilantro)"
+ },
+ "g.lemon_lime": {
+  "it": "succo di limone/lime",
+  "en": "lemon/lime juice"
+ },
+ "g.sunflower_oil": {
+  "it": "olio di semi di girasole",
+  "en": "sunflower oil"
+ },
+ "g.fresh_jalapeno": {
+  "it": "jalapeño fresco",
+  "en": "fresh jalapeño"
+ },
+ "g.jalapeno_pickle": {
+  "it": "jalapeño pickle",
+  "en": "pickled jalapeños"
+ },
+ "g.cheese": {
+  "it": "formaggio",
+  "en": "cheese"
+ },
+ "g.rustic_sauce": {
+  "it": "salsa rustica della casa (la base di pomodoro fresco, peperoncino e/o chile fresco importato, cipolla, aglio, olio di semi)",
+  "en": "rustic house sauce (fresh tomato base, chilli pepper and/or fresh imported chiles, onion, garlic, seed oil)"
+ },
+ "g.cream": {
+  "it": "cream",
+  "en": "cream"
+ },
+ "g.avocado": {
+  "it": "avocado",
+  "en": "avocado"
+ },
+ "g.minced_mix": {
+  "it": "carne trita mista insaporita con spezie importate, fagioli e cipolla",
+  "en": "mixed minced meat seasoned with imported spices, beans and onion"
+ },
+ "g.pulled_pork": {
+  "it": "pulled pork",
+  "en": "pulled pork"
+ },
+ "g.beef_sous_vide": {
+  "it": "carne scelta cotta sotto vuoto per mantenere intatto il sapore e renderla più morbida al masticarla",
+  "en": "selected meat cooked sous-vide to keep its flavour intact and make it more tender"
+ },
+ "g.chicken_fajita": {
+  "it": "pollo in fajitas (straccetti) marinato e saltato in padella",
+  "en": "chicken in fajita strips, marinated and pan-sautéed"
+ },
+ "g.al_pastor": {
+  "it": "suino in stile Città del Messico con una marinatura leggermente piccante e ananas",
+  "en": "Mexico City–style pork in a mildly spicy marinade, with pineapple"
+ },
+ "g.tartare_desc": {
+  "it": "carne cruda selezionata dallo Chef, condita ad hoc con cipolla fresca, olio affumicato naturalmente, maionese al chipotle, tortillas chips",
+  "en": "raw meat selected by the Chef, dressed to order with fresh onion, naturally smoked oil, chipotle mayonnaise, tortilla chips"
+ },
+ "g.grilled_veg": {
+  "it": "ortaggi* grigliati",
+  "en": "grilled vegetables*"
+ },
+ "g.pasta_filata": {
+  "it": "formaggio a pasta filata",
+  "en": "stretched-curd cheese"
+ },
+ "g.chicken_pan": {
+  "it": "pollo marinato e saltato in padella",
+  "en": "marinated chicken, pan-sautéed"
+ },
+ "g.chorizo_style": {
+  "it": "salsiccia in stile \"chorizo\", insaporita con spezie importate e dal tocco leggermente piccante",
+  "en": "\"chorizo\"-style sausage seasoned with imported spices, mildly spicy"
+ },
+ "g.meat_low_temp": {
+  "it": "carne selezionata, cotta a bassa temperatura",
+  "en": "selected meat, slow-cooked at low temperature"
+ },
+ "g.chicken_and_meat": {
+  "it": "pollo e carne",
+  "en": "chicken and meat"
+ },
+ "g.tortilla_cheese": {
+  "it": "tortilla ripiena di formaggio filante",
+  "en": "tortilla filled with melting cheese"
+ },
+ "g.ham": {
+  "it": "prosciutto cotto",
+  "en": "cooked ham"
+ },
+ "g.green_salad": {
+  "it": "insalata verde",
+  "en": "green salad"
+ },
+ "g.chicken_strips": {
+  "it": "straccetti di pollo marinato",
+  "en": "marinated chicken strips"
+ },
+ "g.veg_provola": {
+  "it": "ortaggi* grigliati ricoperti da un lenzuolo di provola affumicata",
+  "en": "grilled vegetables* under a blanket of smoked provola cheese"
+ },
+ "g.potatoes": {
+  "it": "patate",
+  "en": "potatoes"
+ },
+ "g.chorizo_spiced": {
+  "it": "chorizo (salsiccia speziata)",
+  "en": "chorizo (spiced sausage)"
+ },
+ "g.selected_meat": {
+  "it": "carne scelta",
+  "en": "selected meat"
+ },
+ "g.pistachio_pesto": {
+  "it": "pesto al pistacchio",
+  "en": "pistachio pesto"
+ },
+ "g.pistachio_flour": {
+  "it": "farina di pistacchio",
+  "en": "pistachio flour"
+ },
+ "g.shrimp_pan": {
+  "it": "gamberi* saltati in padella",
+  "en": "pan-sautéed shrimp*"
+ },
+ "g.octopus_seared": {
+  "it": "polpo* e/o totano* scottato e saltato in padella",
+  "en": "octopus* and/or flying squid*, seared and pan-sautéed"
+ },
+ "g.beans": {
+  "it": "fagioli",
+  "en": "beans"
+ },
+ "g.rice": {
+  "it": "riso",
+  "en": "rice"
+ },
+ "g.onion": {
+  "it": "cipolla",
+  "en": "onion"
+ },
+ "g.house_sauce": {
+  "it": "salsa della casa",
+  "en": "house sauce"
+ },
+ "g.melting_cheese": {
+  "it": "formaggio filante",
+  "en": "melting cheese"
+ },
+ "g.corn": {
+  "it": "mais",
+  "en": "corn"
+ },
+ "g.tortilla_chilli_mince": {
+  "it": "tortilla ripiena di carne (macinato misto di suino e manzo, fagioli, cipolla, olio di semi, spezie)",
+  "en": "tortilla filled with meat (mixed minced pork and beef, beans, onion, seed oil, spices)"
+ },
+ "g.tortilla_chicken_strips": {
+  "it": "tortilla ripiena di straccetti di pollo marinato",
+  "en": "tortilla filled with marinated chicken strips"
+ },
+ "g.tortilla_beef_strips": {
+  "it": "tortilla ripiena di straccetti di manzo",
+  "en": "tortilla filled with beef strips"
+ },
+ "g.tortilla_pistachio": {
+  "it": "tortilla ripiena di carne (macinato misto manzo e suino) insieme ad un cremoso pesto al pistacchio e granella rustica di pistacchio",
+  "en": "tortilla filled with meat (mixed minced beef and pork) with a creamy pistachio pesto and rustic chopped pistachios"
+ },
+ "g.philadelphia": {
+  "it": "tocchetti di Philadelphia",
+  "en": "pieces of Philadelphia cream cheese"
+ },
+ "g.tortilla_mixto": {
+  "it": "tortilla ripiena di straccetti di pollo e manzo",
+  "en": "tortilla filled with chicken and beef strips"
+ },
+ "g.tortilla_maialino": {
+  "it": "tortilla ripiena di maialino cotto al forno, straccetti di carne scelta",
+  "en": "tortilla filled with oven-roasted young pork and strips of selected meat"
+ },
+ "g.tortilla_mexican_sausage": {
+  "it": "tortilla ripiena di salsiccia alla messicana",
+  "en": "tortilla filled with Mexican-style sausage"
+ },
+ "g.tortilla_pulled": {
+  "it": "tortilla ripiena di pulled pork",
+  "en": "tortilla filled with pulled pork"
+ },
+ "g.ench_chicken": {
+  "it": "tacos ripieni di straccetti di pollo (marinati con peperoncini importati, frutti esotici e spezie), bagnati con la salsa della casa",
+  "en": "tacos filled with chicken strips (marinated with imported chillies, exotic fruit and spices), bathed in the house sauce"
+ },
+ "g.ench_beef": {
+  "it": "tacos ripieni con straccetti di manzo (carne selezionata), bagnati con la salsa della casa",
+  "en": "tacos filled with beef strips (selected meat), bathed in the house sauce"
+ },
+ "g.ench_pork": {
+  "it": "tacos ripieni con pulled pork, bagnati con la salsa della casa",
+  "en": "tacos filled with pulled pork, bathed in the house sauce"
+ },
+ "g.small_salad": {
+  "it": "insalatina verde",
+  "en": "small green salad"
+ },
+ "g.onion_julienne": {
+  "it": "cipolla fresca in julienne",
+  "en": "fresh onion, julienned"
+ },
+ "g.habanero_jalapeno": {
+  "it": "habanero e/o jalapeño fresco",
+  "en": "habanero and/or fresh jalapeño"
+ },
+ "g.habanero_chilli": {
+  "it": "habanero e/o peperoncino fresco",
+  "en": "habanero and/or fresh chilli"
+ },
+ "g.white_rice": {
+  "it": "riso bianco",
+  "en": "white rice"
+ },
+ "g.alambre_pork": {
+  "it": "pulled pork (in succo di frutti esotici, spezie e peperoncini importati), cotto al vapore",
+  "en": "pulled pork (in exotic fruit juice, spices and imported chillies), steam-cooked"
+ },
+ "g.alambre_chicken": {
+  "it": "straccetti di pollo marinati (in succo di frutti esotici, spezie e peperoncini importati)",
+  "en": "marinated chicken strips (in exotic fruit juice, spices and imported chillies)"
+ },
+ "g.peppers": {
+  "it": "peperoni",
+  "en": "bell peppers"
+ },
+ "g.smoked_cheese": {
+  "it": "formaggio affumicato",
+  "en": "smoked cheese"
+ },
+ "g.tortillas": {
+  "it": "tortillas",
+  "en": "tortillas"
+ },
+ "g.beef_strips": {
+  "it": "straccetti di manzo",
+  "en": "beef strips"
+ },
+ "g.beef_steak": {
+  "it": "bistecca di bovino",
+  "en": "beef steak"
+ },
+ "g.octopus_mex": {
+  "it": "polpo* e/o totano* scottato e saltato con la salsa della casa (leggermente piccante)",
+  "en": "octopus* and/or flying squid*, seared and sautéed in the house sauce (mildly spicy)"
+ },
+ "g.chimichurri": {
+  "it": "salsa chimichurri",
+  "en": "chimichurri sauce"
+ },
+ "g.chilli_terrine": {
+  "it": "terrina con carne (macinato misto di suino e manzo, fagioli, cipolla, olio di semi, spezie), formaggio filante, salsa della casa e terrina con insalata verde, avocado, cream accompagnati da tortillas",
+  "en": "a bowl of meat (mixed minced pork and beef, beans, onion, seed oil, spices), melting cheese and house sauce, plus a bowl of green salad, avocado and cream, served with tortillas"
+ },
+ "g.chef_menu_desc": {
+  "it": "Guacamole o fonduta · Tacos + nopal · Piatto principale o burritos",
+  "en": "Guacamole or queso fundido · Tacos + nopal · Main course or burritos"
+ },
+ "g.d_margarita": {
+  "it": "Tequila Jose Cuervo Especial, Triple Sec, succo di lime; disponibile nei gusti classico, mango, frutto della passione, tamarindo, fragola, mandarino verde",
+  "en": "Tequila Jose Cuervo Especial, triple sec, lime juice; flavours: classic, mango, passion fruit, tamarind, strawberry, green mandarin"
+ },
+ "g.d_pinky": {
+  "it": "Gin, succo di pompelmo rosa, tonica, pepe nero",
+  "en": "Gin, pink grapefruit juice, tonic, black pepper"
+ },
+ "g.d_long_island": {
+  "it": "Tequila Jose Cuervo Especial, gin, vodka, Triple Sec, sciroppo di zucchero, dash bitter, Coca-Cola",
+  "en": "Tequila Jose Cuervo Especial, gin, vodka, triple sec, sugar syrup, dash of bitters, Coca-Cola"
+ },
+ "g.d_mezcal_negroni": {
+  "it": "Campari, Martini Rosso, mezcal, cacao amaro",
+  "en": "Campari, Martini Rosso, mezcal, bitter cocoa"
+ },
+ "g.d_negroni": {
+  "it": "Campari, gin, Martini Rosso, fetta d'arancia",
+  "en": "Campari, gin, Martini Rosso, orange slice"
+ },
+ "g.d_sbagliato": {
+  "it": "Campari, Martini Rosso, vino spumoso dolce, fetta d'arancia",
+  "en": "Campari, Martini Rosso, sweet sparkling wine, orange slice"
+ },
+ "g.d_caipiroska": {
+  "it": "Vodka, zucchero di canna, lime; disponibile nei gusti classico, mango, frutto della passione, tamarindo, fragola, mandarino verde",
+  "en": "Vodka, cane sugar, lime; flavours: classic, mango, passion fruit, tamarind, strawberry, green mandarin"
+ },
+ "g.d_cuba": {
+  "it": "Rum scuro, Coca-Cola, dash bitter, succo di lime, fetta di lime",
+  "en": "Dark rum, Coca-Cola, dash of bitters, lime juice, lime slice"
+ },
+ "g.d_mojito": {
+  "it": "Rum chiaro, succo di lime, tonica, zucchero di canna, menta, dash bitter",
+  "en": "White rum, lime juice, tonic, cane sugar, mint, dash of bitters"
+ },
+ "g.d_pina": {
+  "it": "Succo d'ananas, succo d'arancia, Batida de Coco, succo di lime",
+  "en": "Pineapple juice, orange juice, Batida de Coco, lime juice"
+ },
+ "g.d_daiquiri": {
+  "it": "Rum scuro, Triple Sec, succo di lime; disponibile nei gusti classico, mango, frutto della passione, tamarindo, fragola, mandarino verde",
+  "en": "Dark rum, triple sec, lime juice; flavours: classic, mango, passion fruit, tamarind, strawberry, green mandarin"
+ },
+ "g.d_sunrise_mimosa": {
+  "it": "Tequila Jose Cuervo Especial, succo d'arancia, vino spumoso dolce, fetta d'arancia",
+  "en": "Tequila Jose Cuervo Especial, orange juice, sweet sparkling wine, orange slice"
+ },
+ "g.d_moscow": {
+  "it": "Vodka, ginger beer, succo di lime, fetta di lime",
+  "en": "Vodka, ginger beer, lime juice, lime slice"
+ },
+ "g.d_mexican_mule": {
+  "it": "Tequila Jose Cuervo Especial, ginger beer, succo di lime",
+  "en": "Tequila Jose Cuervo Especial, ginger beer, lime juice"
+ },
+ "g.d_siciliano": {
+  "it": "Mezcal, ginger beer, succo di lime, sciroppo di passion fruit, salsa chamoy, semi di cardamomo, vino spumoso dolce (ispirato da Martino Tomaselli)",
+  "en": "Mezcal, ginger beer, lime juice, passion fruit syrup, chamoy sauce, cardamom seeds, sweet sparkling wine (inspired by Martino Tomaselli)"
+ },
+ "g.d_calavera": {
+  "it": "Passoã, Sprite",
+  "en": "Passoã, Sprite"
+ },
+ "g.d_virgin_mojito": {
+  "it": "Sprite, lime, succo di lime, zucchero di canna, menta",
+  "en": "Sprite, lime, lime juice, cane sugar, mint"
+ },
+ "g.d_michelada": {
+  "it": "birra alla messicana",
+  "en": "Mexican-style beer cocktail"
+ },
+ "g.d_wines": {
+  "it": "bianco, rosso · prosecco, spumante",
+  "en": "white, red · prosecco, sparkling"
+ },
+ "cat.antojitos.name": {
+  "it": "Antojitos",
+  "en": "Antojitos"
+ },
+ "cat.antojitos.sub": {
+  "it": "Antipasti · starter",
+  "en": "Starters"
+ },
+ "cat.nachos.name": {
+  "it": "Nachos",
+  "en": "Nachos"
+ },
+ "cat.nachos.sub": {
+  "it": "Da condividere",
+  "en": "To share"
+ },
+ "cat.tacos.name": {
+  "it": "Tacos",
+  "en": "Tacos"
+ },
+ "cat.tacos.intro": {
+  "it": "Una porzione di 3 tortillas morbide di 12/14 cm: sono lo street food preferito dai messicani e uno dei piatti più emblematici del Messico. Ottimi da condividere e da servire come antipasto.",
+  "en": "A serving of 3 soft 12–14 cm tortillas: Mexicans' favourite street food and one of the country's most iconic dishes. Great for sharing or as a starter."
+ },
+ "cat.tacos.note": {
+  "it": "Ogni porzione include 3 tacos completati con insalata verde, avocado, jalapeño pickle e salsa della casa leggermente piccante.",
+  "en": "Each serving includes 3 tacos finished with green salad, avocado, pickled jalapeños and a mildly spicy house sauce."
+ },
+ "cat.quesadillas.name": {
+  "it": "Quesadillas",
+  "en": "Quesadillas"
+ },
+ "cat.burritos.name": {
+  "it": "Burritos",
+  "en": "Burritos"
+ },
+ "cat.enchiladas.name": {
+  "it": "Enchiladas",
+  "en": "Enchiladas"
+ },
+ "cat.enchiladas.badge": {
+  "it": "Il piatto più piccante della casa",
+  "en": "The spiciest dish in the house"
+ },
+ "cat.piatti-unici.name": {
+  "it": "Piatti unici",
+  "en": "Mains"
+ },
+ "cat.piatti-unici.badge": {
+  "it": "Componi i tuoi tacos",
+  "en": "Build your own tacos"
+ },
+ "cat.menu-chef.name": {
+  "it": "Menù dello Chef",
+  "en": "Chef's menu"
+ },
+ "cat.dolci.name": {
+  "it": "Dolci",
+  "en": "Desserts"
+ },
+ "cat.sangria.name": {
+  "it": "Sangria della casa",
+  "en": "House sangria"
+ },
+ "cat.cocktail.name": {
+  "it": "Cocktail",
+  "en": "Cocktails"
+ },
+ "cat.analcolici.name": {
+  "it": "Cocktail \"vergini\"",
+  "en": "\"Virgin\" cocktails"
+ },
+ "cat.analcolici.sub": {
+  "it": "Vedi nota ingredienti",
+  "en": "See ingredient note"
+ },
+ "cat.mezcal-tequila.name": {
+  "it": "Mezcal & Tequila",
+  "en": "Mezcal & Tequila"
+ },
+ "cat.mezcal-tequila.intro": {
+  "it": "«Para todo mal, mezcal; para todo bien, también!» · «Si la vida te da limones, pídele sal y tequila!»",
+  "en": "«Para todo mal, mezcal; para todo bien, también!» · «Si la vida te da limones, pídele sal y tequila!»"
+ },
+ "cat.birre.name": {
+  "it": "Birre",
+  "en": "Beers"
+ },
+ "cat.vini.name": {
+  "it": "Vini",
+  "en": "Wines"
+ },
+ "cat.bevande.name": {
+  "it": "Bevande",
+  "en": "Soft drinks & water"
+ },
+ "cat.fine-pasto.name": {
+  "it": "Fine pasto",
+  "en": "After dinner"
+ },
+ "note.addons": {
+  "it": "Aggiunte € 3 cad.: guacamole, pico de gallo, riso, fagioli, nopal (pala di fico d'India), formaggio",
+  "en": "Extras € 3 each: guacamole, pico de gallo, rice, beans, nopal (prickly-pear cactus pad), cheese"
+ },
+ "note.frozen": {
+  "it": "* prodotto surgelato",
+  "en": "* frozen product"
+ },
+ "note.cover": {
+  "it": "Coperto € 2,50 — il coperto include ogni posto occupato, anche senza consumazione",
+  "en": "Cover charge € 2.50 per seat occupied, even without ordering"
+ },
+ "note.each_min3": {
+  "it": "cad. · minimo 3 pezzi",
+  "en": "each · minimum 3 pieces"
+ },
+ "note.from": {
+  "it": "da",
+  "en": "from"
+ },
+ "note.priceMissing": {
+  "it": "Prezzo non indicato sul menù — chiedere allo staff",
+  "en": "Price not shown on the menu — please ask the staff"
+ },
+ "note.alcoholUncertain": {
+  "it": "Contiene Batida de Coco: chiedere allo staff se è analcolica",
+  "en": "Contains Batida de Coco — ask the staff whether it is alcohol-free"
+ },
+ "note.allergensIntro": {
+  "it": "Il menù elenca le 14 categorie di allergeni presenti nei nostri alimenti e bevande, ma non le indica piatto per piatto. Per allergie, intolleranze, celiachia o dieta vegana chiedete sempre allo staff prima di ordinare.",
+  "en": "The menu lists the 14 allergen groups present in the food and drinks, but not dish by dish. For allergies, intolerances, coeliac disease or a vegan diet, always ask the staff before ordering."
+ },
+ "note.vegName": {
+  "it": "Vegetariano nel nome del piatto — confermare gli ingredienti con lo staff",
+  "en": "Named vegetarian on the menu — please confirm ingredients with the staff"
+ },
+ "allergen.0": {
+  "it": "Cereali contenenti glutine",
+  "en": "Cereals containing gluten"
+ },
+ "allergen.1": {
+  "it": "Crostacei",
+  "en": "Crustaceans"
+ },
+ "allergen.2": {
+  "it": "Uova",
+  "en": "Eggs"
+ },
+ "allergen.3": {
+  "it": "Pesce",
+  "en": "Fish"
+ },
+ "allergen.4": {
+  "it": "Arachidi",
+  "en": "Peanuts"
+ },
+ "allergen.5": {
+  "it": "Soia",
+  "en": "Soybeans"
+ },
+ "allergen.6": {
+  "it": "Latte (incluso lattosio)",
+  "en": "Milk (including lactose)"
+ },
+ "allergen.7": {
+  "it": "Frutta a guscio",
+  "en": "Nuts"
+ },
+ "allergen.8": {
+  "it": "Sedano",
+  "en": "Celery"
+ },
+ "allergen.9": {
+  "it": "Senape",
+  "en": "Mustard"
+ },
+ "allergen.10": {
+  "it": "Semi di sesamo",
+  "en": "Sesame seeds"
+ },
+ "allergen.11": {
+  "it": "Anidride solforosa e solfiti",
+  "en": "Sulphur dioxide and sulphites"
+ },
+ "allergen.12": {
+  "it": "Lupini",
+  "en": "Lupin"
+ },
+ "allergen.13": {
+  "it": "Molluschi",
+  "en": "Molluscs"
+ },
+ "media.chef.alt": {
+  "it": "Al bancone di Scalia: peperoncini freschi tra le mani, davanti alle bottiglie del bar",
+  "en": "At the Scalia counter: fresh chillies held in hand, in front of the bar shelves"
+ },
+ "media.team.alt": {
+  "it": "Tre membri dello staff sorridono insieme davanti al bar del ristorante",
+  "en": "Three members of the team smiling together in front of the restaurant bar"
+ },
+ "media.kitchen.alt": {
+  "it": "La brigata al lavoro in cucina, tra piani in acciaio e ciotole di terracotta",
+  "en": "The kitchen team at work among steel counters and terracotta bowls"
+ },
+ "media.kitchen.caption": {
+  "it": "In cucina",
+  "en": "In the kitchen"
+ },
+ "media.room-bar.alt": {
+  "it": "Calici con frutta sul bancone e la sala piena di ospiti tra pareti in pietra e luci calde",
+  "en": "Glasses with fruit on the counter and a full dining room with stone walls and warm lights"
+ },
+ "media.room-bar.caption": {
+  "it": "La sala, una sera",
+  "en": "The dining room, one evening"
+ },
+ "media.nachos-room.alt": {
+  "it": "Un piatto di tortilla chips condite in primo piano, con la sala illuminata sullo sfondo",
+  "en": "A platter of topped tortilla chips in the foreground, the lit dining room behind"
+ },
+ "media.nachos-room.caption": {
+  "it": "Da condividere",
+  "en": "Made for sharing"
+ },
+ "media.quesadilla.alt": {
+  "it": "Tortilla ripiena e dorata con paprika e salsa, su un piatto decorato in stile talavera",
+  "en": "A golden filled tortilla with paprika and sauce on a talavera-style patterned plate"
+ },
+ "media.quesadilla.caption": {
+  "it": "Tortilla dorata, paprika dolce",
+  "en": "Golden tortilla, sweet paprika"
+ },
+ "media.tacos.alt": {
+  "it": "Tortillas morbide con straccetti di carne, avocado, ravanello, jalapeño e insalata",
+  "en": "Soft tortillas topped with meat strips, avocado, radish, jalapeño and salad"
+ },
+ "media.tacos.caption": {
+  "it": "Tortillas morbide, condite al momento",
+  "en": "Soft tortillas, dressed to order"
+ },
+ "media.plate-skull.alt": {
+  "it": "Piatto con carne in salsa rossa, riso, patate, mais, avocado e tortillas, accanto a un teschio decorato in ceramica",
+  "en": "Plate with meat in red sauce, rice, potatoes, corn, avocado and tortillas, beside a decorated ceramic skull"
+ },
+ "media.plate-skull.caption": {
+  "it": "Un piatto ricco, sotto lo sguardo della calavera",
+  "en": "A generous plate, watched by the calavera"
+ },
+ "media.dessert.alt": {
+  "it": "Un dolce a strati decorato con un fiore edibile, servito su un piatto di ardesia",
+  "en": "A layered dessert decorated with an edible flower, served on a slate plate"
+ },
+ "media.dessert.caption": {
+  "it": "Il dolce, servito su ardesia",
+  "en": "Dessert, served on slate"
+ },
+ "media.tartare.alt": {
+  "it": "Tartare di carne cruda a cilindro con salsa arancione e cubetti di avocado e mango, su piatto nero",
+  "en": "A cylinder of raw meat tartare with an orange sauce and diced avocado and mango on a black plate"
+ },
+ "media.tartare.caption": {
+  "it": "Tartare di carne scelta",
+  "en": "Selected meat tartare"
+ },
+ "media.spread.alt": {
+  "it": "Vista dall'alto: tacos, tortilla chips, salse in ciotoline e pico de gallo sul tavolo",
+  "en": "Overhead view: tacos, tortilla chips, small bowls of sauce and pico de gallo on the table"
+ },
+ "media.spread.caption": {
+  "it": "Tavola condivisa",
+  "en": "A shared table"
+ },
+ "media.queso.alt": {
+  "it": "Mani che raccolgono formaggio filante da una ciotola di terracotta con tortilla chips",
+  "en": "Hands scooping stretchy melted cheese from a terracotta bowl with tortilla chips"
+ },
+ "media.queso.caption": {
+  "it": "Formaggio filante e tortilla chips",
+  "en": "Melted cheese and tortilla chips"
+ },
+ "media.oven.alt": {
+  "it": "Fiamme vive nel forno a legna del ristorante",
+  "en": "Live flames inside the restaurant's wood-fired oven"
+ },
+ "media.oven.caption": {
+  "it": "Il forno a legna",
+  "en": "The wood-fired oven"
+ },
+ "media.sangria.alt": {
+  "it": "Un dispenser di vetro con bevanda rossa alla frutta sul bancone, accanto a ciotole di terracotta",
+  "en": "A glass dispenser of red fruit drink on the counter, next to terracotta bowls"
+ },
+ "media.sangria.caption": {
+  "it": "Al bancone",
+  "en": "At the counter"
+ },
+ "media.calavera.alt": {
+  "it": "Un teschio messicano in ceramica dipinto a mano, viola e multicolore, illuminato da una candela",
+  "en": "A hand-painted Mexican ceramic skull in purple and many colours, lit by a candle"
+ },
+ "media.calavera.caption": {
+  "it": "La calavera",
+  "en": "The calavera"
+ },
+ "media.chili-dark.alt": {
+  "it": "Un peperoncino rosso adagiato con le pinze su un piatto, in luce scura",
+  "en": "A red chilli placed with tweezers on a dish, in low light"
+ },
+ "media.plated-shrimp.alt": {
+  "it": "Piatto gourmet con gambero, cialda nera croccante, salse e polvere verde su piatto scuro",
+  "en": "A fine-dining plate with a prawn, a crisp black wafer, sauces and green powder on a dark plate"
+ },
+ "media.plated-shrimp.caption": {
+  "it": "Impiattamento d'autore",
+  "en": "Plated with intent"
+ }
+}
