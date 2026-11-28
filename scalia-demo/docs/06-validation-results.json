@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28T13:16:00.125Z",
+  "date": "2026-11-28T13:23:52.641Z",
   "target": "http://127.0.0.1:8799",
   "browser": "Chromium 158.0.8127.36",
   "checks": [
@@ -521,7 +521,7 @@
     {
       "name": "mobile first screen (Galaxy S9+, DE): headline + menu CTA visible",
       "ok": true,
-      "detail": "CTA 601 / 700px"
+      "detail": "CTA 623 / 658px"
     },
     {
       "name": "security headers present (CSP, nosniff, referrer, HSTS)",
@@ -774,9 +774,9 @@
       "detail": "0 violations"
     },
     {
-      "name": "perf mobile-4G: LCP 2040 ms (target < 2500)",
+      "name": "perf mobile-4G: LCP 1932 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 956 ms · 649 KB / 12 req before scroll"
+      "detail": "FCP 1112 ms · 649 KB / 12 req before scroll"
     },
     {
       "name": "perf mobile-4G: CLS 0.0004 (target < 0.1)",
@@ -784,9 +784,9 @@
       "detail": ""
     },
     {
-      "name": "perf mobile-4G-ar: LCP 1836 ms (target < 2500)",
+      "name": "perf mobile-4G-ar: LCP 1776 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 1356 ms · 666 KB / 12 req before scroll"
+      "detail": "FCP 1332 ms · 666 KB / 12 req before scroll"
     },
     {
       "name": "perf mobile-4G-ar: CLS 0.0004 (target < 0.1)",
@@ -794,9 +794,9 @@
       "detail": ""
     },
     {
-      "name": "perf mobile-4G-ja: LCP 1432 ms (target < 2500)",
+      "name": "perf mobile-4G-ja: LCP 1448 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 1412 ms · 574 KB / 11 req before scroll"
+      "detail": "FCP 1416 ms · 574 KB / 11 req before scroll"
     },
     {
       "name": "perf mobile-4G-ja: CLS 0 (target < 0.1)",
@@ -804,24 +804,24 @@
       "detail": ""
     },
     {
-      "name": "perf desktop-cable: LCP 384 ms (target < 2500)",
+      "name": "perf desktop-cable: LCP 368 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 344 ms · 970 KB / 13 req before scroll"
+      "detail": "FCP 368 ms · 970 KB / 13 req before scroll"
     },
     {
-      "name": "perf desktop-cable: CLS 0.0144 (target < 0.1)",
+      "name": "perf desktop-cable: CLS 0.0072 (target < 0.1)",
       "ok": true,
       "detail": ""
     }
   ],
   "perf": {
     "mobile-4G": {
-      "lcp": 2040,
+      "lcp": 1932,
       "cls": 0.0004,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 956,
-      "dom": 755,
-      "loadEventMs": 2481,
+      "fcp": 1112,
+      "dom": 876,
+      "loadEventMs": 2477,
       "initialTransferKB": 649,
       "requests": 12,
       "byType": {
@@ -837,12 +837,12 @@
       "cpuSlowdown": 4
     },
     "mobile-4G-ar": {
-      "lcp": 1836,
+      "lcp": 1776,
       "cls": 0.0004,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 1356,
-      "dom": 1035,
-      "loadEventMs": 2521,
+      "fcp": 1332,
+      "dom": 1083,
+      "loadEventMs": 2537,
       "initialTransferKB": 666,
       "requests": 12,
       "byType": {
@@ -858,12 +858,12 @@
       "cpuSlowdown": 4
     },
     "mobile-4G-ja": {
-      "lcp": 1432,
+      "lcp": 1448,
       "cls": 0,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 1412,
-      "dom": 1185,
-      "loadEventMs": 1639,
+      "fcp": 1416,
+      "dom": 1190,
+      "loadEventMs": 1587,
       "initialTransferKB": 574,
       "requests": 11,
       "byType": {
@@ -879,12 +879,12 @@
       "cpuSlowdown": 4
     },
     "desktop-cable": {
-      "lcp": 384,
-      "cls": 0.0144,
+      "lcp": 368,
+      "cls": 0.0072,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 344,
-      "dom": 392,
-      "loadEventMs": 814,
+      "fcp": 368,
+      "dom": 279,
+      "loadEventMs": 838,
       "initialTransferKB": 970,
       "requests": 13,
       "byType": {
