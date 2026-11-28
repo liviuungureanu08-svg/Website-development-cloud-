@@ -1,0 +1,90 @@
+{
+ "status": "automated linguistic review; NOT native/professional validation",
+ "date": "2026-11-28",
+ "changes": [
+  {
+   "lang": "ro",
+   "key": "note.cover",
+   "before": "Taxă pentru tacâm (coperto) 2,50 € pentru fiecare loc ocupat, chiar și fără consumație",
+   "after": "Taxă pentru loc la masă (coperto) 2,50 € pentru fiecare loc ocupat, chiar și fără consumație",
+   "reason": "Owner-requested wording; amount 2,50 € and condition (every occupied seat, even without ordering) unchanged."
+  },
+  {
+   "lang": "tr",
+   "key": "ui.metaDesc",
+   "before": "Katanya'nın merkezinde şef Manuel Scalia'dan otantik Meksika mutfağı. 25 dilde menü: tacos, burritos, enchiladas, mezcal ve ev yapımı sangria.",
+   "after": "Katanya'nın merkezinde şef Manuel Scalia'dan otantik Meksika mutfağı. 25 dilde menü: tacos, burritos, enchiladas, mezcal ve restoranın kendi sangriası.",
+   "reason": "'ev yapımı' = homemade, not stated by the Italian source ('della casa')."
+  },
+  {
+   "lang": "tr",
+   "key": "g.n_sangria",
+   "before": "Ev yapımı sangria",
+   "after": "Restoranın sangriası",
+   "reason": "Same: avoid 'homemade' claim."
+  },
+  {
+   "lang": "tr",
+   "key": "cat.sangria.name",
+   "before": "Ev yapımı sangria",
+   "after": "Restoranın sangriası",
+   "reason": "Same."
+  },
+  {
+   "lang": "tr",
+   "key": "g.rustic_sauce",
+   "before": "ev yapımı rustik sos (taze domates bazlı, acı biber ve/veya ithal taze chile, soğan, sarımsak, bitkisel yağ)",
+   "after": "restoranın rustik sosu (taze domates bazlı, acı biber ve/veya ithal taze chile, soğan, sarımsak, bitkisel yağ)",
+   "reason": "Same: restaurant's own sauce."
+  },
+  {
+   "lang": "tr",
+   "key": "g.house_sauce",
+   "before": "ev yapımı sos",
+   "after": "restoranın kendi sosu",
+   "reason": "Same."
+  },
+  {
+   "lang": "tr",
+   "key": "g.ench_chicken",
+   "before": "şerit tavukla (ithal biber, egzotik meyveler ve baharatlarla marine edilmiş) doldurulmuş tacos, üzerine ev yapımı sos",
+   "after": "şerit tavukla (ithal biber, egzotik meyveler ve baharatlarla marine edilmiş) doldurulmuş tacos, üzerine restoranın kendi sosu",
+   "reason": "Same."
+  },
+  {
+   "lang": "tr",
+   "key": "g.ench_beef",
+   "before": "şerit dana etiyle (seçkin et) doldurulmuş tacos, üzerine ev yapımı sos",
+   "after": "şerit dana etiyle (seçkin et) doldurulmuş tacos, üzerine restoranın kendi sosu",
+   "reason": "Same."
+  },
+  {
+   "lang": "tr",
+   "key": "g.ench_pork",
+   "before": "pulled pork ile doldurulmuş tacos, üzerine ev yapımı sos",
+   "after": "pulled pork ile doldurulmuş tacos, üzerine restoranın kendi sosu",
+   "reason": "Same."
+  },
+  {
+   "lang": "tr",
+   "key": "g.octopus_mex",
+   "before": "ahtapot* ve/veya kalamar*, kızartılıp ev yapımı sosta sotelenmiş (hafif acı)",
+   "after": "ahtapot* ve/veya kalamar*, kızartılıp restoranın kendi sosunda sotelenmiş (hafif acı)",
+   "reason": "Same."
+  },
+  {
+   "lang": "tr",
+   "key": "g.chilli_terrine",
+   "before": "bir kâse et (karışık domuz ve dana kıyma, fasulye, soğan, bitkisel yağ, baharat), eriyen peynir ve ev yapımı sos ile bir kâse yeşil salata, avokado ve krema; tortilla ile servis edilir",
+   "after": "bir kâse et (karışık domuz ve dana kıyma, fasulye, soğan, bitkisel yağ, baharat), eriyen peynir ve restoranın kendi sosu ile bir kâse yeşil salata, avokado ve krema; tortilla ile servis edilir",
+   "reason": "Same."
+  },
+  {
+   "lang": "tr",
+   "key": "cat.tacos.note",
+   "before": "Her porsiyonda yeşil salata, avokado, jalapeño turşusu ve hafif acı ev sosuyla 3 tacos bulunur.",
+   "after": "Her porsiyonda yeşil salata, avokado, jalapeño turşusu ve hafif acı restoranın kendi sosuyla 3 tacos bulunur.",
+   "reason": "Same ('ev sosu' = home sauce)."
+  }
+ ]
+}

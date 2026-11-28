@@ -1,6 +1,6 @@
 # Validare în browser și performanță (build local, configurație Netlify emulată)
 
-Rulat cu `node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-11-28 15:23 UTC. Rezultate brute: `06-validation-results.json`.
+Rulat cu `node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-11-28 17:02 UTC. Rezultate brute: `06-validation-results.json`.
 
 **Rezultat: 166/166 verificări trecute.**
 
@@ -166,14 +166,14 @@ Rulat cu `node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-1
 | axe WCAG 2.1 AA · mobile · ja: no critical/serious violations | ✅ | 0 violations |
 | axe WCAG 2.1 AA · mobile · ru: no critical/serious violations | ✅ | 0 violations |
 | axe WCAG 2.1 AA · mobile · zh-hant: no critical/serious violations | ✅ | 0 violations |
-| perf mobile-4G: LCP 2000 ms (target < 2500) | ✅ | FCP 980 ms · 649 KB / 12 req before scroll |
-| perf mobile-4G: CLS 0.0004 (target < 0.1) | ✅ |  |
-| perf mobile-4G-ar: LCP 1744 ms (target < 2500) | ✅ | FCP 1352 ms · 666 KB / 12 req before scroll |
+| perf mobile-4G: LCP 1980 ms (target < 2500) | ✅ | FCP 1012 ms · 649 KB / 12 req before scroll |
+| perf mobile-4G: CLS 0.0304 (target < 0.1) | ✅ |  |
+| perf mobile-4G-ar: LCP 1792 ms (target < 2500) | ✅ | FCP 1244 ms · 666 KB / 12 req before scroll |
 | perf mobile-4G-ar: CLS 0.0003 (target < 0.1) | ✅ |  |
-| perf mobile-4G-ja: LCP 1692 ms (target < 2500) | ✅ | FCP 1456 ms · 575 KB / 11 req before scroll |
+| perf mobile-4G-ja: LCP 1648 ms (target < 2500) | ✅ | FCP 1212 ms · 575 KB / 11 req before scroll |
 | perf mobile-4G-ja: CLS 0 (target < 0.1) | ✅ |  |
-| perf desktop-cable: LCP 332 ms (target < 2500) | ✅ | FCP 308 ms · 970 KB / 13 req before scroll |
-| perf desktop-cable: CLS 0.0136 (target < 0.1) | ✅ |  |
+| perf desktop-cable: LCP 368 ms (target < 2500) | ✅ | FCP 328 ms · 970 KB / 13 req before scroll |
+| perf desktop-cable: CLS 0.0144 (target < 0.1) | ✅ |  |
 
 ## Accesibilitate (axe-core 4.10 · WCAG 2.0/2.1 A + AA + best practices)
 
@@ -194,8 +194,8 @@ Implementat: skip link, landmark-uri, ierarhie de titluri, `lang` pe pagină și
 
 | Profil | LCP | FCP | CLS | Transfer inițial | Cereri |
 |---|---|---|---|---|---|
-| Mobil Pixel 7 · ~2,4 Mbps / 150 ms RTT · CPU 4× | **2000 ms** | 980 ms | 0.0004 | 649 KB | 12 |
-| Desktop 1440 · 5 Mbps / 28 ms · CPU 1× | **332 ms** | 308 ms | 0.0136 | 970 KB (incl. începutul video AV1) | 13 |
+| Mobil Pixel 7 · ~2,4 Mbps / 150 ms RTT · CPU 4× | **1980 ms** | 1012 ms | 0.0304 | 649 KB | 12 |
+| Desktop 1440 · 5 Mbps / 28 ms · CPU 1× | **368 ms** | 328 ms | 0.0144 | 970 KB (incl. începutul video AV1) | 13 |
 
 - HTML per limbă: 176 KB brut / **34 KB gzip** (CSS + JS inline, meniul complet randat static, sprite SVG). Fără framework și fără dependențe la rulare.
 - LCP pe mobil: fotografia autentică a chef-ului (AVIF, preîncărcată cu `imagesrcset` și `fetchpriority=high`). Pe desktop: posterul video (13 KB AVIF).
