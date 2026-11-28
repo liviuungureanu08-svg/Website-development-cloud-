@@ -1,5 +1,5 @@
 # Public Netlify deployment manifest — the ONLY files uploaded (200 files, 21.2 MB)
-# generated 2026-11-28T15:29:38.291Z by tools/deploy_netlify.mjs · path  bytes  sha256[0:16]
+# generated 2026-11-28T17:08:21.408Z by tools/deploy_netlify.mjs · path  bytes  sha256[0:16]
 404.html	2046	6f9a9b844fc6a88a
 _headers	924	fb72479640b1ee41
 _redirects	522	7572f22aa31d39af
@@ -191,12 +191,12 @@ nb/index.html	185412	b1545a80b49180ba
 nl/index.html	186865	601b6ea4e9f2b63e
 pl/index.html	187821	d62babb302a9006f
 pt/index.html	186928	8a4238aa57ff1e21
-ro/index.html	188132	3c6b489bc5cb66fe
+ro/index.html	188138	2c7cf30bd71507d4
 robots.txt	26	331ea9090db0c9f6
 ru/index.html	208518	fb5f2acf106aec3e
 sq/index.html	188846	de6f67ec5eb808fd
 sv/index.html	185516	b75e4c80886156de
-tr/index.html	187621	0371482d3fbcf554
+tr/index.html	187771	2d11c01391bb9070
 uk/index.html	207661	085cfb3e30181cd0
 zh-hans/index.html	185287	63c70a3b455261fb
 zh-hant/index.html	185323	e6848257bc422604

@@ -67,9 +67,17 @@ Netlify (SUA/UE) primește doar fișierele statice. Site-ul nu setează cookie-u
 - **Verificare pe site-ul public:** 93/93 de teste trecute (`docs/09-live-verification.md`). Suita locală are 94; testul de allowlist rulează doar pe build-ul local.
 - **Următorul pas recomandat:** revocați tokenul din Netlify (User settings → Applications → Personal access tokens). Site-ul rămâne online. Pentru actualizări viitoare veți crea un token nou, tot prin formularul securizat.
 
-## Versiunea cu 25 de limbi (ramura `scalia-25-languages`) — NEPUBLICATĂ
+## Versiunea cu 25 de limbi (ramura `scalia-25-languages`) — PUBLICATĂ la 28.11.2026
 
 - Site-ul live `https://scalia-concept-demo.netlify.app` rămâne **neschimbat** (versiunea cu 5 limbi) până la aprobarea explicită a noii versiuni.
 - Noua versiune a fost construită și validată doar local. Allowlist-ul de deploy include acum cele 25 de căi (`/it/ … /zh-hans/ /zh-hant/ … /hr/`); `_redirects` e generat pentru toate.
 - **Corecturi înainte de lansare (28.11):** traduceri, prefixul de preț, intervalele din arabă, avertismentul pentru alergeni (`docs/11`). Rebuild + validare completă: **166/166**. Manifestul public regenerat prin rulare uscată (fără rețea): 200 de fișiere, 21,2 MB.
 - Comanda, doar după aprobare: `NODE_USE_ENV_PROXY=1 NETLIFY_AUTH_TOKEN=proxy-injected node tools/deploy_netlify.mjs --site scalia-concept-demo --confirm-publish` (tokenul e injectat de proxy, nu e cerut în chat). Rulare uscată fără `--confirm-publish`.
+
+### Publicarea din 28.11.2026 (autorizată explicit de titular)
+
+- **Deploy:** `6b0b0a86d654eee53606039c`, același site și același URL: https://scalia-concept-demo.netlify.app (`docs/08-deployment-record.json`). 200 de fișiere, 25 de limbi.
+- **Cod:** ramura `scalia-25-languages`; ultima corecție a conținutului la commit `2d33410` (ro: „Taxă pentru loc la masă (coperto)”, tr: fără „ev yapımı”). Jurnal: `docs/12-final-corrections.json`.
+- **Validare înainte de publicare:** 166/166 (local). **După publicare, pe URL-ul public:** 165/165 (`docs/09-live-verification.md`; testul de allowlist rulează doar local).
+- **Setările Netlify ale site-ului** (protecție vizitatori și insignă dezactivate la 27.11) au rămas neatinse; headerele (`noindex`, CSP, HSTS) vin din `_headers` și sunt active pe pagini.
+- **Rollback:** deploy-ul precedent cu 5 limbi, `6b09f6ad0b35e2c872d7a142` (27.11.2026), este păstrat de Netlify. Restaurare: Netlify → Deploys → alegeți deploy-ul → *Publish deploy*, sau API `POST /api/v1/sites/af23c6d5-1964-4f97-b7a2-fe9f6c6f4ce1/deploys/6b09f6ad0b35e2c872d7a142/restore`. Nu a fost necesar.

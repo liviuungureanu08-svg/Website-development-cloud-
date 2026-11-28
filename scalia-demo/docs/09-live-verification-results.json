@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-27T21:40:23.242Z",
+  "date": "2026-11-28T17:08:36.486Z",
   "target": "https://scalia-concept-demo.netlify.app",
   "browser": "Chromium 158.0.8127.36",
   "checks": [
@@ -34,12 +34,142 @@
       "detail": "https://scalia-concept-demo.netlify.app/de/"
     },
     {
-      "name": "negotiation pt-BR → /en/",
+      "name": "negotiation ro-RO → /ro/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/ro/"
+    },
+    {
+      "name": "negotiation pl-PL → /pl/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/pl/"
+    },
+    {
+      "name": "negotiation pt-BR → /pt/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/pt/"
+    },
+    {
+      "name": "negotiation pt-PT → /pt/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/pt/"
+    },
+    {
+      "name": "negotiation nl-BE → /nl/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/nl/"
+    },
+    {
+      "name": "negotiation el-GR → /el/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/el/"
+    },
+    {
+      "name": "negotiation sq-AL → /sq/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/sq/"
+    },
+    {
+      "name": "negotiation ja-JP → /ja/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/ja/"
+    },
+    {
+      "name": "negotiation zh-CN → /zh-hans/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/zh-hans/"
+    },
+    {
+      "name": "negotiation zh-SG → /zh-hans/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/zh-hans/"
+    },
+    {
+      "name": "negotiation zh-TW → /zh-hant/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/zh-hant/"
+    },
+    {
+      "name": "negotiation zh-HK → /zh-hant/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/zh-hant/"
+    },
+    {
+      "name": "negotiation ko-KR → /ko/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/ko/"
+    },
+    {
+      "name": "negotiation ar-EG → /ar/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/ar/"
+    },
+    {
+      "name": "negotiation ar-MA → /ar/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/ar/"
+    },
+    {
+      "name": "negotiation tr-TR → /tr/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/tr/"
+    },
+    {
+      "name": "negotiation uk-UA → /uk/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/uk/"
+    },
+    {
+      "name": "negotiation ru-RU → /ru/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/ru/"
+    },
+    {
+      "name": "negotiation cs-CZ → /cs/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/cs/"
+    },
+    {
+      "name": "negotiation hu-HU → /hu/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/hu/"
+    },
+    {
+      "name": "negotiation sv-SE → /sv/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/sv/"
+    },
+    {
+      "name": "negotiation da-DK → /da/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/da/"
+    },
+    {
+      "name": "negotiation nb-NO → /nb/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/nb/"
+    },
+    {
+      "name": "negotiation nn-NO → /nb/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/nb/"
+    },
+    {
+      "name": "negotiation hr-HR → /hr/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/hr/"
+    },
+    {
+      "name": "negotiation fi-FI → /en/",
       "ok": true,
       "detail": "https://scalia-concept-demo.netlify.app/en/"
     },
     {
-      "name": "negotiation ja-JP → /en/",
+      "name": "negotiation he-IL → /en/",
+      "ok": true,
+      "detail": "https://scalia-concept-demo.netlify.app/en/"
+    },
+    {
+      "name": "negotiation hi-IN → /en/",
       "ok": true,
       "detail": "https://scalia-concept-demo.netlify.app/en/"
     },
@@ -59,27 +189,132 @@
       "detail": "https://scalia-concept-demo.netlify.app/en/"
     },
     {
-      "name": "direct URL /it/ has <html lang=\"it\">",
+      "name": "direct URL /it/ → lang=\"it\" dir=\"ltr\"",
       "ok": true,
-      "detail": ""
+      "detail": "it ltr"
     },
     {
-      "name": "direct URL /en/ has <html lang=\"en\">",
+      "name": "direct URL /en/ → lang=\"en\" dir=\"ltr\"",
       "ok": true,
-      "detail": ""
+      "detail": "en ltr"
     },
     {
-      "name": "direct URL /de/ has <html lang=\"de\">",
+      "name": "direct URL /de/ → lang=\"de\" dir=\"ltr\"",
       "ok": true,
-      "detail": ""
+      "detail": "de ltr"
     },
     {
-      "name": "direct URL /fr/ has <html lang=\"fr\">",
+      "name": "direct URL /fr/ → lang=\"fr\" dir=\"ltr\"",
       "ok": true,
-      "detail": ""
+      "detail": "fr ltr"
     },
     {
-      "name": "direct URL /es/ has <html lang=\"es\">",
+      "name": "direct URL /es/ → lang=\"es\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "es ltr"
+    },
+    {
+      "name": "direct URL /ro/ → lang=\"ro\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "ro ltr"
+    },
+    {
+      "name": "direct URL /pl/ → lang=\"pl\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "pl ltr"
+    },
+    {
+      "name": "direct URL /pt/ → lang=\"pt\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "pt ltr"
+    },
+    {
+      "name": "direct URL /nl/ → lang=\"nl\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "nl ltr"
+    },
+    {
+      "name": "direct URL /el/ → lang=\"el\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "el ltr"
+    },
+    {
+      "name": "direct URL /sq/ → lang=\"sq\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "sq ltr"
+    },
+    {
+      "name": "direct URL /ja/ → lang=\"ja\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "ja ltr"
+    },
+    {
+      "name": "direct URL /zh-hans/ → lang=\"zh-Hans\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "zh-Hans ltr"
+    },
+    {
+      "name": "direct URL /zh-hant/ → lang=\"zh-Hant\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "zh-Hant ltr"
+    },
+    {
+      "name": "direct URL /ko/ → lang=\"ko\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "ko ltr"
+    },
+    {
+      "name": "direct URL /ar/ → lang=\"ar\" dir=\"rtl\"",
+      "ok": true,
+      "detail": "ar rtl"
+    },
+    {
+      "name": "direct URL /tr/ → lang=\"tr\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "tr ltr"
+    },
+    {
+      "name": "direct URL /uk/ → lang=\"uk\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "uk ltr"
+    },
+    {
+      "name": "direct URL /ru/ → lang=\"ru\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "ru ltr"
+    },
+    {
+      "name": "direct URL /cs/ → lang=\"cs\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "cs ltr"
+    },
+    {
+      "name": "direct URL /hu/ → lang=\"hu\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "hu ltr"
+    },
+    {
+      "name": "direct URL /sv/ → lang=\"sv\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "sv ltr"
+    },
+    {
+      "name": "direct URL /da/ → lang=\"da\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "da ltr"
+    },
+    {
+      "name": "direct URL /nb/ → lang=\"nb\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "nb ltr"
+    },
+    {
+      "name": "direct URL /hr/ → lang=\"hr\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "hr ltr"
+    },
+    {
+      "name": "?lang=zh-hant (URL path form) selects Traditional Chinese",
       "ok": true,
       "detail": ""
     },
@@ -286,7 +521,7 @@
     {
       "name": "mobile first screen (Galaxy S9+, DE): headline + menu CTA visible",
       "ok": true,
-      "detail": "CTA 601 / 700px"
+      "detail": "CTA 623 / 658px"
     },
     {
       "name": "security headers present (CSP, nosniff, referrer, HSTS)",
@@ -384,9 +619,94 @@
       "detail": ""
     },
     {
+      "name": "25 languages: identical prices to the Italian menu, all shown with the € symbol",
+      "ok": true,
+      "detail": "97 prices × 25"
+    },
+    {
+      "name": "25 languages: 95 items, 14 allergens (+Italian names), 12 frozen, 2 missing prices, alcohol warning, translation notice, 25-language selector",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "25 languages: no horizontal overflow at 360, 390 and 1440 px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "25 languages: 'from €X' wording on the right side of the price (after it in ja/ko/zh/tr/hu), no 'minimum/at least' wording, no 'alcohol-free' claim on the Batida de Coco cocktail",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "25 languages: allergen notice visible at the top of the menu (above the menu tools), with a link to the 14 allergen groups",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Arabic (RTL): no numeric range written with a dash in visible text (hours and sizes use من … إلى/حتى)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "25 languages: menu CTA visible on the first mobile screen",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "25 languages: no console errors, failed requests or raw/untranslated keys",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "RTL (ar): document direction rtl, logo on the right, search icon on the right edge of the field",
+      "ok": true,
+      "detail": "{\"brand\":256,\"icon\":203}"
+    },
+    {
+      "name": "allergen notice link opens the 14-group allergen list",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "selector opens as a modal dialog and focuses the search field",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "selector search: native names, English names, transliterations, codes, accent-insensitive, non-Latin scripts",
+      "ok": true,
+      "detail": "20 queries"
+    },
+    {
+      "name": "selector: empty state for unknown query",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "selector: Escape closes and returns focus to the language button",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "selector: keyboard (type + arrows + Enter) switches language",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "selector choice is remembered on the next visit (overrides browser language)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "selector dialog: axe WCAG 2.1 AA, no violations",
+      "ok": true,
+      "detail": ""
+    },
+    {
       "name": "desktop hero video plays (muted, inline)",
       "ok": true,
-      "detail": "hero-848.av1.mp4 t=3.24s"
+      "detail": "hero-848.av1.mp4 t=3.17s"
     },
     {
       "name": "video pause control works",
@@ -424,7 +744,7 @@
       "detail": ""
     },
     {
-      "name": "no-JS root offers 5 language links",
+      "name": "no-JS root offers all 25 language links",
       "ok": true,
       "detail": ""
     },
@@ -449,40 +769,122 @@
       "detail": "0 violations"
     },
     {
-      "name": "perf mobile-4G: LCP 2324 ms (target < 2500)",
+      "name": "axe WCAG 2.1 AA · mobile · ar: no critical/serious violations",
       "ok": true,
-      "detail": "FCP 740 ms · 603 KB / 9 req before scroll"
+      "detail": "0 violations"
     },
     {
-      "name": "perf mobile-4G: CLS 0.0139 (target < 0.1)",
+      "name": "axe WCAG 2.1 AA · mobile · ja: no critical/serious violations",
+      "ok": true,
+      "detail": "0 violations"
+    },
+    {
+      "name": "axe WCAG 2.1 AA · mobile · ru: no critical/serious violations",
+      "ok": true,
+      "detail": "0 violations"
+    },
+    {
+      "name": "axe WCAG 2.1 AA · mobile · zh-hant: no critical/serious violations",
+      "ok": true,
+      "detail": "0 violations"
+    },
+    {
+      "name": "perf mobile-4G: LCP 2052 ms (target < 2500)",
+      "ok": true,
+      "detail": "FCP 1068 ms · 649 KB / 12 req before scroll"
+    },
+    {
+      "name": "perf mobile-4G: CLS 0.0305 (target < 0.1)",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "perf desktop-cable: LCP 364 ms (target < 2500)",
+      "name": "perf mobile-4G-ar: LCP 1516 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 320 ms · 924 KB / 10 req before scroll"
+      "detail": "FCP 1492 ms · 666 KB / 12 req before scroll"
     },
     {
-      "name": "perf desktop-cable: CLS 0.0075 (target < 0.1)",
+      "name": "perf mobile-4G-ar: CLS 0.0004 (target < 0.1)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "perf mobile-4G-ja: LCP 1980 ms (target < 2500)",
+      "ok": true,
+      "detail": "FCP 1488 ms · 573 KB / 11 req before scroll"
+    },
+    {
+      "name": "perf mobile-4G-ja: CLS 0 (target < 0.1)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "perf desktop-cable: LCP 348 ms (target < 2500)",
+      "ok": true,
+      "detail": "FCP 348 ms · 970 KB / 13 req before scroll"
+    },
+    {
+      "name": "perf desktop-cable: CLS 0.0084 (target < 0.1)",
       "ok": true,
       "detail": ""
     }
   ],
   "perf": {
     "mobile-4G": {
-      "lcp": 2324,
-      "cls": 0.0139,
+      "lcp": 2052,
+      "cls": 0.0305,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 740,
-      "dom": 678,
-      "loadEventMs": 2428,
-      "initialTransferKB": 603,
-      "requests": 9,
+      "fcp": 1068,
+      "dom": 831,
+      "loadEventMs": 2594,
+      "initialTransferKB": 649,
+      "requests": 12,
       "byType": {
         "Document": 1,
         "Image": 5,
-        "Font": 3
+        "Font": 6
+      },
+      "network": {
+        "latency": 150,
+        "down": 300000,
+        "up": 93750
+      },
+      "cpuSlowdown": 4
+    },
+    "mobile-4G-ar": {
+      "lcp": 1516,
+      "cls": 0.0004,
+      "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
+      "fcp": 1492,
+      "dom": 1193,
+      "loadEventMs": 2670,
+      "initialTransferKB": 666,
+      "requests": 12,
+      "byType": {
+        "Document": 1,
+        "Image": 5,
+        "Font": 6
+      },
+      "network": {
+        "latency": 150,
+        "down": 300000,
+        "up": 93750
+      },
+      "cpuSlowdown": 4
+    },
+    "mobile-4G-ja": {
+      "lcp": 1980,
+      "cls": 0,
+      "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
+      "fcp": 1488,
+      "dom": 1168,
+      "loadEventMs": 2464,
+      "initialTransferKB": 573,
+      "requests": 11,
+      "byType": {
+        "Document": 1,
+        "Image": 5,
+        "Font": 5
       },
       "network": {
         "latency": 150,
@@ -492,18 +894,18 @@
       "cpuSlowdown": 4
     },
     "desktop-cable": {
-      "lcp": 364,
-      "cls": 0.0075,
+      "lcp": 348,
+      "cls": 0.0084,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 320,
-      "dom": 264,
-      "loadEventMs": 897,
-      "initialTransferKB": 924,
-      "requests": 10,
+      "fcp": 348,
+      "dom": 298,
+      "loadEventMs": 1014,
+      "initialTransferKB": 970,
+      "requests": 13,
       "byType": {
         "Document": 1,
         "Image": 5,
-        "Font": 3,
+        "Font": 6,
         "Media": 1
       },
       "network": {
@@ -518,7 +920,11 @@
     "desktop-light": [],
     "desktop-dark": [],
     "mobile-light": [],
-    "mobile-dark": []
+    "mobile-dark": [],
+    "mobile-ar": [],
+    "mobile-ja": [],
+    "mobile-ru": [],
+    "mobile-zh-hant": []
   },
   "screenshots": []
 }
