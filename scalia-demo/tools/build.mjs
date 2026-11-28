@@ -230,7 +230,7 @@ function page(lang) {
   const langOptions = LANGS.map((l) => {
     const M = LANG_META[l];
     const key = norm([M.name, M.english, ...M.aliases, l, PATH[l]].join(" "));
-    return `<li role="option" id="lo-${PATH[l]}" class="lang-opt" aria-selected="${l === lang}" data-href="../${PATH[l]}/" data-search="${esc(key)}"><a href="../${PATH[l]}/" hreflang="${l}" lang="${l}" data-lang="${l}" tabindex="-1"><span class="lo-native" dir="${DIR[l]}">${esc(M.name)}</span><span class="lo-en" lang="en">${esc(M.english)}</span>${l === lang ? `<span class="lo-cur">${icon("check")}<span class="sr-only">${esc(u.langCurrent)}</span></span>` : `<span class="lo-code">${esc(l)}</span>`}</a></li>`;
+    return `<li role="none" class="lang-opt" data-href="../${PATH[l]}/" data-search="${esc(key)}"><a role="option" id="lo-${PATH[l]}" aria-selected="${l === lang}" href="../${PATH[l]}/" hreflang="${l}" lang="${l}" data-lang="${l}" tabindex="-1"><span class="lo-native" dir="${DIR[l]}">${esc(M.name)}</span><span class="lo-en" lang="en">${esc(M.english)}</span>${l === lang ? `<span class="lo-cur">${icon("check")}<span class="sr-only">${esc(u.langCurrent)}</span></span>` : `<span class="lo-code">${esc(l)}</span>`}</a></li>`;
   }).join("");
   const alt = LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${SITE_URL ? `${SITE_URL}/${PATH[l]}/` : `../${PATH[l]}/`}">`).join("") + `<link rel="alternate" hreflang="x-default" href="${SITE_URL ? `${SITE_URL}/` : "../"}">`;
   const ld = {

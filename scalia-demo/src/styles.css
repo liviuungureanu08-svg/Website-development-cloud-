@@ -482,7 +482,7 @@ address strong { font-family: var(--f-display); font-weight: 500; font-size: 1.3
 .lo-cur .ic { width: 1.3rem; height: 1.3rem; }
 .lang-opt.is-active a, .lang-list a:hover { background: var(--basalt-3); }
 .lang-opt.is-active a { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--gold) 55%, transparent); }
-.lang-opt[aria-selected="true"] .lo-native { color: var(--gold); }
+.lang-opt a[aria-selected="true"] .lo-native { color: var(--gold); }
 .langdlg-empty { margin: 0 1.25rem 1.25rem; color: var(--on-dark-muted); }
 @media (min-width: 640px) { .lang-list { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 639px) {

@@ -347,7 +347,7 @@ for (const [name, opts] of VIEWS) {
   const ns = await browser.newContext({ viewport: { width: 1440, height: 900 }, javaScriptEnabled: false });
   const n = await ns.newPage(); await n.goto(`${BASE}/de/`);
   check("no-JS: menu is rendered server-side", (await n.$$(".item")).length > 90);
-  await n.goto(`${BASE}/`); check("no-JS root offers 5 language links", (await n.$$("a[data-lang]")).length === 5);
+  await n.goto(`${BASE}/`); check("no-JS root offers all 25 language links", (await n.$$("a[data-lang]")).length === 25);
   await ns.close();
 }
 

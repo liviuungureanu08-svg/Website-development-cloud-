@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-27T21:24:00.781Z",
+  "date": "2026-11-28T13:10:46.791Z",
   "target": "http://127.0.0.1:8799",
   "browser": "Chromium 158.0.8127.36",
   "checks": [
@@ -34,12 +34,142 @@
       "detail": "http://127.0.0.1:8799/de/"
     },
     {
-      "name": "negotiation pt-BR → /en/",
+      "name": "negotiation ro-RO → /ro/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/ro/"
+    },
+    {
+      "name": "negotiation pl-PL → /pl/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/pl/"
+    },
+    {
+      "name": "negotiation pt-BR → /pt/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/pt/"
+    },
+    {
+      "name": "negotiation pt-PT → /pt/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/pt/"
+    },
+    {
+      "name": "negotiation nl-BE → /nl/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/nl/"
+    },
+    {
+      "name": "negotiation el-GR → /el/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/el/"
+    },
+    {
+      "name": "negotiation sq-AL → /sq/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/sq/"
+    },
+    {
+      "name": "negotiation ja-JP → /ja/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/ja/"
+    },
+    {
+      "name": "negotiation zh-CN → /zh-hans/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/zh-hans/"
+    },
+    {
+      "name": "negotiation zh-SG → /zh-hans/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/zh-hans/"
+    },
+    {
+      "name": "negotiation zh-TW → /zh-hant/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/zh-hant/"
+    },
+    {
+      "name": "negotiation zh-HK → /zh-hant/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/zh-hant/"
+    },
+    {
+      "name": "negotiation ko-KR → /ko/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/ko/"
+    },
+    {
+      "name": "negotiation ar-EG → /ar/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/ar/"
+    },
+    {
+      "name": "negotiation ar-MA → /ar/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/ar/"
+    },
+    {
+      "name": "negotiation tr-TR → /tr/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/tr/"
+    },
+    {
+      "name": "negotiation uk-UA → /uk/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/uk/"
+    },
+    {
+      "name": "negotiation ru-RU → /ru/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/ru/"
+    },
+    {
+      "name": "negotiation cs-CZ → /cs/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/cs/"
+    },
+    {
+      "name": "negotiation hu-HU → /hu/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/hu/"
+    },
+    {
+      "name": "negotiation sv-SE → /sv/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/sv/"
+    },
+    {
+      "name": "negotiation da-DK → /da/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/da/"
+    },
+    {
+      "name": "negotiation nb-NO → /nb/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/nb/"
+    },
+    {
+      "name": "negotiation nn-NO → /nb/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/nb/"
+    },
+    {
+      "name": "negotiation hr-HR → /hr/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/hr/"
+    },
+    {
+      "name": "negotiation fi-FI → /en/",
       "ok": true,
       "detail": "http://127.0.0.1:8799/en/"
     },
     {
-      "name": "negotiation ja-JP → /en/",
+      "name": "negotiation he-IL → /en/",
+      "ok": true,
+      "detail": "http://127.0.0.1:8799/en/"
+    },
+    {
+      "name": "negotiation hi-IN → /en/",
       "ok": true,
       "detail": "http://127.0.0.1:8799/en/"
     },
@@ -59,27 +189,132 @@
       "detail": "http://127.0.0.1:8799/en/"
     },
     {
-      "name": "direct URL /it/ has <html lang=\"it\">",
+      "name": "direct URL /it/ → lang=\"it\" dir=\"ltr\"",
       "ok": true,
-      "detail": ""
+      "detail": "it ltr"
     },
     {
-      "name": "direct URL /en/ has <html lang=\"en\">",
+      "name": "direct URL /en/ → lang=\"en\" dir=\"ltr\"",
       "ok": true,
-      "detail": ""
+      "detail": "en ltr"
     },
     {
-      "name": "direct URL /de/ has <html lang=\"de\">",
+      "name": "direct URL /de/ → lang=\"de\" dir=\"ltr\"",
       "ok": true,
-      "detail": ""
+      "detail": "de ltr"
     },
     {
-      "name": "direct URL /fr/ has <html lang=\"fr\">",
+      "name": "direct URL /fr/ → lang=\"fr\" dir=\"ltr\"",
       "ok": true,
-      "detail": ""
+      "detail": "fr ltr"
     },
     {
-      "name": "direct URL /es/ has <html lang=\"es\">",
+      "name": "direct URL /es/ → lang=\"es\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "es ltr"
+    },
+    {
+      "name": "direct URL /ro/ → lang=\"ro\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "ro ltr"
+    },
+    {
+      "name": "direct URL /pl/ → lang=\"pl\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "pl ltr"
+    },
+    {
+      "name": "direct URL /pt/ → lang=\"pt\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "pt ltr"
+    },
+    {
+      "name": "direct URL /nl/ → lang=\"nl\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "nl ltr"
+    },
+    {
+      "name": "direct URL /el/ → lang=\"el\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "el ltr"
+    },
+    {
+      "name": "direct URL /sq/ → lang=\"sq\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "sq ltr"
+    },
+    {
+      "name": "direct URL /ja/ → lang=\"ja\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "ja ltr"
+    },
+    {
+      "name": "direct URL /zh-hans/ → lang=\"zh-Hans\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "zh-Hans ltr"
+    },
+    {
+      "name": "direct URL /zh-hant/ → lang=\"zh-Hant\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "zh-Hant ltr"
+    },
+    {
+      "name": "direct URL /ko/ → lang=\"ko\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "ko ltr"
+    },
+    {
+      "name": "direct URL /ar/ → lang=\"ar\" dir=\"rtl\"",
+      "ok": true,
+      "detail": "ar rtl"
+    },
+    {
+      "name": "direct URL /tr/ → lang=\"tr\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "tr ltr"
+    },
+    {
+      "name": "direct URL /uk/ → lang=\"uk\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "uk ltr"
+    },
+    {
+      "name": "direct URL /ru/ → lang=\"ru\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "ru ltr"
+    },
+    {
+      "name": "direct URL /cs/ → lang=\"cs\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "cs ltr"
+    },
+    {
+      "name": "direct URL /hu/ → lang=\"hu\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "hu ltr"
+    },
+    {
+      "name": "direct URL /sv/ → lang=\"sv\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "sv ltr"
+    },
+    {
+      "name": "direct URL /da/ → lang=\"da\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "da ltr"
+    },
+    {
+      "name": "direct URL /nb/ → lang=\"nb\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "nb ltr"
+    },
+    {
+      "name": "direct URL /hr/ → lang=\"hr\" dir=\"ltr\"",
+      "ok": true,
+      "detail": "hr ltr"
+    },
+    {
+      "name": "?lang=zh-hant (URL path form) selects Traditional Chinese",
       "ok": true,
       "detail": ""
     },
@@ -331,7 +566,7 @@
     {
       "name": "deploy allowlist: public build contains only customer-facing files, all referenced",
       "ok": true,
-      "detail": "173 files"
+      "detail": "200 files"
     },
     {
       "name": "asset reachable /assets/video/hero-848.av1.mp4",
@@ -389,6 +624,71 @@
       "detail": ""
     },
     {
+      "name": "25 languages: identical prices to the Italian menu (all items, all variants)",
+      "ok": true,
+      "detail": "97 prices × 25"
+    },
+    {
+      "name": "25 languages: 95 items, 14 allergens (+Italian names), 12 frozen, 2 missing prices, alcohol warning, translation notice, 25-language selector",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "25 languages: no horizontal overflow at 360, 390 and 1440 px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "25 languages: menu CTA visible on the first mobile screen",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "25 languages: no console errors, failed requests or raw/untranslated keys",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "RTL (ar): document direction rtl, logo on the right, search icon on the right edge of the field",
+      "ok": true,
+      "detail": "{\"brand\":256,\"icon\":203}"
+    },
+    {
+      "name": "selector opens as a modal dialog and focuses the search field",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "selector search: native names, English names, transliterations, codes, accent-insensitive, non-Latin scripts",
+      "ok": true,
+      "detail": "20 queries"
+    },
+    {
+      "name": "selector: empty state for unknown query",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "selector: Escape closes and returns focus to the language button",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "selector: keyboard (type + arrows + Enter) switches language",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "selector choice is remembered on the next visit (overrides browser language)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "selector dialog: axe WCAG 2.1 AA, no violations",
+      "ok": false,
+      "detail": "nested-interactive(serious)"
+    },
+    {
       "name": "desktop hero video plays (muted, inline)",
       "ok": true,
       "detail": "hero-848.av1.mp4 t=3.01s"
@@ -430,7 +730,7 @@
     },
     {
       "name": "no-JS root offers 5 language links",
-      "ok": true,
+      "ok": false,
       "detail": ""
     },
     {
@@ -454,40 +754,122 @@
       "detail": "0 violations"
     },
     {
-      "name": "perf mobile-4G: LCP 2176 ms (target < 2500)",
+      "name": "axe WCAG 2.1 AA · mobile · ar: no critical/serious violations",
       "ok": true,
-      "detail": "FCP 696 ms · 603 KB / 9 req before scroll"
+      "detail": "0 violations"
     },
     {
-      "name": "perf mobile-4G: CLS 0.0139 (target < 0.1)",
+      "name": "axe WCAG 2.1 AA · mobile · ja: no critical/serious violations",
+      "ok": true,
+      "detail": "0 violations"
+    },
+    {
+      "name": "axe WCAG 2.1 AA · mobile · ru: no critical/serious violations",
+      "ok": true,
+      "detail": "0 violations"
+    },
+    {
+      "name": "axe WCAG 2.1 AA · mobile · zh-hant: no critical/serious violations",
+      "ok": true,
+      "detail": "0 violations"
+    },
+    {
+      "name": "perf mobile-4G: LCP 2068 ms (target < 2500)",
+      "ok": true,
+      "detail": "FCP 744 ms · 649 KB / 12 req before scroll"
+    },
+    {
+      "name": "perf mobile-4G: CLS 0.0305 (target < 0.1)",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "perf desktop-cable: LCP 272 ms (target < 2500)",
+      "name": "perf mobile-4G-ar: LCP 1928 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 272 ms · 924 KB / 10 req before scroll"
+      "detail": "FCP 1092 ms · 666 KB / 12 req before scroll"
     },
     {
-      "name": "perf desktop-cable: CLS 0.0073 (target < 0.1)",
+      "name": "perf mobile-4G-ar: CLS 0.0005 (target < 0.1)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "perf mobile-4G-ja: LCP 1396 ms (target < 2500)",
+      "ok": true,
+      "detail": "FCP 1316 ms · 574 KB / 11 req before scroll"
+    },
+    {
+      "name": "perf mobile-4G-ja: CLS 0 (target < 0.1)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "perf desktop-cable: LCP 356 ms (target < 2500)",
+      "ok": true,
+      "detail": "FCP 356 ms · 970 KB / 13 req before scroll"
+    },
+    {
+      "name": "perf desktop-cable: CLS 0.0072 (target < 0.1)",
       "ok": true,
       "detail": ""
     }
   ],
   "perf": {
     "mobile-4G": {
-      "lcp": 2176,
-      "cls": 0.0139,
+      "lcp": 2068,
+      "cls": 0.0305,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 696,
-      "dom": 624,
-      "loadEventMs": 2348,
-      "initialTransferKB": 603,
-      "requests": 9,
+      "fcp": 744,
+      "dom": 680,
+      "loadEventMs": 2465,
+      "initialTransferKB": 649,
+      "requests": 12,
       "byType": {
         "Document": 1,
         "Image": 5,
-        "Font": 3
+        "Font": 6
+      },
+      "network": {
+        "latency": 150,
+        "down": 300000,
+        "up": 93750
+      },
+      "cpuSlowdown": 4
+    },
+    "mobile-4G-ar": {
+      "lcp": 1928,
+      "cls": 0.0005,
+      "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
+      "fcp": 1092,
+      "dom": 874,
+      "loadEventMs": 2516,
+      "initialTransferKB": 666,
+      "requests": 12,
+      "byType": {
+        "Document": 1,
+        "Image": 5,
+        "Font": 6
+      },
+      "network": {
+        "latency": 150,
+        "down": 300000,
+        "up": 93750
+      },
+      "cpuSlowdown": 4
+    },
+    "mobile-4G-ja": {
+      "lcp": 1396,
+      "cls": 0,
+      "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
+      "fcp": 1316,
+      "dom": 1099,
+      "loadEventMs": 1505,
+      "initialTransferKB": 574,
+      "requests": 11,
+      "byType": {
+        "Document": 1,
+        "Image": 5,
+        "Font": 5
       },
       "network": {
         "latency": 150,
@@ -497,18 +879,18 @@
       "cpuSlowdown": 4
     },
     "desktop-cable": {
-      "lcp": 272,
-      "cls": 0.0073,
+      "lcp": 356,
+      "cls": 0.0072,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 272,
-      "dom": 216,
-      "loadEventMs": 758,
-      "initialTransferKB": 924,
-      "requests": 10,
+      "fcp": 356,
+      "dom": 274,
+      "loadEventMs": 835,
+      "initialTransferKB": 970,
+      "requests": 13,
       "byType": {
         "Document": 1,
         "Image": 5,
-        "Font": 3,
+        "Font": 6,
         "Media": 1
       },
       "network": {
@@ -523,7 +905,11 @@
     "desktop-light": [],
     "desktop-dark": [],
     "mobile-light": [],
-    "mobile-dark": []
+    "mobile-dark": [],
+    "mobile-ar": [],
+    "mobile-ja": [],
+    "mobile-ru": [],
+    "mobile-zh-hant": []
   },
   "screenshots": []
 }

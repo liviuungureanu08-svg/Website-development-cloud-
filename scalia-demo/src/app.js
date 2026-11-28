@@ -32,7 +32,7 @@
       if (!v.length) { lactive = -1; lq.removeAttribute("aria-activedescendant"); return; }
       lactive = (i + v.length) % v.length;
       v[lactive].classList.add("is-active");
-      lq.setAttribute("aria-activedescendant", v[lactive].id);
+      lq.setAttribute("aria-activedescendant", $("a", v[lactive]).id);
       v[lactive].scrollIntoView({ block: "nearest" });
     };
     var lfilter = function () {
@@ -40,7 +40,7 @@
       lopts.forEach(function (o) { var ok = !t || o.dataset.search.indexOf(t) > -1; o.hidden = !ok; if (ok) n++; });
       lempty.hidden = n > 0;
       lstat.textContent = lstat.dataset.tpl.replace("{n}", n);
-      var v = lvisible(), cur = v.findIndex(function (o) { return o.getAttribute("aria-selected") === "true"; });
+      var v = lvisible(), cur = v.findIndex(function (o) { return $("a", o).getAttribute("aria-selected") === "true"; });
       lsetActive(t ? 0 : Math.max(cur, 0));
     };
     langBtn.setAttribute("aria-expanded", "false");
