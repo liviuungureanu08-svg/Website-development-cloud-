@@ -81,3 +81,11 @@ Netlify (SUA/UE) primește doar fișierele statice. Site-ul nu setează cookie-u
 - **Validare înainte de publicare:** 166/166 (local). **După publicare, pe URL-ul public:** 165/165 (`docs/09-live-verification.md`; testul de allowlist rulează doar local).
 - **Setările Netlify ale site-ului** (protecție vizitatori și insignă dezactivate la 27.11) au rămas neatinse; headerele (`noindex`, CSP, HSTS) vin din `_headers` și sunt active pe pagini.
 - **Rollback:** deploy-ul precedent cu 5 limbi, `6b09f6ad0b35e2c872d7a142` (27.11.2026), este păstrat de Netlify. Restaurare: Netlify → Deploys → alegeți deploy-ul → *Publish deploy*, sau API `POST /api/v1/sites/af23c6d5-1964-4f97-b7a2-fe9f6c6f4ce1/deploys/6b09f6ad0b35e2c872d7a142/restore`. Nu a fost necesar.
+
+### Lansarea finală (28.11.2026): fără mențiuni demo, același site
+
+- **Deploy final:** `6b0b192984eed1ba63fa1a40` pe https://scalia-concept-demo.netlify.app (același site, aceeași adresă; `docs/08-deployment-record.json`).
+- **Cod:** ramura `scalia-25-languages`. Mențiunile „demo / neoficial / concept” au fost eliminate din cele 25 de limbi; creditul „Depth of Focus” a rămas.
+- **Validare:** 172/172 pe build-ul local, **167/167 pe URL-ul public** (`docs/09-live-verification.md`; cele 5 teste rămase rulează doar local: allowlist de deploy, producție/preview).
+- **Indexare:** adresa temporară rămâne `noindex` până la alegerea domeniului definitiv (`docs/13`).
+- **Rollback:** deploy-ul anterior (25 de limbi, încă cu mențiuni demo) `6b0b0a86d654eee53606039c`; înaintea lui, versiunea cu 5 limbi `6b09f6ad0b35e2c872d7a142`. Ambele sunt păstrate de Netlify (*Deploys* → *Publish deploy*, sau API `POST /api/v1/sites/af23c6d5-1964-4f97-b7a2-fe9f6c6f4ce1/deploys/<id>/restore`). Nu a fost necesar.

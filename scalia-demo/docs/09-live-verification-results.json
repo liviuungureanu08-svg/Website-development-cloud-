@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28T17:08:36.486Z",
+  "date": "2026-11-28T18:11:01.502Z",
   "target": "https://scalia-concept-demo.netlify.app",
   "browser": "Chromium 158.0.8127.36",
   "checks": [
@@ -476,17 +476,17 @@
     {
       "name": "mobile first screen: identity (logo + 'Scalia Comida Mexicana' eyebrow) visible",
       "ok": true,
-      "detail": "eyebrow at 243px"
+      "detail": "eyebrow at 215px"
     },
     {
       "name": "mobile first screen: headline fully visible",
       "ok": true,
-      "detail": "262–346 / 664px"
+      "detail": "234–318 / 664px"
     },
     {
       "name": "mobile first screen: primary CTA 'menu' fully visible",
       "ok": true,
-      "detail": "CTA bottom 543 / 664px"
+      "detail": "CTA bottom 515 / 664px"
     },
     {
       "name": "action bar hidden while hero CTAs visible",
@@ -516,12 +516,12 @@
     {
       "name": "mobile first screen (Pixel 7, DE): headline + menu CTA visible",
       "ok": true,
-      "detail": "CTA 784 / 839px"
+      "detail": "CTA 757 / 839px"
     },
     {
       "name": "mobile first screen (Galaxy S9+, DE): headline + menu CTA visible",
       "ok": true,
-      "detail": "CTA 623 / 658px"
+      "detail": "CTA 580 / 658px"
     },
     {
       "name": "security headers present (CSP, nosniff, referrer, HSTS)",
@@ -529,7 +529,7 @@
       "detail": ""
     },
     {
-      "name": "public demo stays out of search engines (X-Robots-Tag noindex + meta)",
+      "name": "preview build stays out of search engines (X-Robots-Tag noindex + meta) until the permanent domain is chosen",
       "ok": true,
       "detail": ""
     },
@@ -611,10 +611,20 @@
     {
       "name": "menu uncertainties preserved (2 missing prices, alcohol warning, 14 allergens, 12 frozen markers, price disclaimer)",
       "ok": true,
-      "detail": "{\"missing\":2,\"alcohol\":1,\"allergens\":14,\"frozen\":12,\"disclaimer\":true,\"reviewsQuotes\":0,\"credit\":true,\"ribbon\":true}"
+      "detail": "{\"missing\":2,\"alcohol\":1,\"allergens\":14,\"frozen\":12,\"disclaimer\":true,\"reviewsQuotes\":0,\"credit\":true,\"ribbon\":false,\"footer\":\"Photos, video, logo and menu © Scalia Comida Mexicana. Original video footage: Depth of Focus.\"}"
     },
     {
-      "name": "no third-party review quotes; video credit + demo ribbon present",
+      "name": "no third-party review quotes; video credit (Depth of Focus) present; no demo ribbon",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no demonstration-only messaging (ribbon, 'unofficial', 'concept', 'demo') in 25 languages, root page and 404, incl. meta/Open Graph",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "third-party video credit (Depth of Focus) kept in all 25 footers",
       "ok": true,
       "detail": ""
     },
@@ -706,7 +716,7 @@
     {
       "name": "desktop hero video plays (muted, inline)",
       "ok": true,
-      "detail": "hero-848.av1.mp4 t=3.17s"
+      "detail": "hero-848.av1.mp4 t=3.20s"
     },
     {
       "name": "video pause control works",
@@ -789,29 +799,29 @@
       "detail": "0 violations"
     },
     {
-      "name": "perf mobile-4G: LCP 2052 ms (target < 2500)",
+      "name": "perf mobile-4G: LCP 2036 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 1068 ms · 649 KB / 12 req before scroll"
+      "detail": "FCP 900 ms · 649 KB / 12 req before scroll"
     },
     {
-      "name": "perf mobile-4G: CLS 0.0305 (target < 0.1)",
+      "name": "perf mobile-4G: CLS 0.0004 (target < 0.1)",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "perf mobile-4G-ar: LCP 1516 ms (target < 2500)",
+      "name": "perf mobile-4G-ar: LCP 2004 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 1492 ms · 666 KB / 12 req before scroll"
+      "detail": "FCP 1464 ms · 665 KB / 12 req before scroll"
     },
     {
-      "name": "perf mobile-4G-ar: CLS 0.0004 (target < 0.1)",
+      "name": "perf mobile-4G-ar: CLS 0 (target < 0.1)",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "perf mobile-4G-ja: LCP 1980 ms (target < 2500)",
+      "name": "perf mobile-4G-ja: LCP 1580 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 1488 ms · 573 KB / 11 req before scroll"
+      "detail": "FCP 1552 ms · 573 KB / 11 req before scroll"
     },
     {
       "name": "perf mobile-4G-ja: CLS 0 (target < 0.1)",
@@ -819,9 +829,9 @@
       "detail": ""
     },
     {
-      "name": "perf desktop-cable: LCP 348 ms (target < 2500)",
+      "name": "perf desktop-cable: LCP 384 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 348 ms · 970 KB / 13 req before scroll"
+      "detail": "FCP 384 ms · 970 KB / 13 req before scroll"
     },
     {
       "name": "perf desktop-cable: CLS 0.0084 (target < 0.1)",
@@ -831,12 +841,12 @@
   ],
   "perf": {
     "mobile-4G": {
-      "lcp": 2052,
-      "cls": 0.0305,
+      "lcp": 2036,
+      "cls": 0.0004,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 1068,
-      "dom": 831,
-      "loadEventMs": 2594,
+      "fcp": 900,
+      "dom": 827,
+      "loadEventMs": 2608,
       "initialTransferKB": 649,
       "requests": 12,
       "byType": {
@@ -852,13 +862,13 @@
       "cpuSlowdown": 4
     },
     "mobile-4G-ar": {
-      "lcp": 1516,
-      "cls": 0.0004,
+      "lcp": 2004,
+      "cls": 0,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 1492,
-      "dom": 1193,
-      "loadEventMs": 2670,
-      "initialTransferKB": 666,
+      "fcp": 1464,
+      "dom": 1088,
+      "loadEventMs": 2626,
+      "initialTransferKB": 665,
       "requests": 12,
       "byType": {
         "Document": 1,
@@ -873,12 +883,12 @@
       "cpuSlowdown": 4
     },
     "mobile-4G-ja": {
-      "lcp": 1980,
+      "lcp": 1580,
       "cls": 0,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 1488,
-      "dom": 1168,
-      "loadEventMs": 2464,
+      "fcp": 1552,
+      "dom": 1350,
+      "loadEventMs": 1799,
       "initialTransferKB": 573,
       "requests": 11,
       "byType": {
@@ -894,12 +904,12 @@
       "cpuSlowdown": 4
     },
     "desktop-cable": {
-      "lcp": 348,
+      "lcp": 384,
       "cls": 0.0084,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 348,
-      "dom": 298,
-      "loadEventMs": 1014,
+      "fcp": 384,
+      "dom": 321,
+      "loadEventMs": 1058,
       "initialTransferKB": 970,
       "requests": 13,
       "byType": {

@@ -1,8 +1,8 @@
 # Verificarea site-ului public (https://scalia-concept-demo.netlify.app)
 
-Rulat cu `BASE_URL=https://scalia-concept-demo.netlify.app node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-11-28 17:08 UTC. Rezultate brute: `09-live-verification-results.json`.
+Rulat cu `BASE_URL=https://scalia-concept-demo.netlify.app node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-11-28 18:11 UTC. Rezultate brute: `09-live-verification-results.json`.
 
-**Rezultat: 165/165 verificări trecute.**
+**Rezultat: 167/167 verificări trecute.**
 
 ## Verificări funcționale
 
@@ -102,18 +102,18 @@ Rulat cu `BASE_URL=https://scalia-concept-demo.netlify.app node tools/validate.m
 | filter 'seafood' shows only seafood items | ✅ | 7 items |
 | Bar tab shows drinks panel | ✅ |  |
 | every food item shows a price or an explicit '—' | ✅ |  |
-| mobile first screen: identity (logo + 'Scalia Comida Mexicana' eyebrow) visible | ✅ | eyebrow at 243px |
-| mobile first screen: headline fully visible | ✅ | 262–346 / 664px |
-| mobile first screen: primary CTA 'menu' fully visible | ✅ | CTA bottom 543 / 664px |
+| mobile first screen: identity (logo + 'Scalia Comida Mexicana' eyebrow) visible | ✅ | eyebrow at 215px |
+| mobile first screen: headline fully visible | ✅ | 234–318 / 664px |
+| mobile first screen: primary CTA 'menu' fully visible | ✅ | CTA bottom 515 / 664px |
 | action bar hidden while hero CTAs visible | ✅ |  |
 | action bar appears after leaving the hero | ✅ |  |
 | scrollspy: exactly one correct category highlighted (food, down + up) | ✅ | 9/9 down, 9/9 up |
 | scrollspy: correct category highlighted in Bar tab | ✅ | 8/8 |
 | scrollspy: no stale highlight after search is cleared | ✅ | m-burritos |
-| mobile first screen (Pixel 7, DE): headline + menu CTA visible | ✅ | CTA 784 / 839px |
-| mobile first screen (Galaxy S9+, DE): headline + menu CTA visible | ✅ | CTA 623 / 658px |
+| mobile first screen (Pixel 7, DE): headline + menu CTA visible | ✅ | CTA 757 / 839px |
+| mobile first screen (Galaxy S9+, DE): headline + menu CTA visible | ✅ | CTA 580 / 658px |
 | security headers present (CSP, nosniff, referrer, HSTS) | ✅ |  |
-| public demo stays out of search engines (X-Robots-Tag noindex + meta) | ✅ |  |
+| preview build stays out of search engines (X-Robots-Tag noindex + meta) until the permanent domain is chosen | ✅ |  |
 | /de redirects to /de/ | ✅ | 301 → /de/ |
 | custom 404 page | ✅ |  |
 | internal material NOT served publicly: /review/ | ✅ | 404 |
@@ -129,8 +129,10 @@ Rulat cu `BASE_URL=https://scalia-concept-demo.netlify.app node tools/validate.m
 | asset reachable /de/ | ✅ | 200 text/html; charset=UTF-8 |
 | asset reachable /fr/ | ✅ | 200 text/html; charset=UTF-8 |
 | asset reachable /es/ | ✅ | 200 text/html; charset=UTF-8 |
-| menu uncertainties preserved (2 missing prices, alcohol warning, 14 allergens, 12 frozen markers, price disclaimer) | ✅ | {"missing":2,"alcohol":1,"allergens":14,"frozen":12,"disclaimer":true,"reviewsQuotes":0,"credit":true,"ribbon":true} |
-| no third-party review quotes; video credit + demo ribbon present | ✅ |  |
+| menu uncertainties preserved (2 missing prices, alcohol warning, 14 allergens, 12 frozen markers, price disclaimer) | ✅ | {"missing":2,"alcohol":1,"allergens":14,"frozen":12,"disclaimer":true,"reviewsQuotes":0,"credit":true,"ribbon":false,"footer":"Photos, video, logo and menu © Scalia Comida Mexicana. Original video footage: Depth of Focus."} |
+| no third-party review quotes; video credit (Depth of Focus) present; no demo ribbon | ✅ |  |
+| no demonstration-only messaging (ribbon, 'unofficial', 'concept', 'demo') in 25 languages, root page and 404, incl. meta/Open Graph | ✅ |  |
+| third-party video credit (Depth of Focus) kept in all 25 footers | ✅ |  |
 | 25 languages: identical prices to the Italian menu, all shown with the € symbol | ✅ | 97 prices × 25 |
 | 25 languages: 95 items, 14 allergens (+Italian names), 12 frozen, 2 missing prices, alcohol warning, translation notice, 25-language selector | ✅ |  |
 | 25 languages: no horizontal overflow at 360, 390 and 1440 px | ✅ |  |
@@ -148,7 +150,7 @@ Rulat cu `BASE_URL=https://scalia-concept-demo.netlify.app node tools/validate.m
 | selector: keyboard (type + arrows + Enter) switches language | ✅ |  |
 | selector choice is remembered on the next visit (overrides browser language) | ✅ |  |
 | selector dialog: axe WCAG 2.1 AA, no violations | ✅ |  |
-| desktop hero video plays (muted, inline) | ✅ | hero-848.av1.mp4 t=3.17s |
+| desktop hero video plays (muted, inline) | ✅ | hero-848.av1.mp4 t=3.20s |
 | video pause control works | ✅ |  |
 | gallery lightbox opens | ✅ |  |
 | lightbox keyboard navigation | ✅ |  |
@@ -165,13 +167,13 @@ Rulat cu `BASE_URL=https://scalia-concept-demo.netlify.app node tools/validate.m
 | axe WCAG 2.1 AA · mobile · ja: no critical/serious violations | ✅ | 0 violations |
 | axe WCAG 2.1 AA · mobile · ru: no critical/serious violations | ✅ | 0 violations |
 | axe WCAG 2.1 AA · mobile · zh-hant: no critical/serious violations | ✅ | 0 violations |
-| perf mobile-4G: LCP 2052 ms (target < 2500) | ✅ | FCP 1068 ms · 649 KB / 12 req before scroll |
-| perf mobile-4G: CLS 0.0305 (target < 0.1) | ✅ |  |
-| perf mobile-4G-ar: LCP 1516 ms (target < 2500) | ✅ | FCP 1492 ms · 666 KB / 12 req before scroll |
-| perf mobile-4G-ar: CLS 0.0004 (target < 0.1) | ✅ |  |
-| perf mobile-4G-ja: LCP 1980 ms (target < 2500) | ✅ | FCP 1488 ms · 573 KB / 11 req before scroll |
+| perf mobile-4G: LCP 2036 ms (target < 2500) | ✅ | FCP 900 ms · 649 KB / 12 req before scroll |
+| perf mobile-4G: CLS 0.0004 (target < 0.1) | ✅ |  |
+| perf mobile-4G-ar: LCP 2004 ms (target < 2500) | ✅ | FCP 1464 ms · 665 KB / 12 req before scroll |
+| perf mobile-4G-ar: CLS 0 (target < 0.1) | ✅ |  |
+| perf mobile-4G-ja: LCP 1580 ms (target < 2500) | ✅ | FCP 1552 ms · 573 KB / 11 req before scroll |
 | perf mobile-4G-ja: CLS 0 (target < 0.1) | ✅ |  |
-| perf desktop-cable: LCP 348 ms (target < 2500) | ✅ | FCP 348 ms · 970 KB / 13 req before scroll |
+| perf desktop-cable: LCP 384 ms (target < 2500) | ✅ | FCP 384 ms · 970 KB / 13 req before scroll |
 | perf desktop-cable: CLS 0.0084 (target < 0.1) | ✅ |  |
 
 ## Accesibilitate (axe-core 4.10 · WCAG 2.0/2.1 A + AA + best practices)
@@ -193,8 +195,8 @@ Implementat: skip link, landmark-uri, ierarhie de titluri, `lang` pe pagină și
 
 | Profil | LCP | FCP | CLS | Transfer inițial | Cereri |
 |---|---|---|---|---|---|
-| Mobil Pixel 7 · ~2,4 Mbps / 150 ms RTT · CPU 4× | **2052 ms** | 1068 ms | 0.0305 | 649 KB | 12 |
-| Desktop 1440 · 5 Mbps / 28 ms · CPU 1× | **348 ms** | 348 ms | 0.0084 | 970 KB (incl. începutul video AV1) | 13 |
+| Mobil Pixel 7 · ~2,4 Mbps / 150 ms RTT · CPU 4× | **2036 ms** | 900 ms | 0.0004 | 649 KB | 12 |
+| Desktop 1440 · 5 Mbps / 28 ms · CPU 1× | **384 ms** | 384 ms | 0.0084 | 970 KB (incl. începutul video AV1) | 13 |
 
 - LCP pe mobil: fotografia autentică a chef-ului (AVIF, preîncărcată cu `imagesrcset` și `fetchpriority=high`). Pe desktop: posterul video (13 KB AVIF).
 - Fonturi self-hosted (woff2, `font-display: swap`, `unicode-range`), fără cereri către terți.
