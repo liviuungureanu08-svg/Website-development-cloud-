@@ -1,15 +1,23 @@
-# Public Netlify deployment manifest — the ONLY files uploaded (173 files, 17.3 MB)
-# generated 2026-11-27T21:31:23.543Z by tools/deploy_netlify.mjs · path  bytes  sha256[0:16]
-404.html	935	ef677393b241c149
+# Public Netlify deployment manifest — the ONLY files uploaded (200 files, 21.2 MB)
+# generated 2026-11-28T13:21:15.375Z by tools/deploy_netlify.mjs · path  bytes  sha256[0:16]
+404.html	2046	6f9a9b844fc6a88a
 _headers	924	fb72479640b1ee41
-_redirects	202	d0f596bac3969411
+_redirects	522	7572f22aa31d39af
+ar/index.html	200244	a875ec84d47dc6de
 assets/fonts/OFL-Fraunces.txt	4504	cd3384cafac6f2bd
 assets/fonts/OFL-Manrope.txt	4383	d826ab6583b12c26
+assets/fonts/OFL-NotoNaskhArabic.txt	4380	91053c23e8a0fe5f
+assets/fonts/OFL-NotoSerif.txt	4519	45d545469122348b
 assets/fonts/fraunces-latin-ext-opsz-normal.woff2	59388	a2930b27d13a228b
 assets/fonts/fraunces-latin-opsz-italic.woff2	81520	066710ce7ed235a3
 assets/fonts/fraunces-latin-opsz-normal.woff2	67304	7234ed860a9cc830
+assets/fonts/manrope-cyrillic-wght-normal.woff2	14500	c268b459a9329e59
+assets/fonts/manrope-greek-wght-normal.woff2	9444	2fb2e8cbfd52ae46
 assets/fonts/manrope-latin-ext-wght-normal.woff2	15120	3911b66d9f2e005a
 assets/fonts/manrope-latin-wght-normal.woff2	24836	a30ddcd349703aff
+assets/fonts/noto-naskh-arabic-arabic-wght-normal.woff2	94032	2a10d33e1f7129ab
+assets/fonts/noto-serif-cyrillic-wght-normal.woff2	24572	54e3bd0c4a002b0f
+assets/fonts/noto-serif-greek-wght-normal.woff2	27844	1252037b6f1d6e86
 assets/img/calavera-1024.avif	52032	4480cf184dc4af12
 assets/img/calavera-1024.jpg	133490	d6f7b550059976cb
 assets/img/calavera-1024.webp	82326	3218449f9ccdc8cd
@@ -166,10 +174,29 @@ assets/video/hero-848.webm	955069	cd16b9aa133702d9
 assets/video/hero-poster-848.avif	13107	18089272a8f02549
 assets/video/hero-poster-848.jpg	35974	506d3073c38cea8c
 assets/video/hero-poster-848.webp	17952	8d53880660989fa7
-de/index.html	159850	503ae4de9c8732e1
-en/index.html	157151	e4b64bc78b3d3b53
-es/index.html	158460	b6d9227d44d555ee
-fr/index.html	159564	20308ac224069ac8
-index.html	2314	45c9d9f8e943941b
-it/index.html	154220	34a2a5af92ccfdc2
+cs/index.html	185877	04a04cc83ae74933
+da/index.html	184398	9838c712e83a9331
+de/index.html	186535	badd8ad6683ee320
+el/index.html	206984	19e4d9f5166f6296
+en/index.html	183404	37fea979ca64bec1
+es/index.html	184859	c9ad124cf39448de
+fr/index.html	185820	f26016b9180f2e16
+hr/index.html	185270	4dc4bf495087d2bd
+hu/index.html	185427	abc7bea62b710372
+index.html	7073	e093749a9b0771ad
+it/index.html	179168	cb3c9ebce5b437e7
+ja/index.html	195054	ac0be8f3a855e65a
+ko/index.html	198677	ef0ddde9abfbf9fa
+nb/index.html	184039	3e551c62447af50b
+nl/index.html	185450	d1614c2db9c93910
+pl/index.html	186414	c6e6773b6e29823f
+pt/index.html	185527	fc251d2d07499f6a
+ro/index.html	186684	2409fcdb270cc300
 robots.txt	26	331ea9090db0c9f6
+ru/index.html	206938	b9ac4968a825b98a
+sq/index.html	187427	f3bd2230128b43ad
+sv/index.html	184137	69b86a9857b08b25
+tr/index.html	186043	33ca9ab7ffcfad16
+uk/index.html	206092	ceb919814eecedea
+zh-hans/index.html	184006	cffcf9e1ddaa0ea0
+zh-hant/index.html	184042	c3cf87495c0b46c2

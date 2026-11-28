@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28T13:10:46.791Z",
+  "date": "2026-11-28T13:16:00.125Z",
   "target": "http://127.0.0.1:8799",
   "browser": "Chromium 158.0.8127.36",
   "checks": [
@@ -685,8 +685,8 @@
     },
     {
       "name": "selector dialog: axe WCAG 2.1 AA, no violations",
-      "ok": false,
-      "detail": "nested-interactive(serious)"
+      "ok": true,
+      "detail": ""
     },
     {
       "name": "desktop hero video plays (muted, inline)",
@@ -729,8 +729,8 @@
       "detail": ""
     },
     {
-      "name": "no-JS root offers 5 language links",
-      "ok": false,
+      "name": "no-JS root offers all 25 language links",
+      "ok": true,
       "detail": ""
     },
     {
@@ -774,29 +774,29 @@
       "detail": "0 violations"
     },
     {
-      "name": "perf mobile-4G: LCP 2068 ms (target < 2500)",
+      "name": "perf mobile-4G: LCP 2040 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 744 ms · 649 KB / 12 req before scroll"
+      "detail": "FCP 956 ms · 649 KB / 12 req before scroll"
     },
     {
-      "name": "perf mobile-4G: CLS 0.0305 (target < 0.1)",
+      "name": "perf mobile-4G: CLS 0.0004 (target < 0.1)",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "perf mobile-4G-ar: LCP 1928 ms (target < 2500)",
+      "name": "perf mobile-4G-ar: LCP 1836 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 1092 ms · 666 KB / 12 req before scroll"
+      "detail": "FCP 1356 ms · 666 KB / 12 req before scroll"
     },
     {
-      "name": "perf mobile-4G-ar: CLS 0.0005 (target < 0.1)",
+      "name": "perf mobile-4G-ar: CLS 0.0004 (target < 0.1)",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "perf mobile-4G-ja: LCP 1396 ms (target < 2500)",
+      "name": "perf mobile-4G-ja: LCP 1432 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 1316 ms · 574 KB / 11 req before scroll"
+      "detail": "FCP 1412 ms · 574 KB / 11 req before scroll"
     },
     {
       "name": "perf mobile-4G-ja: CLS 0 (target < 0.1)",
@@ -804,24 +804,24 @@
       "detail": ""
     },
     {
-      "name": "perf desktop-cable: LCP 356 ms (target < 2500)",
+      "name": "perf desktop-cable: LCP 384 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 356 ms · 970 KB / 13 req before scroll"
+      "detail": "FCP 344 ms · 970 KB / 13 req before scroll"
     },
     {
-      "name": "perf desktop-cable: CLS 0.0072 (target < 0.1)",
+      "name": "perf desktop-cable: CLS 0.0144 (target < 0.1)",
       "ok": true,
       "detail": ""
     }
   ],
   "perf": {
     "mobile-4G": {
-      "lcp": 2068,
-      "cls": 0.0305,
+      "lcp": 2040,
+      "cls": 0.0004,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 744,
-      "dom": 680,
-      "loadEventMs": 2465,
+      "fcp": 956,
+      "dom": 755,
+      "loadEventMs": 2481,
       "initialTransferKB": 649,
       "requests": 12,
       "byType": {
@@ -837,12 +837,12 @@
       "cpuSlowdown": 4
     },
     "mobile-4G-ar": {
-      "lcp": 1928,
-      "cls": 0.0005,
+      "lcp": 1836,
+      "cls": 0.0004,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 1092,
-      "dom": 874,
-      "loadEventMs": 2516,
+      "fcp": 1356,
+      "dom": 1035,
+      "loadEventMs": 2521,
       "initialTransferKB": 666,
       "requests": 12,
       "byType": {
@@ -858,12 +858,12 @@
       "cpuSlowdown": 4
     },
     "mobile-4G-ja": {
-      "lcp": 1396,
+      "lcp": 1432,
       "cls": 0,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 1316,
-      "dom": 1099,
-      "loadEventMs": 1505,
+      "fcp": 1412,
+      "dom": 1185,
+      "loadEventMs": 1639,
       "initialTransferKB": 574,
       "requests": 11,
       "byType": {
@@ -879,12 +879,12 @@
       "cpuSlowdown": 4
     },
     "desktop-cable": {
-      "lcp": 356,
-      "cls": 0.0072,
+      "lcp": 384,
+      "cls": 0.0144,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 356,
-      "dom": 274,
-      "loadEventMs": 835,
+      "fcp": 344,
+      "dom": 392,
+      "loadEventMs": 814,
       "initialTransferKB": 970,
       "requests": 13,
       "byType": {
