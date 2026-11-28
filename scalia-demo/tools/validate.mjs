@@ -253,12 +253,17 @@ for (const [name, opts] of VIEWS) {
       cta: document.querySelector(".hero-actions .btn--gold").getBoundingClientRect().bottom, vh: innerHeight,
       raw: /\b(undefined|NaN|\[object|ui\.[a-z]+\.|g\.[a-z_]+\b)/.test(document.body.innerText),
       overflow: document.documentElement.scrollWidth - innerWidth,
+      clipped: [...document.querySelectorAll("h1, h2, h3, p, a.btn, button, .status, .eyebrow")].filter((e) => {
+        if (e.closest(".sr-only, dialog:not([open]), [hidden], .catnav, .tabs, .filters, .gallery, .press, .timeline, .lightbox")) return false;
+        const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0 && (r.right > innerWidth + 1 || r.left < -1);
+      }).slice(0, 3).map((e) => `${e.tagName.toLowerCase()}.${e.className.split(" ")[0]}:${Math.round(e.getBoundingClientRect().right)}`),
     }));
     const prices = await digitsOf(pm);
     if (JSON.stringify(prices) !== JSON.stringify(refPrices)) bad.prices.push(L.code);
     const isIt = L.code === "it";
     if (c.items !== 95 || c.allergens !== 14 || c.itNames !== (isIt ? 0 : 14) || c.frozen !== 12 || c.missing !== 2 || c.alcohol !== 1 || c.notice === isIt || c.langs !== 25) bad.content.push(`${L.code}:${JSON.stringify(c)}`);
     if (c.overflow > 0) bad.overflow.push(`${L.code}@390:${c.overflow}`);
+    if (c.clipped.length) bad.overflow.push(`${L.code}@390 clipped ${c.clipped.join(",")}`);
     if (c.cta > c.vh) bad.cta.push(`${L.code}:${Math.round(c.cta)}/${c.vh}`);
     if (c.raw) bad.raw.push(L.code);
     await ps.goto(`${BASE}/${L.path}/`, { waitUntil: "domcontentloaded" }); await ps.waitForTimeout(400);
