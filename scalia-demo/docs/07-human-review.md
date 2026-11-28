@@ -33,7 +33,7 @@ Pe telefon, în aceeași rețea Wi-Fi: rulați pe laptop `HOST=0.0.0.0 node tool
 | **MOBILE EXPERIENCE** | Poate un turist, cu o mână, să afle în 10 secunde ce e deschis, cât costă și cum ajunge? | Bara de acțiuni, statusul de deschidere, încărcarea rapidă (LCP ~2,1 s pe 4G simulat); pe telefon, logo-ul, titlul și butonul „Meniu” se văd fără scroll | ☐ |
 | **MENU USABILITY** | Găsești un preparat în ≤ 3 atingeri? | Taburi Bucătărie/Bar, chips de categorie lipicioase, căutare fără diacritice, filtre, prețuri aliniate | ☐ |
 | **MULTILINGUAL ACCURACY** | Un vorbitor nativ ar semna traducerea? | Rugați un vorbitor nativ DE/FR/ES să verifice cei 16 termeni marcați + incertitudinile listate (`04-translation-coverage.md`) | ☐ |
-| **WOULD PAY** | Ar plăti titularul pentru asta? | Valoare practică: meniu actualizat în 5 limbi (cel oficial în engleză e învechit), viteză, aspect premium, fără costuri de platformă | ☐ |
+| **WOULD PAY** | Ar plăti titularul pentru asta? | Valoare practică: meniu actualizat în 25 de limbi (traduceri automate, nerevizuite profesional — vezi docs/10) (cel oficial în engleză e învechit), viteză, aspect premium, fără costuri de platformă | ☐ |
 
 ## Puncte de verificat cu titularul (blocante înainte de lansare)
 

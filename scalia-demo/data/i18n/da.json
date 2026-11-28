@@ -333,5 +333,9 @@
 "media.calavera.caption": "Calaveraen",
 "media.chili-dark.alt": "En rød chili, der lægges på en ret med pincet, i dæmpet lys",
 "media.plated-shrimp.alt": "En gourmetret med en reje, en sprød sort tuile, saucer og grønt pulver på en mørk tallerken",
-"media.plated-shrimp.caption": "Omhyggeligt anrettet"
+"media.plated-shrimp.caption": "Omhyggeligt anrettet",
+"ui.navMain": "Hovednavigation",
+"ui.navQuick": "Hurtige handlinger",
+"ui.itName": "Italiensk navn",
+"item.q-manzo-pistacchio.quip": "I Mexico har de også pistacienødder, men de har bare ikke fundet ud af, hvordan de skal bruges endnu."
 }

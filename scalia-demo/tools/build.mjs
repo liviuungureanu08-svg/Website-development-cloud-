@@ -5,21 +5,22 @@
 import { readFileSync, writeFileSync, mkdirSync, cpSync, existsSync, rmSync, readdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { LANGS, G, CATEGORIES, ITEMS, NOTES, ALLERGENS } from "../data/menu.source.mjs";
-import { LANG_META, UI, FACTS, PRESS, AWARDS } from "../data/i18n.mjs";
+import { G, CATEGORIES, ITEMS, NOTES, ALLERGENS } from "../data/menu.source.mjs";
+import { LANGS, LANG_META, UI, PATH, DIR, numLocale, HOURS_DISPLAY, PACKS, mergeMedia } from "./i18n_merge.mjs";
+import { FACTS, PRESS, AWARDS } from "../data/i18n.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = join(ROOT, "dist");
 const ENH = join(ROOT, "media", "enhanced");
 const PRODUCTION = process.argv.includes("--production");
 const SITE_URL = (process.env.SITE_URL || "").replace(/\/$/, "");
-const media = JSON.parse(readFileSync(join(ROOT, "data", "media.json"), "utf8"));
+const media = mergeMedia(JSON.parse(readFileSync(join(ROOT, "data", "media.json"), "utf8")), PACKS);
 const enhanced = existsSync(join(ENH, "manifest.json")) ? JSON.parse(readFileSync(join(ENH, "manifest.json"), "utf8")) : {};
 const HAS_MEDIA = Object.keys(enhanced).length > 0;
 if (!HAS_MEDIA) console.warn("! media/enhanced missing — run `npm run media` first. Building with placeholders.");
 
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const norm = (s) => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const norm = (s) => String(s).normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase();
 const imgById = Object.fromEntries(media.images.map((m) => [m.id, m]));
 
 // ------------------------------------------------------------------ menu composition
@@ -34,7 +35,7 @@ const itemName = (it, lang) => {
   return it.name.suffix ? `${it.name.keep} · ${tr(it.name.suffix, lang)}` : it.name.keep;
 };
 const itemDesc = (it, lang) => it.d.map((k) => tr(k, lang)).join(", ");
-const fmtPrice = (n, lang) => new Intl.NumberFormat(LANG_META[lang].locale, { style: "currency", currency: "EUR" }).format(n);
+const fmtPrice = (n, lang) => new Intl.NumberFormat(numLocale(lang), { style: "currency", currency: "EUR" }).format(n);
 
 function menuDataset() {
   const reviews = [];
@@ -135,6 +136,7 @@ const ICONS = {
   chevron: '<path d="m7 10 5 5 5-5"/>',
   info: '<circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8h.01"/>',
   pdf: '<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/>',
+  check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
 };
 const sprite = `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>${Object.entries(ICONS).map(([k, p]) => `<symbol id="i-${k}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${p}</symbol>`).join("")}</defs></svg>`;
 const icon = (k, cls = "ic") => `<svg class="${cls}" aria-hidden="true" focusable="false"><use href="#i-${k}"/></svg>`;
@@ -158,10 +160,11 @@ function itemHTML(it, lang, u) {
   if (it.pv) price = it.pv.map(([k, p]) => `<span class="pv">${k ? `<span class="pv-l">${esc(tr(k, lang))}</span>` : ""}<span class="pv-p">${fmtPrice(p, lang)}</span></span>`).join("");
   else if (it.priceMissing) price = `<span class="price price--na" title="${esc(NOTES.priceMissing[lang])}">—</span>`;
   else price = `<span class="price">${it.from ? `<small>${esc(u.priceFrom)} </small>` : ""}${fmtPrice(it.p, lang)}</span>`;
-  const search = norm([name, itName, desc, it.src, (tags || []).join(" ")].join(" "));
+  const catDef = CATEGORIES.find((c) => c.id === it.cat);
+  const search = norm([name, itName, desc, it.src, (tags || []).join(" "), catDef.name[lang], catDef.name.it].join(" "));
   return `<li class="item${it.pv ? " item--variants" : ""}" data-tags="${tags.join(" ")}${it.f ? " frozen" : ""}" data-search="${esc(search)}">
 <div class="item-head"><h4 class="item-name">${esc(name)}${needsStar ? "*" : ""}</h4>${it.pv ? "" : `<span class="leader" aria-hidden="true"></span>${price}`}</div>
-${lang !== "it" && itName !== name ? `<p class="item-it" lang="it"><span class="sr-only">Italiano: </span>${esc(itName)}</p>` : ""}
+${lang !== "it" && itName !== name ? `<p class="item-it" lang="it"><span class="sr-only">${esc(u.itName)}: </span>${esc(itName)}</p>` : ""}
 ${desc ? `<p class="item-desc">${esc(desc)}</p>` : ""}
 ${it.pv ? `<div class="pvs">${price}</div>` : ""}
 ${it.unit === "each_min3" ? `<p class="item-unit">${esc(NOTES.each_min3[lang])}</p>` : ""}
@@ -207,8 +210,9 @@ ${c.note || c.addons ? `<div class="cat-note">${c.note ? `<p>${esc(c.note[lang])
 <div class="panel" id="panel-bar" role="tabpanel" aria-labelledby="tab-bar" hidden>${groups.bar.join("")}</div>
 <div class="menu-legal">
   <p class="menu-disclaimer">${icon("info")}${esc(u.menuDisclaimer)}</p>
+  ${lang !== "it" ? `<p class="menu-disclaimer translation-notice">${icon("globe")}${esc(u.translationNotice)}</p>` : ""}
   <p>${esc(NOTES.frozen[lang])} · ${esc(NOTES.cover[lang])}</p>
-  <details class="allergens"><summary>${icon("info")}${esc(u.allergensTitle)}</summary><p>${esc(NOTES.allergensIntro[lang])}</p><ol>${ALLERGENS.map((a) => `<li>${esc(a[lang])}</li>`).join("")}</ol></details>
+  <details class="allergens"><summary>${icon("info")}${esc(u.allergensTitle)}</summary><p>${esc(NOTES.allergensIntro[lang])}</p><ol>${ALLERGENS.map((a) => `<li>${esc(a[lang])}${lang !== "it" ? ` <span class="it-name" lang="it">(${esc(a.it)})</span>` : ""}</li>`).join("")}</ol></details>
   <div class="pdfs"><p class="pdfs-t">${esc(u.pdfTitle)}</p>
     <a href="${FACTS.pdfIt[0]}" rel="noopener" target="_blank">${icon("pdf")}${esc(u.pdfIt)} · 1/2</a>
     <a href="${FACTS.pdfIt[1]}" rel="noopener" target="_blank">${icon("pdf")}${esc(u.pdfIt)} · 2/2</a>
@@ -218,17 +222,17 @@ ${c.note || c.addons ? `<div class="cat-note">${c.note ? `<p>${esc(c.note[lang])
 }
 
 // ------------------------------------------------------------------ page
-const HOURS_DISPLAY = {
-  it: { open: "16:00", close: "00:00" }, en: { open: "4 pm", close: "midnight" }, de: { open: "16", close: "24" },
-  fr: { open: "16 h", close: "minuit" }, es: { open: "16:00", close: "00:00" },
-};
 const GALLERY = ["tacos", "room-bar", "queso", "plate-skull", "oven", "quesadilla", "calavera", "dessert", "nachos-room", "kitchen", "spread", "sangria", "plated-shrimp", "tartare"];
 
 function page(lang) {
   const u = UI[lang];
   const L = LANG_META[lang];
-  const otherLangs = LANGS.map((l) => `<a href="../${l}/" hreflang="${l}" lang="${l}" class="lang-opt" data-lang="${l}"${l === lang ? ' aria-current="true"' : ""}><span>${LANG_META[l].short}</span> ${esc(LANG_META[l].name)}</a>`).join("");
-  const alt = LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${SITE_URL ? `${SITE_URL}/${l}/` : `../${l}/`}">`).join("") + `<link rel="alternate" hreflang="x-default" href="${SITE_URL ? `${SITE_URL}/` : "../"}">`;
+  const langOptions = LANGS.map((l) => {
+    const M = LANG_META[l];
+    const key = norm([M.name, M.english, ...M.aliases, l, PATH[l]].join(" "));
+    return `<li role="option" id="lo-${PATH[l]}" class="lang-opt" aria-selected="${l === lang}" data-href="../${PATH[l]}/" data-search="${esc(key)}"><a href="../${PATH[l]}/" hreflang="${l}" lang="${l}" data-lang="${l}" tabindex="-1"><span class="lo-native" dir="${DIR[l]}">${esc(M.name)}</span><span class="lo-en" lang="en">${esc(M.english)}</span>${l === lang ? `<span class="lo-cur">${icon("check")}<span class="sr-only">${esc(u.langCurrent)}</span></span>` : `<span class="lo-code">${esc(l)}</span>`}</a></li>`;
+  }).join("");
+  const alt = LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${SITE_URL ? `${SITE_URL}/${PATH[l]}/` : `../${PATH[l]}/`}">`).join("") + `<link rel="alternate" hreflang="x-default" href="${SITE_URL ? `${SITE_URL}/` : "../"}">`;
   const ld = {
     "@context": "https://schema.org", "@type": "Restaurant", name: FACTS.name, servesCuisine: "Mexican", priceRange: "€€",
     address: { "@type": "PostalAddress", streetAddress: FACTS.street, postalCode: FACTS.postal, addressLocality: FACTS.city, addressRegion: FACTS.region, addressCountry: FACTS.country },
@@ -240,7 +244,7 @@ function page(lang) {
   const ph = HOURS_DISPLAY[lang];
   const v = enhanced.chef ? "" : "";
   return `<!doctype html>
-<html lang="${lang}">
+<html lang="${lang}" dir="${DIR[lang]}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -249,7 +253,7 @@ function page(lang) {
 ${PRODUCTION ? "" : '<meta name="robots" content="noindex, nofollow, noarchive">'}
 <meta name="theme-color" content="#16110e">
 <meta name="color-scheme" content="light dark">
-${SITE_URL ? `<link rel="canonical" href="${SITE_URL}/${lang}/">` : ""}${alt}
+${SITE_URL ? `<link rel="canonical" href="${SITE_URL}/${PATH[lang]}/">` : ""}${alt}
 <meta property="og:type" content="restaurant"><meta property="og:title" content="${esc(u.metaTitle)}"><meta property="og:description" content="${esc(u.metaDesc)}"><meta property="og:locale" content="${L.og}">${SITE_URL ? `<meta property="og:image" content="${SITE_URL}/assets/img/chef-1170.jpg">` : ""}
 <link rel="icon" href="../assets/img/emblem-160.png" type="image/png">
 ${enhanced.chef ? `<link rel="preload" as="image" type="image/avif" media="(max-width: 959px)" imagesrcset="${enhanced.chef.variants.map((x) => `../assets/img/chef-${x.w}.avif ${x.w}w`).join(", ")}" imagesizes="100vw" fetchpriority="high"><link rel="preload" as="image" type="image/avif" media="(min-width: 960px)" href="../assets/video/hero-poster-848.avif" fetchpriority="high">` : ""}
@@ -264,8 +268,8 @@ ${sprite}
 ${PRODUCTION ? "" : `<aside class="ribbon" aria-label="Demo">${esc(u.demoRibbon)}</aside>`}
 <header class="site-header" id="top">
   <a class="brand" href="#top" aria-label="Scalia Comida Mexicana">${enhanced.wordmark ? `<picture><source type="image/webp" srcset="../assets/img/wordmark-320.webp 1x, ../assets/img/wordmark-640.webp 2x"><img src="../assets/img/wordmark-320.png" alt="Scalia Comida Mexicana" width="160" height="${Math.round(160 * enhanced.wordmark.variants[0].h / enhanced.wordmark.variants[0].w)}"></picture>` : "SCALIA"}</a>
-  <nav class="nav" aria-label="Main"><a href="#story">${esc(u.nav.story)}</a><a href="#menu">${esc(u.nav.menu)}</a><a href="#gallery">${esc(u.nav.gallery)}</a><a href="#visit">${esc(u.nav.visit)}</a></nav>
-  <details class="lang"><summary aria-label="${esc(u.langLabel)}: ${esc(L.name)}">${icon("globe")}<span>${L.short}</span>${icon("chevron", "ic ic--sm")}</summary><div class="lang-menu" role="list">${otherLangs}</div></details>
+  <nav class="nav" aria-label="${esc(u.navMain)}"><a href="#story">${esc(u.nav.story)}</a><a href="#menu">${esc(u.nav.menu)}</a><a href="#gallery">${esc(u.nav.gallery)}</a><a href="#visit">${esc(u.nav.visit)}</a></nav>
+  <button type="button" class="lang-btn" aria-haspopup="dialog" aria-controls="lang-dialog" aria-label="${esc(u.langLabel)}: ${esc(L.name)}">${icon("globe")}<span>${esc(L.short)}</span>${icon("chevron", "ic ic--sm")}</button>
   <a class="btn btn--gold btn--sm header-cta" href="#menu">${icon("book")}${esc(u.nav.menu)}</a>
 </header>
 
@@ -359,7 +363,7 @@ ${PRODUCTION ? "" : `<aside class="ribbon" aria-label="Demo">${esc(u.demoRibbon)
 <section class="press" aria-labelledby="press-title">
   <div class="sec-head"><p class="kicker">${esc(u.pressKicker)}</p><h2 id="press-title" class="h2">${esc(u.pressTitle)}</h2><p class="small">${esc(u.pressNote)}</p></div>
   <div class="press-grid">
-    <ul class="press-list" role="list">${PRESS.map((p) => `<li class="reveal"><span class="p-out">${esc(p.outlet)}${p.date ? ` · <time datetime="${p.date}">${new Intl.DateTimeFormat(L.locale, { day: "numeric", month: "long", year: "numeric" }).format(new Date(p.date))}</time>` : ""}</span><span class="p-title" lang="it">${esc(p.title)}</span>${p.note ? `<span class="p-note">${esc(p.note)}</span>` : ""}</li>`).join("")}</ul>
+    <ul class="press-list" role="list">${PRESS.map((p) => `<li class="reveal"><span class="p-out">${esc(p.outlet)}${p.date ? ` · <time datetime="${p.date}">${new Intl.DateTimeFormat(numLocale(lang), { day: "numeric", month: "long", year: "numeric" }).format(new Date(p.date))}</time>` : ""}</span><span class="p-title" lang="it">${esc(p.title)}</span>${p.note ? `<span class="p-note" lang="it">${esc(p.note)}</span>` : ""}</li>`).join("")}</ul>
     <div class="press-side">
       <ul class="awards" role="list">${AWARDS.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>
       <div class="reviews-card reveal">
@@ -407,10 +411,18 @@ ${PRODUCTION ? "" : `<aside class="ribbon" aria-label="Demo">${esc(u.demoRibbon)
   ${enhanced.emblem ? `<img class="emblem" src="../assets/img/emblem-160.webp" width="80" height="80" alt="" loading="lazy">` : ""}
   <p class="disclaimer">${esc(u.footerDisclaimer)}</p>
   <p class="small"><a href="${FACTS.official}" rel="noopener" target="_blank">${esc(u.officialSite)}: scaliacomidamexicana.it</a> · P.IVA ${FACTS.vat}</p>
-  <p class="small langs-foot">${LANGS.map((l) => `<a href="../${l}/" hreflang="${l}" lang="${l}" data-lang="${l}">${esc(LANG_META[l].name)}</a>`).join(" · ")}</p>
+  <ul class="langs-foot" role="list">${LANGS.map((l) => `<li><a href="../${PATH[l]}/" hreflang="${l}" lang="${l}" dir="${DIR[l]}" data-lang="${l}">${esc(LANG_META[l].name)}</a></li>`).join("")}</ul>
 </footer>
 
-<nav class="actionbar" aria-label="Quick actions">
+<dialog class="langdlg" id="lang-dialog" aria-labelledby="lang-title">
+  <div class="langdlg-head"><h2 id="lang-title">${esc(u.langDialogTitle)}</h2><button type="button" class="langdlg-close" aria-label="${esc(u.langClose)}">${icon("close")}</button></div>
+  <div class="langdlg-search">${icon("search")}<label class="sr-only" for="lang-q">${esc(u.langSearchLabel)}</label><input id="lang-q" type="search" role="combobox" aria-expanded="true" aria-controls="lang-list" aria-autocomplete="list" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" placeholder="${esc(u.langSearchPlaceholder)}"></div>
+  <p class="sr-only" id="lang-status" aria-live="polite" data-tpl="${esc(u.langResults)}"></p>
+  <ul id="lang-list" class="lang-list" role="listbox" aria-label="${esc(u.langDialogTitle)}">${langOptions}</ul>
+  <p class="langdlg-empty" hidden>${esc(u.langNoResults)}</p>
+</dialog>
+
+<nav class="actionbar" aria-label="${esc(u.navQuick)}">
   <a href="#menu">${icon("book")}<span>${esc(u.barMenu)}</span></a>
   <a href="${FACTS.phone1.href}">${icon("phone")}<span>${esc(u.barCall)}</span></a>
   <a href="${FACTS.whatsapp}" rel="noopener" target="_blank">${icon("chat")}<span>${esc(u.barWhatsapp)}</span></a>
@@ -422,33 +434,43 @@ ${PRODUCTION ? "" : `<aside class="ribbon" aria-label="Demo">${esc(u.demoRibbon)
 }
 
 function rootPage() {
-  const links = LANGS.map((l) => `<li><a href="./${l}/" hreflang="${l}" lang="${l}" data-lang="${l}"><b>${LANG_META[l].short}</b> ${LANG_META[l].name}</a></li>`).join("");
+  const links = LANGS.map((l) => `<li><a href="./${PATH[l]}/" hreflang="${l}" lang="${l}" dir="${DIR[l]}" data-lang="${l}"><b>${LANG_META[l].name}</b><span lang="en">${LANG_META[l].english}</span></a></li>`).join("");
   return `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scalia Comida Mexicana · Catania</title>
 ${PRODUCTION ? "" : '<meta name="robots" content="noindex, nofollow, noarchive">'}
-${LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${SITE_URL ? `${SITE_URL}/${l}/` : `./${l}/`}">`).join("")}
+${LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${SITE_URL ? `${SITE_URL}/${PATH[l]}/` : `./${PATH[l]}/`}">`).join("")}
 <meta name="theme-color" content="#16110e">
 <script>
 (function () {
-  var SUP = ${JSON.stringify(LANGS)}, KEY = "scalia-lang", pick = null;
-  function ok(l) { return l && SUP.indexOf(l) > -1 ? l : null; }
-  try { var q = new URLSearchParams(location.search).get("lang"); if (ok(q)) { pick = q; localStorage.setItem(KEY, q); } } catch (e) {}
-  if (!pick) { try { pick = ok(localStorage.getItem(KEY)); } catch (e) {} }
-  if (!pick) {
-    var prefs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""]);
-    for (var i = 0; i < prefs.length && !pick; i++) pick = ok(String(prefs[i]).toLowerCase().split("-")[0]);
+  // 1) ?lang= in the URL, 2) the visitor's saved manual choice, 3) navigator.languages / navigator.language,
+  // 4) English. Runs in <head> before anything is painted: one replace(), no visible language flash.
+  var SUP = ${JSON.stringify(LANGS)}, PATHS = ${JSON.stringify(PATH)}, KEY = "scalia-lang", pick = null;
+  function match(tag) {
+    var t = String(tag || "").toLowerCase().replace(/_/g, "-");
+    if (!t) return null;
+    for (var i = 0; i < SUP.length; i++) if (SUP[i].toLowerCase() === t || PATHS[SUP[i]] === t) return SUP[i];
+    if (t.indexOf("zh") === 0) return /hant|-tw|-hk|-mo/.test(t) ? "zh-Hant" : "zh-Hans";
+    var p = t.split("-")[0];
+    if (p === "no" || p === "nn") p = "nb";
+    for (var j = 0; j < SUP.length; j++) if (SUP[j] === p) return SUP[j];
+    return null;
   }
-  if (!pick) pick = "en"; // graceful fallback for international visitors; Italian browsers match "it" above
-  var suffix = location.protocol === "file:" ? "index.html" : "";
-  location.replace("./" + pick + "/" + suffix + location.hash);
+  try { var q = new URLSearchParams(location.search).get("lang"); if (q && match(q)) { pick = match(q); localStorage.setItem(KEY, pick); } } catch (e) {}
+  if (!pick) { try { pick = match(localStorage.getItem(KEY)); } catch (e) {} }
+  if (!pick) {
+    var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+    for (var k = 0; k < prefs.length && !pick; k++) pick = match(prefs[k]);
+  }
+  if (!pick) pick = "en";
+  location.replace("./" + PATHS[pick] + "/" + (location.protocol === "file:" ? "index.html" : "") + location.hash);
 })();
 </script>
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#16110e;color:#f4ecdf;font:16px/1.5 system-ui,sans-serif}ul{list-style:none;padding:0;display:grid;gap:.5rem}a{color:#d8a443;text-decoration:none;display:block;padding:.75rem 1.25rem;border:1px solid #3a2e27;border-radius:999px}b{display:inline-block;width:2.2em}</style>
+<style>body{margin:0;min-height:100vh;background:#16110e;color:#f4ecdf;font:16px/1.5 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:2rem 1rem}h1{font-weight:500;font-size:1.25rem}ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(10rem,1fr));gap:.5rem}a{color:#f4ecdf;text-decoration:none;display:grid;padding:.7rem 1rem;border:1px solid #3a2e27;border-radius:12px}a b{font-weight:600}a span{font-size:.8rem;color:#c7b6a4}</style>
 </head>
-<body><main><h1 style="font-weight:500;font-size:1.25rem">Scalia Comida Mexicana</h1><ul>${links}</ul></main></body>
+<body><main><h1>Scalia Comida Mexicana</h1><ul>${links}</ul></main></body>
 </html>`;
 }
 
@@ -474,7 +496,7 @@ function translationReport(ds) {
   let md = `# Raport acoperire traduceri și incertitudini\n\nGenerat automat de \`tools/build.mjs\` la ${new Date().toISOString().slice(0, 10)}.\n\n`;
   md += `## Acoperire\n\n| Limbă | Șiruri UI | Lipsă UI | Termeni glosar | Preparate | Categorii | Note meniu | Alergeni |\n|---|---|---|---|---|---|---|---|\n`;
   for (const l of LANGS) md += `| ${LANG_META[l].name} (${l}) | ${per[l].ui} | ${per[l].missingUI.length} | ${gloss.filter(([, v]) => v[l]).length}/${gloss.length} | ${ds.items.filter((i) => i.name[l]).length}/${ds.items.length} | ${CATEGORIES.filter((c) => c.name[l]).length}/${CATEGORIES.length} | ${Object.values(NOTES).filter((n) => n[l]).length}/${Object.keys(NOTES).length} | ${ALLERGENS.filter((a) => a[l]).length}/14 |\n`;
-  md += `\nTermeni de glosar incompleți: ${glossMissing.length ? glossMissing.join(", ") : "**niciunul** — acoperire 100 % în toate cele 5 limbi."}\n\n`;
+  md += `\nTermeni de glosar incompleți: ${glossMissing.length ? glossMissing.join(", ") : "**niciunul** — acoperire 100 % în toate cele ${LANGS.length} limbi (verificat automat; nu înseamnă revizie profesională)."}\n\n`;
   md += `## Termeni mexicani păstrați intenționat netraduși\n\n${[...new Set(keepNames)].map((k) => `\`${k}\``).join(", ")}, plus în descrieri: *al pastor, campechano, sincronizada, alambre, fajitas, chorizo, nopal, pico de gallo, guacamole, queso fundido, jalapeño, habanero, chipotle, chimichurri, chamoy, mezcal, tequila*. Proverbele spaniole de pe meniu (mezcal/tequila) sunt păstrate în spaniolă.\n\n`;
   md += `## Termeni marcați pentru verificare umană (${reviewTerms.length})\n\n| Cheie glosar | IT (sursă) | Notă |\n|---|---|---|\n`;
   for (const [k, v] of reviewTerms) md += `| \`${k}\` | ${v.it} | ${v.review.replace(/\|/g, "/")} |\n`;
@@ -498,7 +520,7 @@ if (HAS_MEDIA) {
   for (const f of readdirSync(ENH)) if (/\.(avif|webp|jpg|png)$/.test(f) && ALL_HTML.includes(`assets/img/${f}`)) cpSync(join(ENH, f), join(DIST, "assets", "img", f));
   if (existsSync(join(ENH, "video"))) cpSync(join(ENH, "video"), join(DIST, "assets", "video"), { recursive: true });
 }
-for (const l of LANGS) { mkdirSync(join(DIST, l), { recursive: true }); writeFileSync(join(DIST, l, "index.html"), PAGES[l]); }
+for (const l of LANGS) { mkdirSync(join(DIST, PATH[l]), { recursive: true }); writeFileSync(join(DIST, PATH[l], "index.html"), PAGES[l]); }
 writeFileSync(join(DIST, "index.html"), rootPage());
 writeFileSync(join(DIST, "robots.txt"), PRODUCTION ? `User-agent: *\nAllow: /\n${SITE_URL ? `Sitemap: ${SITE_URL}/sitemap.xml\n` : ""}` : "User-agent: *\nDisallow: /\n");
 // ------------------------------------------------------------------ Netlify (static hosting) config
@@ -524,20 +546,11 @@ writeFileSync(join(DIST, "_headers"), `/*
 /assets/video/*
   Cache-Control: public, max-age=604800
 `);
-writeFileSync(join(DIST, "_redirects"), `# bare language paths -> canonical trailing-slash URLs
-/it  /it/  301
-/en  /en/  301
-/de  /de/  301
-/fr  /fr/  301
-/es  /es/  301
-# convenience aliases
-/menu  /#menu  302
-/:lang/menu  /:lang/#menu  302
-`);
+writeFileSync(join(DIST, "_redirects"), `# bare language paths -> canonical trailing-slash URLs\n${LANGS.map((l) => `/${PATH[l]}  /${PATH[l]}/  301`).join("\n")}\n# convenience aliases\n/menu  /#menu  302\n/:lang/menu  /:lang/#menu  302\n`);
 writeFileSync(join(DIST, "404.html"), `<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>404 · Scalia Comida Mexicana</title>
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#16110e;color:#f4ecdf;font:16px/1.6 system-ui,sans-serif;text-align:center;padding:1rem}h1{font:400 2.6rem Georgia,serif;margin:.2em 0}a{color:#d8a443;display:inline-block;margin:.3rem .5rem}</style></head>
 <body><main><p style="letter-spacing:.2em;text-transform:uppercase;font-size:.75rem;color:#d8a443">404</p><h1>Pagina non trovata · Page not found</h1>
-<p>${LANGS.map((l) => `<a href="/${l}/" hreflang="${l}" lang="${l}">${LANG_META[l].name}</a>`).join(" ")}</p></main></body></html>`);
+<p>${LANGS.map((l) => `<a href="/${PATH[l]}/" hreflang="${l}" lang="${l}">${LANG_META[l].name}</a>`).join(" ")}</p></main></body></html>`);
 
 if (SITE_URL) writeFileSync(join(DIST, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">${LANGS.map((l) => `<url><loc>${SITE_URL}/${l}/</loc>${LANGS.map((a) => `<xhtml:link rel="alternate" hreflang="${a}" href="${SITE_URL}/${a}/"/>`).join("")}</url>`).join("")}</urlset>\n`);
 

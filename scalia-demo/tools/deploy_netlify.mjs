@@ -35,8 +35,9 @@ async function api(path, init = {}) {
 }
 
 // ---- PUBLIC FILE ALLOWLIST: only customer-facing website files may ever be uploaded.
+const LANG_PATHS = ["it", "en", "de", "fr", "es", "ro", "pl", "pt", "nl", "el", "sq", "ja", "zh-hans", "zh-hant", "ko", "ar", "tr", "uk", "ru", "cs", "hu", "sv", "da", "nb", "hr"];
 const ALLOW = [
-  /^index\.html$/, /^(it|en|de|fr|es)\/index\.html$/, /^404\.html$/, /^_headers$/, /^_redirects$/, /^robots\.txt$/,
+  /^index\.html$/, new RegExp(`^(${LANG_PATHS.join("|")})\\/index\\.html$`), /^404\.html$/, /^_headers$/, /^_redirects$/, /^robots\.txt$/,
   /^assets\/img\/[a-z0-9-]+-\d+\.(avif|webp|jpg|png)$/,
   /^assets\/video\/hero-(848|640)(\.av1)?\.(mp4|webm)$/, /^assets\/video\/hero-poster-848\.(avif|webp|jpg)$/,
   /^assets\/fonts\/[a-z0-9-]+\.woff2$/, /^assets\/fonts\/OFL-[A-Za-z]+\.txt$/,
@@ -56,14 +57,14 @@ export function publicManifest() {
   const unexpected = files.filter((f) => !ALLOW.some((re) => re.test(f)));
   if (denied.length || unexpected.length) throw new Error(`refusing: non-public files in dist/: ${[...new Set([...denied, ...unexpected])].join(", ")}`);
   // every image/video/font must be referenced by a page (no orphaned or stray media)
-  const pages = ["index.html", "404.html", ...["it", "en", "de", "fr", "es"].map((l) => `${l}/index.html`)].map((f) => readFileSync(join(DIST, f), "utf8")).join("\n");
+  const pages = ["index.html", "404.html", ...LANG_PATHS.map((l) => `${l}/index.html`)].map((f) => readFileSync(join(DIST, f), "utf8")).join("\n");
   const orphans = files.filter((f) => f.startsWith("assets/") && !f.endsWith(".txt") && !pages.includes(f.replace(/^assets\//, "assets/").split("/").pop()));
   if (orphans.length) throw new Error(`refusing: assets not referenced by any page: ${orphans.join(", ")}`);
   return files.map((f) => { const b = readFileSync(join(DIST, f)); return { path: f, bytes: b.length, sha256: createHash("sha256").update(b).digest("hex").slice(0, 16) }; });
 }
 
 function preflight() {
-  for (const f of ["index.html", "it/index.html", "en/index.html", "de/index.html", "fr/index.html", "es/index.html", "_headers", "_redirects", "404.html", "assets/video/hero-848.mp4", "assets/img/chef-800.avif"]) {
+  for (const f of ["index.html", ...LANG_PATHS.map((l) => `${l}/index.html`), "_headers", "_redirects", "404.html", "assets/video/hero-848.mp4", "assets/img/chef-800.avif"]) {
     if (!existsSync(join(DIST, f))) throw new Error(`dist/ incomplete: missing ${f} — run npm run build (with media) first`);
   }
   const html = readFileSync(join(DIST, "it/index.html"), "utf8");

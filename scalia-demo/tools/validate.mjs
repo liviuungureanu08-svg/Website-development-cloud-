@@ -7,6 +7,7 @@ import { writeFileSync, mkdirSync, readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { start } from "./serve.mjs";
+import { LANGUAGES } from "../data/languages.mjs";
 
 const require = createRequire(import.meta.url);
 const { chromium, devices, request: pwRequest } = require("playwright");
@@ -35,11 +36,15 @@ const browser = await chromium.launch();
 results.browser = `Chromium ${browser.version()}`;
 
 // ---------------------------------------------------------------- 1. language negotiation
-for (const [locale, expect] of [["it-IT", "it"], ["en-US", "en"], ["de-DE", "de"], ["fr-FR", "fr"], ["es-MX", "es"], ["de-AT", "de"], ["pt-BR", "en"], ["ja-JP", "en"]]) {
+for (const [locale, expect] of [["it-IT", "it"], ["en-US", "en"], ["de-DE", "de"], ["fr-FR", "fr"], ["es-MX", "es"], ["de-AT", "de"],
+  ["ro-RO", "ro"], ["pl-PL", "pl"], ["pt-BR", "pt"], ["pt-PT", "pt"], ["nl-BE", "nl"], ["el-GR", "el"], ["sq-AL", "sq"], ["ja-JP", "ja"],
+  ["zh-CN", "zh-hans"], ["zh-SG", "zh-hans"], ["zh-TW", "zh-hant"], ["zh-HK", "zh-hant"], ["ko-KR", "ko"], ["ar-EG", "ar"], ["ar-MA", "ar"],
+  ["tr-TR", "tr"], ["uk-UA", "uk"], ["ru-RU", "ru"], ["cs-CZ", "cs"], ["hu-HU", "hu"], ["sv-SE", "sv"], ["da-DK", "da"], ["nb-NO", "nb"],
+  ["nn-NO", "nb"], ["hr-HR", "hr"], ["fi-FI", "en"], ["he-IL", "en"], ["hi-IN", "en"]]) {
   const ctx = await browser.newContext({ locale });
   const p = await ctx.newPage();
   await p.goto(BASE + "/");
-  await p.waitForURL(/\/(it|en|de|fr|es)\/$/);
+  await p.waitForURL(/\/[a-z-]+\/$/);
   check(`negotiation ${locale} → /${expect}/`, p.url().endsWith(`/${expect}/`), p.url());
   await ctx.close();
 }
@@ -49,15 +54,18 @@ for (const [locale, expect] of [["it-IT", "it"], ["en-US", "en"], ["de-DE", "de"
   await p.goto(BASE + "/?lang=fr"); await p.waitForURL(/\/fr\/$/);
   check("direct ?lang=fr overrides browser language", p.url().endsWith("/fr/"));
   await p.goto(BASE + "/es/#menu");
-  await p.click("details.lang summary"); await p.click('.lang-menu a[data-lang="en"]');
+  await p.click(".lang-btn"); await p.click('#lang-list a[data-lang="en"]');
   await p.waitForURL(/\/en\//);
   check("language switch keeps #hash", p.url().endsWith("/en/#menu"), p.url());
   await p.goto(BASE + "/"); await p.waitForURL(/\/(it|en|de|fr|es)\/$/);
   check("manual choice remembered (localStorage) over browser language", p.url().endsWith("/en/"), p.url());
-  for (const l of ["it", "en", "de", "fr", "es"]) {
-    await p.goto(`${BASE}/${l}/`);
-    check(`direct URL /${l}/ has <html lang="${l}">`, (await p.getAttribute("html", "lang")) === l);
+  for (const L of LANGUAGES) {
+    await p.goto(`${BASE}/${L.path}/`);
+    const [lang, dir] = [await p.getAttribute("html", "lang"), await p.getAttribute("html", "dir")];
+    check(`direct URL /${L.path}/ → lang="${L.code}" dir="${L.dir || "ltr"}"`, lang === L.code && dir === (L.dir || "ltr"), `${lang} ${dir}`);
   }
+  await p.goto(BASE + "/?lang=zh-hant"); await p.waitForURL(/\/zh-hant\/$/);
+  check("?lang=zh-hant (URL path form) selects Traditional Chinese", p.url().endsWith("/zh-hant/"));
   await ctx.close();
 }
 
@@ -220,6 +228,100 @@ for (const [name, opts] of VIEWS) {
   await ctx.close();
 }
 
+// ---------------------------------------------------------------- 3d. 25-language sweep (content parity, layout, scripts)
+{
+  const digitsOf = async (pg) => pg.$$eval(".price:not(.price--na), .pv-p", (els) => els.map((e) => e.textContent.replace(/\D/g, "")));
+  const ctxM = await browser.newContext({ ...devices["iPhone 13"] });
+  const ctxS = await browser.newContext({ ...devices["Galaxy S9+"] });
+  const ctxD = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+  const pm = await ctxM.newPage(), ps = await ctxS.newPage(), pd = await ctxD.newPage();
+  const errs = [];
+  for (const pg of [pm, ps, pd]) { pg.on("pageerror", (e) => errs.push(e.message)); pg.on("console", (m) => m.type() === "error" && errs.push(m.text())); pg.on("response", (r) => r.status() >= 400 && errs.push(`${r.status()} ${r.url()}`)); }
+  await pm.goto(`${BASE}/it/`, { waitUntil: "networkidle" });
+  const refPrices = await digitsOf(pm);
+  const bad = { prices: [], content: [], overflow: [], cta: [], raw: [] };
+  for (const L of LANGUAGES) {
+    const errBefore = errs.length;
+    await pm.goto(`${BASE}/${L.path}/`, { waitUntil: "networkidle" });
+    await pm.waitForTimeout(900);
+    await pm.screenshot({ path: join(SHOTS, `i18n-mobile-${L.path}-hero.png`) });
+    const c = await pm.evaluate(() => ({
+      items: document.querySelectorAll(".item").length, allergens: document.querySelectorAll(".allergens li").length,
+      itNames: document.querySelectorAll(".allergens .it-name").length, frozen: document.querySelectorAll(".chip--frozen").length,
+      missing: document.querySelectorAll(".price--na").length, alcohol: document.querySelectorAll(".item-warn").length,
+      notice: !!document.querySelector(".translation-notice"), langs: document.querySelectorAll(".lang-opt").length,
+      cta: document.querySelector(".hero-actions .btn--gold").getBoundingClientRect().bottom, vh: innerHeight,
+      raw: /\b(undefined|NaN|\[object|ui\.[a-z]+\.|g\.[a-z_]+\b)/.test(document.body.innerText),
+      overflow: document.documentElement.scrollWidth - innerWidth,
+    }));
+    const prices = await digitsOf(pm);
+    if (JSON.stringify(prices) !== JSON.stringify(refPrices)) bad.prices.push(L.code);
+    const isIt = L.code === "it";
+    if (c.items !== 95 || c.allergens !== 14 || c.itNames !== (isIt ? 0 : 14) || c.frozen !== 12 || c.missing !== 2 || c.alcohol !== 1 || c.notice === isIt || c.langs !== 25) bad.content.push(`${L.code}:${JSON.stringify(c)}`);
+    if (c.overflow > 0) bad.overflow.push(`${L.code}@390:${c.overflow}`);
+    if (c.cta > c.vh) bad.cta.push(`${L.code}:${Math.round(c.cta)}/${c.vh}`);
+    if (c.raw) bad.raw.push(L.code);
+    await ps.goto(`${BASE}/${L.path}/`, { waitUntil: "domcontentloaded" }); await ps.waitForTimeout(400);
+    const o2 = await ps.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (o2 > 0) bad.overflow.push(`${L.code}@360:${o2}`);
+    await pd.goto(`${BASE}/${L.path}/`, { waitUntil: "domcontentloaded" }); await pd.waitForTimeout(400);
+    const o3 = await pd.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (o3 > 0) bad.overflow.push(`${L.code}@1440:${o3}`);
+    if (errs.length > errBefore) bad.raw.push(`${L.code}: ${errs.slice(errBefore).join(" | ").slice(0, 160)}`);
+  }
+  check("25 languages: identical prices to the Italian menu (all items, all variants)", bad.prices.length === 0, bad.prices.join(" ") || `${refPrices.length} prices × 25`);
+  check("25 languages: 95 items, 14 allergens (+Italian names), 12 frozen, 2 missing prices, alcohol warning, translation notice, 25-language selector", bad.content.length === 0, bad.content.join(" ").slice(0, 300));
+  check("25 languages: no horizontal overflow at 360, 390 and 1440 px", bad.overflow.length === 0, bad.overflow.join(" "));
+  check("25 languages: menu CTA visible on the first mobile screen", bad.cta.length === 0, bad.cta.join(" "));
+  check("25 languages: no console errors, failed requests or raw/untranslated keys", bad.raw.length === 0, bad.raw.join(" ").slice(0, 300));
+  // writing systems: screenshots of menu + selector for several scripts
+  for (const path of ["ja", "zh-hans", "zh-hant", "ko", "ar", "el", "ru", "uk"]) {
+    await pm.goto(`${BASE}/${path}/#m-tacos`, { waitUntil: "networkidle" }); await pm.waitForTimeout(700);
+    await pm.screenshot({ path: join(SHOTS, `i18n-mobile-${path}-menu.png`) });
+    await pd.goto(`${BASE}/${path}/`, { waitUntil: "networkidle" }); await pd.waitForTimeout(1200);
+    await pd.screenshot({ path: join(SHOTS, `i18n-desktop-${path}-hero.png`) });
+  }
+  // RTL
+  await pm.goto(`${BASE}/ar/`, { waitUntil: "networkidle" }); await pm.waitForTimeout(800);
+  const r = await pm.evaluate(() => ({ brand: document.querySelector(".brand").getBoundingClientRect().left, vw: innerWidth,
+    icon: document.querySelector(".search .ic").getBoundingClientRect().left, input: document.querySelector("#menu-q").getBoundingClientRect(), dir: getComputedStyle(document.body).direction }));
+  check("RTL (ar): document direction rtl, logo on the right, search icon on the right edge of the field", r.dir === "rtl" && r.brand > r.vw / 2 && r.icon > r.input.left + r.input.width / 2, JSON.stringify({ brand: Math.round(r.brand), icon: Math.round(r.icon) }));
+  for (const c of [ctxM, ctxS, ctxD]) await c.close();
+}
+
+// ---------------------------------------------------------------- 3e. searchable language selector
+{
+  const ctx = await browser.newContext({ ...devices["iPhone 13"], locale: "it-IT" });
+  const p = await ctx.newPage();
+  await p.goto(`${BASE}/it/`, { waitUntil: "networkidle" });
+  await p.click(".lang-btn"); await p.waitForTimeout(250);
+  check("selector opens as a modal dialog and focuses the search field", (await p.isVisible("#lang-dialog[open]")) && (await p.evaluate(() => document.activeElement.id === "lang-q")));
+  await p.screenshot({ path: join(SHOTS, "i18n-mobile-selector-open.png") });
+  const vis = async () => p.$$eval(".lang-opt:not([hidden])", (els) => els.map((e) => e.querySelector("a").dataset.lang));
+  const cases = [["nihongo", ["ja"]], ["日本", ["ja"]], ["romana", ["ro"]], ["ROMÂNĂ", ["ro"]], ["deutsch", ["de"]], ["ελλην", ["el"]], ["рус", ["ru"]],
+    ["україн", ["uk"]], ["한국", ["ko"]], ["عرب", ["ar"]], ["zh-hant", ["zh-Hant"]], ["traditional", ["zh-Hant"]], ["中文", ["zh-Hans", "zh-Hant"]],
+    ["norsk", ["nb"]], ["turkce", ["tr"]], ["cestina", ["cs"]], ["magyar", ["hu"]], ["hr", ["hr"]], ["japanese", ["ja"]], ["brasil", ["pt"]]];
+  const fails = [];
+  for (const [q, want] of cases) {
+    await p.fill("#lang-q", q); await p.waitForTimeout(60);
+    const got = await vis();
+    if (!want.every((w) => got.includes(w)) || got.length > want.length + 1) fails.push(`${q}→${got.join(",")}`);
+  }
+  check("selector search: native names, English names, transliterations, codes, accent-insensitive, non-Latin scripts", fails.length === 0, fails.join(" ") || `${cases.length} queries`);
+  await p.fill("#lang-q", "xyzq"); await p.waitForTimeout(60);
+  check("selector: empty state for unknown query", await p.isVisible(".langdlg-empty"));
+  await p.keyboard.press("Escape"); await p.waitForTimeout(200);
+  check("selector: Escape closes and returns focus to the language button", !(await p.isVisible("#lang-dialog[open]")) && (await p.evaluate(() => document.activeElement.classList.contains("lang-btn"))));
+  await p.click(".lang-btn"); await p.fill("#lang-q", "kor"); await p.keyboard.press("ArrowDown"); await p.keyboard.press("ArrowUp"); await p.keyboard.press("Enter");
+  await p.waitForURL(/\/ko\//);
+  check("selector: keyboard (type + arrows + Enter) switches language", p.url().includes("/ko/"));
+  await p.goto(`${BASE}/`); await p.waitForURL(/\/ko\/$/);
+  check("selector choice is remembered on the next visit (overrides browser language)", p.url().endsWith("/ko/"));
+  await p.goto(`${BASE}/ko/`); await p.click(".lang-btn"); await p.waitForTimeout(200);
+  await p.addScriptTag({ content: AXE });
+  const ax = await p.evaluate(async () => (await axe.run(document.querySelector("#lang-dialog"), { runOnly: { type: "tag", values: ["wcag2a", "wcag2aa", "wcag21aa"] } })).violations.map((v) => `${v.id}(${v.impact})`));
+  check("selector dialog: axe WCAG 2.1 AA, no violations", ax.length === 0, ax.join(", "));
+  await ctx.close();
+}
+
 // ---------------------------------------------------------------- 4. video, reduced motion, lightbox, keyboard
 {
   const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, locale: "it-IT" });
@@ -267,9 +369,21 @@ for (const [name, opts] of [["desktop", { viewport: { width: 1440, height: 900 }
   }
 }
 
+for (const path of ["ar", "ja", "ru", "zh-hant"]) {
+  const ctx = await browser.newContext({ ...devices["iPhone 13"], reducedMotion: "reduce" });
+  const p = await ctx.newPage(); await p.goto(`${BASE}/${path}/`, { waitUntil: "networkidle" });
+  await p.addScriptTag({ content: AXE });
+  const r = await p.evaluate(async () => (await axe.run(document, { runOnly: { type: "tag", values: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"] } })).violations.map((v) => ({ id: v.id, impact: v.impact, nodes: v.nodes.length })));
+  results.a11y[`mobile-${path}`] = r;
+  check(`axe WCAG 2.1 AA · mobile · ${path}: no critical/serious violations`, !r.some((v) => ["critical", "serious"].includes(v.impact)), r.map((v) => `${v.id}(${v.impact},${v.nodes})`).join(", ") || "0 violations");
+  await ctx.close();
+}
+
 // ---------------------------------------------------------------- 6. performance (lab, throttled)
-for (const [name, opts, net, cpu] of [
+for (const [name, opts, net, cpu, path] of [
   ["mobile-4G", { ...devices["Pixel 7"] }, { latency: 150, down: 1.6e6 / 8 * 1.5, up: 750e3 / 8 }, 4],
+  ["mobile-4G-ar", { ...devices["Pixel 7"] }, { latency: 150, down: 1.6e6 / 8 * 1.5, up: 750e3 / 8 }, 4, "ar"],
+  ["mobile-4G-ja", { ...devices["Pixel 7"] }, { latency: 150, down: 1.6e6 / 8 * 1.5, up: 750e3 / 8 }, 4, "ja"],
   ["desktop-cable", { viewport: { width: 1440, height: 900 } }, { latency: 28, down: 5e6 / 8, up: 1e6 / 8 }, 1],
 ]) {
   const ctx = await browser.newContext({ ...opts, locale: "it-IT" });
@@ -287,7 +401,7 @@ for (const [name, opts, net, cpu] of [
     new PerformanceObserver((l) => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__cls += e.value; }).observe({ type: "layout-shift", buffered: true });
   });
   const t0 = Date.now();
-  await p.goto(`${BASE}/it/`, { waitUntil: "load" });
+  await p.goto(`${BASE}/${path || "it"}/`, { waitUntil: "load" });
   const loadMs = Date.now() - t0;
   await p.waitForTimeout(3000);
   const m = await p.evaluate(() => ({ lcp: Math.round(window.__lcp), cls: +window.__cls.toFixed(4), lcpEl: window.__lcpEl, fcp: Math.round(performance.getEntriesByName("first-contentful-paint")[0]?.startTime || 0), dom: Math.round(performance.getEntriesByType("navigation")[0].domContentLoadedEventEnd) }));

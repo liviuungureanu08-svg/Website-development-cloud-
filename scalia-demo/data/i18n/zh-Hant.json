@@ -333,5 +333,9 @@
 "media.calavera.caption": "骷髏（calavera）",
 "media.chili-dark.alt": "在昏暗光線下，用鑷子將一個紅辣椒放到菜上",
 "media.plated-shrimp.alt": "深色盤中的精緻料理：一隻蝦、一片黑色脆片、醬汁和綠色粉末",
-"media.plated-shrimp.caption": "精心擺盤"
+"media.plated-shrimp.caption": "精心擺盤",
+"ui.navMain": "主要導覽",
+"ui.navQuick": "快速操作",
+"ui.itName": "義大利語名稱",
+"item.q-manzo-pistacchio.quip": "墨西哥也有開心果，只是他們還沒弄明白怎麼用。"
 }

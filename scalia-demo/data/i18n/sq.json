@@ -333,5 +333,9 @@
 "media.calavera.caption": "Calavera",
 "media.chili-dark.alt": "Një spec djegës i kuq i vendosur me piskatore mbi një pjatë, në dritë të ulët",
 "media.plated-shrimp.alt": "Një pjatë gustimi me një karkalec, një fletë të zezë krokante, salca dhe pluhur jeshil, mbi pjatë të errët",
-"media.plated-shrimp.caption": "Paraqitje me kujdes"
+"media.plated-shrimp.caption": "Paraqitje me kujdes",
+"ui.navMain": "Navigimi kryesor",
+"ui.navQuick": "Veprime të shpejta",
+"ui.itName": "Emri italian",
+"item.q-manzo-pistacchio.quip": "Edhe në Meksikë kanë fëstëkë, por ende nuk e kanë kuptuar si t'i përdorin."
 }

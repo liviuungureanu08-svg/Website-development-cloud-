@@ -5,7 +5,7 @@
 import { writeFileSync, mkdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { G, CATEGORIES, NOTES, ALLERGENS } from "../data/menu.source.mjs";
+import { G, CATEGORIES, NOTES, ALLERGENS, ITEMS } from "../data/menu.source.mjs";
 import { UI } from "../data/i18n.mjs";
 import { EXTRA_UI } from "../data/i18n-extra.mjs";
 
@@ -33,6 +33,7 @@ export function sourceFor(lang) {
   for (const c of CATEGORIES) for (const f of ["name", "sub", "intro", "note", "badge"]) if (c[f]) out[`cat.${c.id}.${f}`] = c[f][lang];
   for (const [k, v] of Object.entries(NOTES)) out[`note.${k}`] = v[lang];
   ALLERGENS.forEach((a, i) => { out[`allergen.${i}`] = a[lang]; });
+  for (const it of ITEMS) if (it.quip) out[`item.${it.id}.quip`] = it.quip[lang];
   for (const m of media.images) { out[`media.${m.id}.alt`] = m.alt[lang]; if (m.caption) out[`media.${m.id}.caption`] = m.caption[lang]; }
   return out;
 }

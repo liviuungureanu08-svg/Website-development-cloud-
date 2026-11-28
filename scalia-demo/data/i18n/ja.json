@@ -333,5 +333,9 @@
 "media.calavera.caption": "カラベラ",
 "media.chili-dark.alt": "薄暗い光の中、ピンセットで料理にのせられる赤唐辛子",
 "media.plated-shrimp.alt": "濃い色の皿に、エビ、黒いパリパリのチュイル、ソース、緑のパウダーを盛り付けた美食の一皿",
-"media.plated-shrimp.caption": "こだわりの盛り付け"
+"media.plated-shrimp.caption": "こだわりの盛り付け",
+"ui.navMain": "メインナビゲーション",
+"ui.navQuick": "クイックアクション",
+"ui.itName": "イタリア語名",
+"item.q-manzo-pistacchio.quip": "メキシコにもピスタチオはあるけれど、まだ使い方がわかっていないようです。"
 }

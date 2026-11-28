@@ -333,5 +333,9 @@
 "media.calavera.caption": "A calavera",
 "media.chili-dark.alt": "Piros chilipaprikát csipesszel helyeznek egy ételre, félhomályban",
 "media.plated-shrimp.alt": "Ínyenc tányér garnélával, ropogós fekete lappal, szószokkal és zöld porral sötét tányéron",
-"media.plated-shrimp.caption": "Gondos tálalás"
+"media.plated-shrimp.caption": "Gondos tálalás",
+"ui.navMain": "Fő navigáció",
+"ui.navQuick": "Gyors műveletek",
+"ui.itName": "Olasz név",
+"item.q-manzo-pistacchio.quip": "Mexikóban is van pisztácia, csak még nem jöttek rá, hogyan kell használni."
 }

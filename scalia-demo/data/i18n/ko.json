@@ -333,5 +333,9 @@
 "media.calavera.caption": "칼라베라",
 "media.chili-dark.alt": "어두운 조명 아래 핀셋으로 요리 위에 올리는 빨간 고추",
 "media.plated-shrimp.alt": "어두운 접시에 새우, 바삭한 검은 튀일, 소스, 초록 가루를 담은 파인다이닝 요리",
-"media.plated-shrimp.caption": "정성스러운 플레이팅"
+"media.plated-shrimp.caption": "정성스러운 플레이팅",
+"ui.navMain": "주 메뉴",
+"ui.navQuick": "빠른 실행",
+"ui.itName": "이탈리아어 이름",
+"item.q-manzo-pistacchio.quip": "멕시코에도 피스타치오는 있지만, 아직 어떻게 쓰는지 모르는 것 같아요."
 }

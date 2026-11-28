@@ -333,5 +333,9 @@
 "media.calavera.caption": "Calavera",
 "media.chili-dark.alt": "Un ardei iute roșu așezat cu penseta pe o farfurie, în lumină slabă",
 "media.plated-shrimp.alt": "Un preparat gastronomic cu un crevete, o foaie neagră crocantă, sosuri și pudră verde, pe o farfurie închisă la culoare",
-"media.plated-shrimp.caption": "Prezentare de autor"
+"media.plated-shrimp.caption": "Prezentare de autor",
+"ui.navMain": "Navigare principală",
+"ui.navQuick": "Acțiuni rapide",
+"ui.itName": "Denumire italiană",
+"item.q-manzo-pistacchio.quip": "Și în Mexic există fistic, doar că încă n-au descoperit cum să-l folosească."
 }

@@ -333,5 +333,9 @@
 "media.calavera.caption": "Calaveran",
 "media.chili-dark.alt": "En röd chili som läggs på en rätt med pincett, i dämpat ljus",
 "media.plated-shrimp.alt": "En gourmeträtt med en räka, ett krispigt svart flarn, såser och grönt pulver på en mörk tallrik",
-"media.plated-shrimp.caption": "Omsorgsfullt upplagt"
+"media.plated-shrimp.caption": "Omsorgsfullt upplagt",
+"ui.navMain": "Huvudnavigering",
+"ui.navQuick": "Snabbåtgärder",
+"ui.itName": "Italienskt namn",
+"item.q-manzo-pistacchio.quip": "I Mexiko finns det också pistagenötter, men de har ännu inte kommit på hur man använder dem."
 }

@@ -333,5 +333,9 @@
 "media.calavera.caption": "Calaveraen",
 "media.chili-dark.alt": "En rød chili som legges på en rett med pinsett, i dempet lys",
 "media.plated-shrimp.alt": "En gourmetrett med en reke, en sprø svart flarn, sauser og grønt pulver på en mørk tallerken",
-"media.plated-shrimp.caption": "Omhyggelig anrettet"
+"media.plated-shrimp.caption": "Omhyggelig anrettet",
+"ui.navMain": "Hovednavigasjon",
+"ui.navQuick": "Hurtighandlinger",
+"ui.itName": "Italiensk navn",
+"item.q-manzo-pistacchio.quip": "I Mexico har de også pistasjnøtter, men de har ikke funnet ut hvordan de skal brukes ennå."
 }

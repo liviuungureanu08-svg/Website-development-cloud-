@@ -333,5 +333,9 @@
 "media.calavera.caption": "Calavera",
 "media.chili-dark.alt": "Loş ışıkta bir yemeğin üzerine cımbızla yerleştirilen kırmızı acı biber",
 "media.plated-shrimp.alt": "Koyu renk tabakta karides, çıtır siyah yaprak, soslar ve yeşil tozla hazırlanmış gurme bir tabak",
-"media.plated-shrimp.caption": "Özenli sunum"
+"media.plated-shrimp.caption": "Özenli sunum",
+"ui.navMain": "Ana gezinme",
+"ui.navQuick": "Hızlı işlemler",
+"ui.itName": "İtalyanca adı",
+"item.q-manzo-pistacchio.quip": "Meksika'da da fıstık var, ama henüz nasıl kullanılacağını keşfetmediler."
 }

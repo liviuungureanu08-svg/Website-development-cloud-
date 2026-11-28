@@ -333,5 +333,9 @@
 "media.calavera.caption": "Calavera",
 "media.chili-dark.alt": "Czerwona papryczka chili kładziona pęsetą na danie, w przyciemnionym świetle",
 "media.plated-shrimp.alt": "Wykwintne danie z krewetką, chrupiącym czarnym waflem, sosami i zielonym proszkiem na ciemnym talerzu",
-"media.plated-shrimp.caption": "Starannie podane"
+"media.plated-shrimp.caption": "Starannie podane",
+"ui.navMain": "Nawigacja główna",
+"ui.navQuick": "Szybkie akcje",
+"ui.itName": "Nazwa włoska",
+"item.q-manzo-pistacchio.quip": "W Meksyku też mają pistacje — tylko jeszcze nie odkryli, jak ich używać."
 }

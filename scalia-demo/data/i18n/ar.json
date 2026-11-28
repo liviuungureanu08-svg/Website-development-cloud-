@@ -333,5 +333,9 @@
 "media.calavera.caption": "الكالافيرا",
 "media.chili-dark.alt": "فلفلة حمراء حارة توضع بالملقط على طبق، في إضاءة خافتة",
 "media.plated-shrimp.alt": "طبق راقٍ فيه روبيان ورقاقة سوداء مقرمشة وصلصات ومسحوق أخضر على طبق داكن",
-"media.plated-shrimp.caption": "تقديم بعناية"
+"media.plated-shrimp.caption": "تقديم بعناية",
+"ui.navMain": "التنقل الرئيسي",
+"ui.navQuick": "إجراءات سريعة",
+"ui.itName": "الاسم الإيطالي",
+"item.q-manzo-pistacchio.quip": "في المكسيك يوجد فستق أيضًا، لكنهم لم يكتشفوا بعد كيف يستخدمونه."
 }

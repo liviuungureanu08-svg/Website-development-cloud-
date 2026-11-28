@@ -2,6 +2,9 @@
 // translation notice, closed-day label). Existing strings in i18n.mjs are unchanged.
 export const EXTRA_UI = {
   it: {
+    navMain: "Navigazione principale",
+    navQuick: "Azioni rapide",
+    itName: "Nome italiano",
     closedLabel: "Riposo",
     translationNotice: "Il testo di riferimento è il menù italiano del ristorante: in caso di dubbio fa fede il nome italiano indicato sotto ogni piatto.",
     langDialogTitle: "Scegli la lingua",
@@ -13,6 +16,9 @@ export const EXTRA_UI = {
     langResults: "{n} lingue",
   },
   en: {
+    navMain: "Main navigation",
+    navQuick: "Quick actions",
+    itName: "Italian name",
     closedLabel: "Closed",
     translationNotice: "Translated from the restaurant's Italian menu without professional review: if in doubt, the Italian name shown under each dish prevails.",
     langDialogTitle: "Choose your language",
@@ -24,6 +30,9 @@ export const EXTRA_UI = {
     langResults: "{n} languages",
   },
   de: {
+    navMain: "Hauptnavigation",
+    navQuick: "Schnellaktionen",
+    itName: "Italienischer Name",
     closedLabel: "Ruhetag",
     translationNotice: "Aus der italienischen Speisekarte des Restaurants übersetzt, ohne professionelle Prüfung: Im Zweifel gilt der italienische Name unter jedem Gericht.",
     langDialogTitle: "Sprache wählen",
@@ -35,6 +44,9 @@ export const EXTRA_UI = {
     langResults: "{n} Sprachen",
   },
   fr: {
+    navMain: "Navigation principale",
+    navQuick: "Actions rapides",
+    itName: "Nom italien",
     closedLabel: "Fermé",
     translationNotice: "Traduit de la carte italienne du restaurant, sans relecture professionnelle : en cas de doute, le nom italien indiqué sous chaque plat fait foi.",
     langDialogTitle: "Choisissez votre langue",
@@ -46,6 +58,9 @@ export const EXTRA_UI = {
     langResults: "{n} langues",
   },
   es: {
+    navMain: "Navegación principal",
+    navQuick: "Acciones rápidas",
+    itName: "Nombre italiano",
     closedLabel: "Cerrado",
     translationNotice: "Traducido de la carta italiana del restaurante, sin revisión profesional: en caso de duda, prevalece el nombre italiano indicado bajo cada plato.",
     langDialogTitle: "Elige tu idioma",

@@ -66,3 +66,9 @@ Netlify (SUA/UE) primește doar fișierele statice. Site-ul nu setează cookie-u
   - Netlify adaugă în continuare un comentariu HTML invizibil în pagini („This site is hosted on Netlify…”). Nu afectează afișarea.
 - **Verificare pe site-ul public:** 93/93 de teste trecute (`docs/09-live-verification.md`). Suita locală are 94; testul de allowlist rulează doar pe build-ul local.
 - **Următorul pas recomandat:** revocați tokenul din Netlify (User settings → Applications → Personal access tokens). Site-ul rămâne online. Pentru actualizări viitoare veți crea un token nou, tot prin formularul securizat.
+
+## Versiunea cu 25 de limbi (ramura `scalia-25-languages`) — NEPUBLICATĂ
+
+- Site-ul live `https://scalia-concept-demo.netlify.app` rămâne **neschimbat** (versiunea cu 5 limbi) până la aprobarea explicită a noii versiuni.
+- Noua versiune a fost construită și validată doar local. Allowlist-ul de deploy include acum cele 25 de căi (`/it/ … /zh-hans/ /zh-hant/ … /hr/`); `_redirects` e generat pentru toate.
+- Comanda, doar după aprobare: `NODE_USE_ENV_PROXY=1 NETLIFY_AUTH_TOKEN=proxy-injected node tools/deploy_netlify.mjs --site scalia-concept-demo --confirm-publish` (tokenul e injectat de proxy, nu e cerut în chat). Rulare uscată fără `--confirm-publish`.

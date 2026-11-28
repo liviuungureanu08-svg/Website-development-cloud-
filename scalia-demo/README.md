@@ -3,7 +3,7 @@
 > **Unofficial, independent design demo** for *Scalia Comida Mexicana*, Via Umberto I 264, Catania.
 > Not the restaurant's official website (that is <https://scaliacomidamexicana.it/>). Promotional demo shared with the owner and reviewers (owner permission for the official site's public materials; see docs/02).
 
-**What it is:** a fast, static, five-language (IT · EN · DE · FR · ES) single-page experience. It is built around the restaurant's **authentic** photography and video, and its centrepiece is an interactive digital menu transcribed from the official March 2026 menu.
+**What it is:** a fast, static, **25-language** single-page experience (IT canonical · EN · DE · FR · ES · RO · PL · PT · NL · EL · SQ · JA · 简体 · 繁體 · KO · AR (RTL) · TR · UK · RU · CS · HU · SV · DA · NB · HR) with a searchable language selector and browser-language detection. It is built around the restaurant's **authentic** photography and video, and its centrepiece is an interactive digital menu transcribed from the official March 2026 menu.
 
 ## ⚠️ Media are not in this repository
 
@@ -12,7 +12,7 @@ The owner has confirmed permission to reuse the official website's public materi
 ```bash
 npm install                # dev only: axe-core for validation
 npm run media              # fetch originals → enhance photos → edit video (needs python3 + opencv-python-headless + Pillow, ffmpeg)
-npm run build              # → dist/ (5 language pages + root language negotiation + /review)
+npm run build              # → dist/ (25 language pages + root language negotiation; review page → review-private/)
 npm run serve              # http://127.0.0.1:8080/
 npm run validate           # Playwright: screenshots, i18n, menu UX, a11y (axe), performance
 ```
@@ -22,15 +22,19 @@ The complete package, with processed media, the built site and screenshots, is d
 ## Structure
 
 ```
-data/   menu.source.mjs   verified menu + curated 5-language glossary (edit here)
+data/   menu.source.mjs   verified menu + curated glossary IT/EN/DE/FR/ES (edit here)
         menu.json         generated multilingual menu dataset (deliverable)
-        i18n.mjs          UI/editorial copy (5 languages) + verified facts, press, reviews
+        i18n.mjs          UI/editorial copy IT/EN/DE/FR/ES + verified facts, press
+        i18n-extra.mjs    selector/notice strings IT/EN/DE/FR/ES
+        languages.mjs     the 25 languages (codes, paths, native/English names, aliases, dir)
+        i18n/<code>.json  20 static language packs (339 keys each; _source.json = IT+EN reference)
         media.json        authentic media selection, crops, alt text ×5
         asset-inventory.csv, wp-media-library.snapshot.json
 src/    styles.css, app.js, fonts/ (Fraunces + Manrope, SIL OFL)
 tools/  fetch_media.sh, enhance_images.py, process_video.sh, build.mjs, serve.mjs, validate.mjs, make_inventory.py, package.sh
 docs/   01 asset inventory · 02 provenance & rights · 03 menu dataset · 04 translation coverage
-        05 media enhancement · 06 validation · 07 human review  (reports in Romanian)
+        05 media enhancement · 06 validation · 07 human review · 08 deployment · 09 live check
+        10 linguistic uncertainty register  (reports in Romanian)
 ```
 
 ## Key decisions
@@ -40,6 +44,13 @@ docs/   01 asset inventory · 02 provenance & rights · 03 menu dataset · 04 tr
 - **Mexican names kept** (al pastor, campechano, sincronizada, alambre, nopal…). Descriptions are translated through one reviewed glossary, and the Italian dish name is shown under translated names so guests can order.
 - **Nothing invented:** no booking, ordering or payment flows; no per-dish allergens or dietary claims; missing prices are shown as missing.
 - **Privacy & speed:** no cookies, no analytics, no third-party requests at load time, `noindex` while in demo mode.
+
+## Languages (25)
+
+- Translations are **static JSON prepared during development** — no runtime AI, no paid API, no keys. They are **machine-prepared and not professionally verified**; every non-Italian page says so, keeps the Italian dish name and shows the Italian allergen name.
+- `node tools/i18n_export.mjs` regenerates `data/i18n/_source.json`; `node tools/i18n_check.mjs` checks every pack (missing/extra/empty keys, placeholders, digits, frozen asterisks, untranslated English); the build refuses packs that fail.
+- Root `/` negotiates: saved manual choice → `?lang=` → `navigator.languages` (regional variants, zh-TW/HK/MO→繁體, other zh→简体, no/nn→nb) → English. One `location.replace`, no flash.
+- Arabic is fully RTL (logical CSS properties, isolated prices/phones, mirrored controls). Greek/Cyrillic/Arabic fonts are self-hosted Noto subsets (OFL) loaded by `unicode-range`; CJK uses system fonts.
 
 ## Deployment (Netlify)
 

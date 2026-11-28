@@ -419,6 +419,18 @@
   "it": "Scegli la lingua",
   "en": "Choose your language"
  },
+ "ui.navMain": {
+  "it": "Navigazione principale",
+  "en": "Main navigation"
+ },
+ "ui.navQuick": {
+  "it": "Azioni rapide",
+  "en": "Quick actions"
+ },
+ "ui.itName": {
+  "it": "Nome italiano",
+  "en": "Italian name"
+ },
  "ui.closedLabel": {
   "it": "Riposo",
   "en": "Closed"
@@ -1214,6 +1226,10 @@
  "allergen.13": {
   "it": "Molluschi",
   "en": "Molluscs"
+ },
+ "item.q-manzo-pistacchio.quip": {
+  "it": "In Messico il pistacchio ce l'hanno, ma non hanno ancora capito come utilizzarlo.",
+  "en": "They do have pistachios in Mexico — they just haven't worked out how to use them yet."
  },
  "media.chef.alt": {
   "it": "Al bancone di Scalia: peperoncini freschi tra le mani, davanti alle bottiglie del bar",

@@ -333,5 +333,9 @@
 "media.calavera.caption": "Calavera",
 "media.chili-dark.alt": "Červená chilli paprička pokládaná pinzetou na jídlo, v tlumeném světle",
 "media.plated-shrimp.alt": "Gurmánský talíř s krevetou, křupavou černou oplatkou, omáčkami a zeleným práškem na tmavém talíři",
-"media.plated-shrimp.caption": "Pečlivě servírováno"
+"media.plated-shrimp.caption": "Pečlivě servírováno",
+"ui.navMain": "Hlavní navigace",
+"ui.navQuick": "Rychlé akce",
+"ui.itName": "Italský název",
+"item.q-manzo-pistacchio.quip": "V Mexiku pistácie mají taky, jen ještě nepřišli na to, jak je použít."
 }

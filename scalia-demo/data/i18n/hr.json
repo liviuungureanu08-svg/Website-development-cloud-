@@ -333,5 +333,9 @@
 "media.calavera.caption": "Calavera",
 "media.chili-dark.alt": "Crvena čili papričica koju pincetom stavljaju na jelo, u prigušenom svjetlu",
 "media.plated-shrimp.alt": "Gurmansko jelo s kozicom, hrskavim crnim listićem, umacima i zelenim prahom na tamnom tanjuru",
-"media.plated-shrimp.caption": "Brižljivo posluženo"
+"media.plated-shrimp.caption": "Brižljivo posluženo",
+"ui.navMain": "Glavna navigacija",
+"ui.navQuick": "Brze radnje",
+"ui.itName": "Talijanski naziv",
+"item.q-manzo-pistacchio.quip": "I u Meksiku imaju pistacije, samo još nisu shvatili kako ih koristiti."
 }

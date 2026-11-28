@@ -333,5 +333,9 @@
 "media.calavera.caption": "A calavera",
 "media.chili-dark.alt": "Uma malagueta vermelha colocada com pinça sobre um prato, com pouca luz",
 "media.plated-shrimp.alt": "Um prato de alta cozinha com um camarão, uma telha preta estaladiça, molhos e pó verde num prato escuro",
-"media.plated-shrimp.caption": "Empratamento de autor"
+"media.plated-shrimp.caption": "Empratamento de autor",
+"ui.navMain": "Navegação principal",
+"ui.navQuick": "Ações rápidas",
+"ui.itName": "Nome italiano",
+"item.q-manzo-pistacchio.quip": "No México também há pistácio, só que ainda não perceberam como usá-lo."
 }
