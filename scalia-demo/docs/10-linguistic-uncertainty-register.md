@@ -37,12 +37,18 @@ Nu se folosește niciun serviciu de traducere AI sau API plătit la rulare — t
 | zh-Hans | Categorii bilingve („Tacos 塔可”). „素” pentru vegetarian (poate fi înțeles ca vegan strict în context budist) |
 | zh-Hant | Derivat determinist din zh-Hans cu OpenCC (s2twp) + corecturi manuale de vocabular Taiwan (菜單, 酪梨, 馬鈴薯, 鳳梨, 琴酒, 通寧水, 蘭姆酒, 訂位). Utilizatorii din Hong Kong/Macao primesc varianta Taiwan |
 | ko | Categorii transliterate (타코); „최저” pentru „de la” |
-| ar | Arabă standard modernă; cifre latine (0-9) ca prețurile să corespundă meniului tipărit; numele categoriilor cu originalul latin în paranteze; RTL complet. Direcția simbolului € (după număr) urmează formatul italian |
+| ar | Arabă standard modernă; cifre latine (0-9) ca prețurile să corespundă meniului tipărit; numele categoriilor cu originalul latin în paranteze; RTL complet. Direcția simbolului € (după număr) urmează formatul italian. Intervalele numerice („12–14 cm”) apar vizual ca „14–12” — comportament bidi normal în arabă (se citește de la dreapta), de confirmat de un vorbitor nativ |
 | tr | „en az” pentru „de la (preț)” |
 | uk | „в стилі Мехіко”; „провола” (nu „проволоне”) |
 | ru | Eticheta veg = „Вег” (nu „веган”, pentru siguranță). „сливки” pentru „cream” — vezi A3 |
 | cs, hu, sv, da, nb, hr | Fără incertitudini specifice notate în afara celor generale; hu „legalább” pentru „de la”. Vizitatorii nn (nynorsk) / no primesc nb |
 | en/de/fr/es | Din fazele anterioare; es folosește „Ternera” (Spania) în loc de „res” (Mexic) |
+
+## C2. Formate (verificate automat)
+
+- Prețuri: formatate cu `Intl.NumberFormat` local, dar cu simbolul € forțat (`narrowSymbol`) — ro/uk/hu afișau altfel „EUR”. Validatorul verifică în toate cele 25 de limbi că cifrele sunt identice cu meniul italian și că apare €.
+- Araba folosește cifre latine (`ar-u-nu-latn`), nu cifre arabe-indice, ca să corespundă meniului tipărit.
+- Zilele săptămânii și orele sunt generate de `Intl` (CLDR), nu traduse manual.
 
 ## D. Ce NU a fost verificat
 

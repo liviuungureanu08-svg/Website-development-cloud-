@@ -35,7 +35,7 @@ const itemName = (it, lang) => {
   return it.name.suffix ? `${it.name.keep} · ${tr(it.name.suffix, lang)}` : it.name.keep;
 };
 const itemDesc = (it, lang) => it.d.map((k) => tr(k, lang)).join(", ");
-const fmtPrice = (n, lang) => new Intl.NumberFormat(numLocale(lang), { style: "currency", currency: "EUR" }).format(n);
+const fmtPrice = (n, lang) => new Intl.NumberFormat(numLocale(lang), { style: "currency", currency: "EUR", currencyDisplay: "narrowSymbol" }).format(n);
 
 function menuDataset() {
   const reviews = [];

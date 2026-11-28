@@ -260,6 +260,8 @@ for (const [name, opts] of VIEWS) {
     }));
     const prices = await digitsOf(pm);
     if (JSON.stringify(prices) !== JSON.stringify(refPrices)) bad.prices.push(L.code);
+    const noEuro = await pm.$$eval(".price:not(.price--na), .pv-p", (els) => els.filter((e) => /\d/.test(e.textContent) && !e.textContent.includes("€")).length);
+    if (noEuro) bad.prices.push(`${L.code}: ${noEuro} prices without €`);
     const isIt = L.code === "it";
     if (c.items !== 95 || c.allergens !== 14 || c.itNames !== (isIt ? 0 : 14) || c.frozen !== 12 || c.missing !== 2 || c.alcohol !== 1 || c.notice === isIt || c.langs !== 25) bad.content.push(`${L.code}:${JSON.stringify(c)}`);
     if (c.overflow > 0) bad.overflow.push(`${L.code}@390:${c.overflow}`);
@@ -272,7 +274,7 @@ for (const [name, opts] of VIEWS) {
     const o3 = await pd.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (o3 > 0) bad.overflow.push(`${L.code}@1440:${o3}`);
     if (errs.length > errBefore) bad.raw.push(`${L.code}: ${errs.slice(errBefore).join(" | ").slice(0, 160)}`);
   }
-  check("25 languages: identical prices to the Italian menu (all items, all variants)", bad.prices.length === 0, bad.prices.join(" ") || `${refPrices.length} prices × 25`);
+  check("25 languages: identical prices to the Italian menu, all shown with the € symbol", bad.prices.length === 0, bad.prices.join(" ") || `${refPrices.length} prices × 25`);
   check("25 languages: 95 items, 14 allergens (+Italian names), 12 frozen, 2 missing prices, alcohol warning, translation notice, 25-language selector", bad.content.length === 0, bad.content.join(" ").slice(0, 300));
   check("25 languages: no horizontal overflow at 360, 390 and 1440 px", bad.overflow.length === 0, bad.overflow.join(" "));
   check("25 languages: menu CTA visible on the first mobile screen", bad.cta.length === 0, bad.cta.join(" "));
