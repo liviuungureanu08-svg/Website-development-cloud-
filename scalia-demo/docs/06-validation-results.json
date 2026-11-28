@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28T13:23:52.641Z",
+  "date": "2026-11-28T13:29:17.466Z",
   "target": "http://127.0.0.1:8799",
   "browser": "Chromium 158.0.8127.36",
   "checks": [
@@ -774,29 +774,29 @@
       "detail": "0 violations"
     },
     {
-      "name": "perf mobile-4G: LCP 1932 ms (target < 2500)",
+      "name": "perf mobile-4G: LCP 2008 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 1112 ms · 649 KB / 12 req before scroll"
+      "detail": "FCP 952 ms · 649 KB / 12 req before scroll"
     },
     {
-      "name": "perf mobile-4G: CLS 0.0004 (target < 0.1)",
+      "name": "perf mobile-4G: CLS 0.0305 (target < 0.1)",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "perf mobile-4G-ar: LCP 1776 ms (target < 2500)",
+      "name": "perf mobile-4G-ar: LCP 1892 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 1332 ms · 666 KB / 12 req before scroll"
+      "detail": "FCP 1144 ms · 666 KB / 12 req before scroll"
     },
     {
-      "name": "perf mobile-4G-ar: CLS 0.0004 (target < 0.1)",
+      "name": "perf mobile-4G-ar: CLS 0.0005 (target < 0.1)",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "perf mobile-4G-ja: LCP 1448 ms (target < 2500)",
+      "name": "perf mobile-4G-ja: LCP 1632 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 1416 ms · 574 KB / 11 req before scroll"
+      "detail": "FCP 1252 ms · 574 KB / 11 req before scroll"
     },
     {
       "name": "perf mobile-4G-ja: CLS 0 (target < 0.1)",
@@ -804,24 +804,24 @@
       "detail": ""
     },
     {
-      "name": "perf desktop-cable: LCP 368 ms (target < 2500)",
+      "name": "perf desktop-cable: LCP 380 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 368 ms · 970 KB / 13 req before scroll"
+      "detail": "FCP 380 ms · 970 KB / 13 req before scroll"
     },
     {
-      "name": "perf desktop-cable: CLS 0.0072 (target < 0.1)",
+      "name": "perf desktop-cable: CLS 0.0061 (target < 0.1)",
       "ok": true,
       "detail": ""
     }
   ],
   "perf": {
     "mobile-4G": {
-      "lcp": 1932,
-      "cls": 0.0004,
+      "lcp": 2008,
+      "cls": 0.0305,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 1112,
-      "dom": 876,
-      "loadEventMs": 2477,
+      "fcp": 952,
+      "dom": 790,
+      "loadEventMs": 2476,
       "initialTransferKB": 649,
       "requests": 12,
       "byType": {
@@ -837,12 +837,12 @@
       "cpuSlowdown": 4
     },
     "mobile-4G-ar": {
-      "lcp": 1776,
-      "cls": 0.0004,
+      "lcp": 1892,
+      "cls": 0.0005,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 1332,
-      "dom": 1083,
-      "loadEventMs": 2537,
+      "fcp": 1144,
+      "dom": 912,
+      "loadEventMs": 2518,
       "initialTransferKB": 666,
       "requests": 12,
       "byType": {
@@ -858,12 +858,12 @@
       "cpuSlowdown": 4
     },
     "mobile-4G-ja": {
-      "lcp": 1448,
+      "lcp": 1632,
       "cls": 0,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 1416,
-      "dom": 1190,
-      "loadEventMs": 1587,
+      "fcp": 1252,
+      "dom": 1058,
+      "loadEventMs": 2232,
       "initialTransferKB": 574,
       "requests": 11,
       "byType": {
@@ -879,12 +879,12 @@
       "cpuSlowdown": 4
     },
     "desktop-cable": {
-      "lcp": 368,
-      "cls": 0.0072,
+      "lcp": 380,
+      "cls": 0.0061,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 368,
-      "dom": 279,
-      "loadEventMs": 838,
+      "fcp": 380,
+      "dom": 285,
+      "loadEventMs": 844,
       "initialTransferKB": 970,
       "requests": 13,
       "byType": {
