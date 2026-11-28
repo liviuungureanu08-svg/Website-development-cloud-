@@ -56,6 +56,7 @@
     lq.addEventListener("keydown", function (e) {
       if (e.key === "ArrowDown") { e.preventDefault(); lsetActive(lactive + 1); }
       else if (e.key === "ArrowUp") { e.preventDefault(); lsetActive(lactive - 1); }
+      else if (e.key === "Escape") { e.preventDefault(); dlg.close(); }
       else if (e.key === "Enter") { var v = lvisible(); if (v[lactive]) { e.preventDefault(); $("a", v[lactive]).click(); } }
     });
   }
