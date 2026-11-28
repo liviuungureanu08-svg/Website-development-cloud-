@@ -1,8 +1,8 @@
 # Validare în browser și performanță (build local, configurație Netlify emulată)
 
-Rulat cu `node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-11-28 17:02 UTC. Rezultate brute: `06-validation-results.json`.
+Rulat cu `node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-11-28 18:05 UTC. Rezultate brute: `06-validation-results.json`.
 
-**Rezultat: 166/166 verificări trecute.**
+**Rezultat: 172/172 verificări trecute.**
 
 ## Verificări funcționale
 
@@ -102,18 +102,18 @@ Rulat cu `node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-1
 | filter 'seafood' shows only seafood items | ✅ | 7 items |
 | Bar tab shows drinks panel | ✅ |  |
 | every food item shows a price or an explicit '—' | ✅ |  |
-| mobile first screen: identity (logo + 'Scalia Comida Mexicana' eyebrow) visible | ✅ | eyebrow at 243px |
-| mobile first screen: headline fully visible | ✅ | 262–346 / 664px |
-| mobile first screen: primary CTA 'menu' fully visible | ✅ | CTA bottom 543 / 664px |
+| mobile first screen: identity (logo + 'Scalia Comida Mexicana' eyebrow) visible | ✅ | eyebrow at 215px |
+| mobile first screen: headline fully visible | ✅ | 234–318 / 664px |
+| mobile first screen: primary CTA 'menu' fully visible | ✅ | CTA bottom 515 / 664px |
 | action bar hidden while hero CTAs visible | ✅ |  |
 | action bar appears after leaving the hero | ✅ |  |
 | scrollspy: exactly one correct category highlighted (food, down + up) | ✅ | 9/9 down, 9/9 up |
 | scrollspy: correct category highlighted in Bar tab | ✅ | 8/8 |
 | scrollspy: no stale highlight after search is cleared | ✅ | m-burritos |
-| mobile first screen (Pixel 7, DE): headline + menu CTA visible | ✅ | CTA 784 / 839px |
-| mobile first screen (Galaxy S9+, DE): headline + menu CTA visible | ✅ | CTA 623 / 658px |
+| mobile first screen (Pixel 7, DE): headline + menu CTA visible | ✅ | CTA 757 / 839px |
+| mobile first screen (Galaxy S9+, DE): headline + menu CTA visible | ✅ | CTA 580 / 658px |
 | security headers present (CSP, nosniff, referrer, HSTS) | ✅ |  |
-| public demo stays out of search engines (X-Robots-Tag noindex + meta) | ✅ |  |
+| preview build stays out of search engines (X-Robots-Tag noindex + meta) until the permanent domain is chosen | ✅ |  |
 | /de redirects to /de/ | ✅ | 301 → /de/ |
 | custom 404 page | ✅ |  |
 | internal material NOT served publicly: /review/ | ✅ | 404 |
@@ -130,8 +130,14 @@ Rulat cu `node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-1
 | asset reachable /de/ | ✅ | 200 text/html; charset=utf-8 |
 | asset reachable /fr/ | ✅ | 200 text/html; charset=utf-8 |
 | asset reachable /es/ | ✅ | 200 text/html; charset=utf-8 |
-| menu uncertainties preserved (2 missing prices, alcohol warning, 14 allergens, 12 frozen markers, price disclaimer) | ✅ | {"missing":2,"alcohol":1,"allergens":14,"frozen":12,"disclaimer":true,"reviewsQuotes":0,"credit":true,"ribbon":true} |
-| no third-party review quotes; video credit + demo ribbon present | ✅ |  |
+| menu uncertainties preserved (2 missing prices, alcohol warning, 14 allergens, 12 frozen markers, price disclaimer) | ✅ | {"missing":2,"alcohol":1,"allergens":14,"frozen":12,"disclaimer":true,"reviewsQuotes":0,"credit":true,"ribbon":false,"footer":"Photos, video, logo and menu © Scalia Comida Mexicana. Original video footage: Depth of Focus."} |
+| no third-party review quotes; video credit (Depth of Focus) present; no demo ribbon | ✅ |  |
+| no demonstration-only messaging (ribbon, 'unofficial', 'concept', 'demo') in 25 languages, root page and 404, incl. meta/Open Graph | ✅ |  |
+| third-party video credit (Depth of Focus) kept in all 25 footers | ✅ |  |
+| preview build: no hardcoded dependence on the temporary Netlify domain; relative URLs only | ✅ |  |
+| preview build: robots.txt disallows, no sitemap/canonical (no domain chosen yet) | ✅ |  |
+| production build (SITE_URL + --production): canonical, 26 absolute hreflang per page, og:url, sitemap with 25 URLs, robots Allow, no noindex, media present | ✅ |  |
+| production build refuses to run without SITE_URL | ✅ |  |
 | 25 languages: identical prices to the Italian menu, all shown with the € symbol | ✅ | 97 prices × 25 |
 | 25 languages: 95 items, 14 allergens (+Italian names), 12 frozen, 2 missing prices, alcohol warning, translation notice, 25-language selector | ✅ |  |
 | 25 languages: no horizontal overflow at 360, 390 and 1440 px | ✅ |  |
@@ -166,14 +172,14 @@ Rulat cu `node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-1
 | axe WCAG 2.1 AA · mobile · ja: no critical/serious violations | ✅ | 0 violations |
 | axe WCAG 2.1 AA · mobile · ru: no critical/serious violations | ✅ | 0 violations |
 | axe WCAG 2.1 AA · mobile · zh-hant: no critical/serious violations | ✅ | 0 violations |
-| perf mobile-4G: LCP 1980 ms (target < 2500) | ✅ | FCP 1012 ms · 649 KB / 12 req before scroll |
-| perf mobile-4G: CLS 0.0304 (target < 0.1) | ✅ |  |
-| perf mobile-4G-ar: LCP 1792 ms (target < 2500) | ✅ | FCP 1244 ms · 666 KB / 12 req before scroll |
-| perf mobile-4G-ar: CLS 0.0003 (target < 0.1) | ✅ |  |
-| perf mobile-4G-ja: LCP 1648 ms (target < 2500) | ✅ | FCP 1212 ms · 575 KB / 11 req before scroll |
+| perf mobile-4G: LCP 1976 ms (target < 2500) | ✅ | FCP 1028 ms · 649 KB / 12 req before scroll |
+| perf mobile-4G: CLS 0.0004 (target < 0.1) | ✅ |  |
+| perf mobile-4G-ar: LCP 1896 ms (target < 2500) | ✅ | FCP 1372 ms · 666 KB / 12 req before scroll |
+| perf mobile-4G-ar: CLS 0 (target < 0.1) | ✅ |  |
+| perf mobile-4G-ja: LCP 1432 ms (target < 2500) | ✅ | FCP 1400 ms · 574 KB / 11 req before scroll |
 | perf mobile-4G-ja: CLS 0 (target < 0.1) | ✅ |  |
-| perf desktop-cable: LCP 368 ms (target < 2500) | ✅ | FCP 328 ms · 970 KB / 13 req before scroll |
-| perf desktop-cable: CLS 0.0144 (target < 0.1) | ✅ |  |
+| perf desktop-cable: LCP 392 ms (target < 2500) | ✅ | FCP 348 ms · 970 KB / 13 req before scroll |
+| perf desktop-cable: CLS 0.0143 (target < 0.1) | ✅ |  |
 
 ## Accesibilitate (axe-core 4.10 · WCAG 2.0/2.1 A + AA + best practices)
 
@@ -194,8 +200,8 @@ Implementat: skip link, landmark-uri, ierarhie de titluri, `lang` pe pagină și
 
 | Profil | LCP | FCP | CLS | Transfer inițial | Cereri |
 |---|---|---|---|---|---|
-| Mobil Pixel 7 · ~2,4 Mbps / 150 ms RTT · CPU 4× | **1980 ms** | 1012 ms | 0.0304 | 649 KB | 12 |
-| Desktop 1440 · 5 Mbps / 28 ms · CPU 1× | **368 ms** | 328 ms | 0.0144 | 970 KB (incl. începutul video AV1) | 13 |
+| Mobil Pixel 7 · ~2,4 Mbps / 150 ms RTT · CPU 4× | **1976 ms** | 1028 ms | 0.0004 | 649 KB | 12 |
+| Desktop 1440 · 5 Mbps / 28 ms · CPU 1× | **392 ms** | 348 ms | 0.0143 | 970 KB (incl. începutul video AV1) | 13 |
 
 - HTML per limbă: 176 KB brut / **34 KB gzip** (CSS + JS inline, meniul complet randat static, sprite SVG). Fără framework și fără dependențe la rulare.
 - LCP pe mobil: fotografia autentică a chef-ului (AVIF, preîncărcată cu `imagesrcset` și `fetchpriority=high`). Pe desktop: posterul video (13 KB AVIF).

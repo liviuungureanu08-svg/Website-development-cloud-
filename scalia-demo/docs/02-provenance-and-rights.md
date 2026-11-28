@@ -30,18 +30,22 @@ Fotografiile, videoclipurile, logourile și meniurile folosite provin **exclusiv
 | Logo-ul agenției web (Dgitaly) | agenția | Nefolosit |
 | Fonturi Fraunces și Manrope | autorii lor | **SIL OFL 1.1**, self-hosted (fără Google Fonts CDN și fără transfer de IP-uri) |
 
-## Măsuri care rămân active în versiunea publică
+## Starea la lansarea finală (28.11.2026)
 
-1. **Identificare clară ca demo independent:** banner permanent în toate cele 25 de limbi („Concept demo indipendente · non è il sito ufficiale”) și footer cu „Non è il sito ufficiale… utilizzati con il permesso del titolare. Riprese video originali: Depth of Focus.”
-2. **Neindexat:** `<meta name="robots" content="noindex,nofollow,noarchive">`, antet HTTP `X-Robots-Tag` și `robots.txt` cu `Disallow: /`, ca demo-ul să nu concureze în Google cu site-ul oficial.
+Titularul a acceptat site-ul (conform comunicării primite de la cel care a coordonat proiectul), iar mențiunile „demo / neoficial / concept” au fost eliminate din toate cele 25 de limbi. **Rămân active:**
+
+1. **Creditul terților:** „Riprese video originali: Depth of Focus” (lângă videoclip și în footer, în toate limbile) și „© Scalia Comida Mexicana” pentru foto/video/logo/meniu.
+2. **Previzualizare neindexată:** adresa temporară Netlify rămâne `noindex` (meta, `X-Robots-Tag`, `robots.txt Disallow`) până când titularul alege domeniul definitiv; versiunea de producție (`--production`) este indexabilă.
 3. **Nicio funcție inventată:** fără rezervări online, comenzi sau plăți. Doar telefon, WhatsApp, e-mail, hărți și PDF-urile oficiale.
-4. **Prețuri cu disclaimer:** „fa fede il menù del ristorante”, în toate cele 25 de limbi.
-5. **Media necomisă în GitHub.** Repository-ul este public, iar permisiunea privește *site-ul demo promoțional*, nu redistribuirea fișierelor sursă. Media se publică doar pe Netlify, din build-ul validat. `tools/fetch_media.sh` reface media din sursa oficială.
+4. **Prețuri cu disclaimer:** „fa fede il menù del ristorante”, în toate cele 25 de limbi, plus avertismentele de meniu (piña colada, preț lipsă, alergeni).
+5. **Media necomise în GitHub:** repository-ul este public; media se livrează în pachetul privat al proprietarului și pe site-ul găzduit. `tools/fetch_media.sh` reface media din sursa oficială (nu este necesar pentru construire; pachetul conține variantele finale).
 6. **Fără cookie-uri, analytics sau cereri către terți** la încărcarea paginii (CSP strict: `default-src 'self'`).
+
+Inventarul actual de active, licențe și credite: `docs/15-asset-provenance-and-licences.md`. Confirmările rămase: `docs/16-open-confirmations.md`.
 
 ## Checklist înainte de publicare (de bifat de dvs.)
 
 - [ ] Mesajul sau e-mailul titularului cu permisiunea este salvat (cine, când, ce acoperă).
 - [ ] Permisiunea acoperă explicit **modificările** (retuș, crop, remontaj video) și **traducerile**.
 - [ ] Restaurantul deține drepturile asupra videoclipurilor realizate de **Depth of Focus** (sau videograful a fost de acord).
-- [ ] Titularul acceptă un URL public `*.netlify.app`, neindexat și marcat „demo neoficial”.
+- [ ] Titularul a ales domeniul definitiv (până atunci adresa `*.netlify.app` rămâne neindexată).

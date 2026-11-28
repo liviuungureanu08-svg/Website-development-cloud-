@@ -1,19 +1,28 @@
 #!/usr/bin/env node
-// Static build: 5 language pages + language-negotiation root + menu dataset + reports.
-// Usage: node tools/build.mjs            (demo build: noindex, demo ribbon)
-//        SITE_URL=https://example.org node tools/build.mjs --production   (indexable)
+// Static build: 25 language pages + language-negotiation root + sitemap/hreflang + hosting config.
+// Usage:
+//   node tools/build.mjs                                   PREVIEW build: complete site, NOT indexable (noindex + robots Disallow),
+//                                                          relative URLs only, no canonical/sitemap. Use on a temporary domain.
+//   SITE_URL=https://example.org node tools/build.mjs --production
+//                                                          PRODUCTION build for the owner's permanent domain: indexable, canonical,
+//                                                          absolute hreflang, sitemap.xml, robots Allow. SITE_URL is required.
+//   DIST_DIR=/some/folder  overrides the output folder (default: dist/).
 import { readFileSync, writeFileSync, mkdirSync, cpSync, existsSync, rmSync, readdirSync } from "node:fs";
-import { join, dirname } from "node:path";
+import { join, dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { G, CATEGORIES, ITEMS, NOTES, ALLERGENS } from "../data/menu.source.mjs";
 import { LANGS, LANG_META, UI, PATH, DIR, FROM_AFTER, numLocale, HOURS_DISPLAY, PACKS, mergeMedia } from "./i18n_merge.mjs";
 import { FACTS, PRESS, AWARDS } from "../data/i18n.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const DIST = join(ROOT, "dist");
+const DIST = process.env.DIST_DIR ? resolve(process.env.DIST_DIR) : join(ROOT, "dist");
 const ENH = join(ROOT, "media", "enhanced");
 const PRODUCTION = process.argv.includes("--production");
 const SITE_URL = (process.env.SITE_URL || "").replace(/\/$/, "");
+if (SITE_URL && !/^https:\/\/[a-z0-9.-]+(:\d+)?$/i.test(SITE_URL)) throw new Error(`SITE_URL must be an https origin without a path, e.g. https://www.example.it (got ${SITE_URL})`);
+if (PRODUCTION && !SITE_URL) throw new Error("--production needs SITE_URL=https://your-domain (canonical, hreflang and sitemap require absolute URLs)");
+const OFFICIAL_HOST = "scaliacomidamexicana.it";
+const SELF_IS_OFFICIAL = SITE_URL && new URL(SITE_URL).hostname.replace(/^www\./, "") === OFFICIAL_HOST;
 const media = mergeMedia(JSON.parse(readFileSync(join(ROOT, "data", "media.json"), "utf8")), PACKS);
 const enhanced = existsSync(join(ENH, "manifest.json")) ? JSON.parse(readFileSync(join(ENH, "manifest.json"), "utf8")) : {};
 const HAS_MEDIA = Object.keys(enhanced).length > 0;
@@ -237,7 +246,7 @@ function page(lang) {
   const ld = {
     "@context": "https://schema.org", "@type": "Restaurant", name: FACTS.name, servesCuisine: "Mexican", priceRange: "€€",
     address: { "@type": "PostalAddress", streetAddress: FACTS.street, postalCode: FACTS.postal, addressLocality: FACTS.city, addressRegion: FACTS.region, addressCountry: FACTS.country },
-    telephone: "+390952888415", email: FACTS.email, url: FACTS.official, sameAs: [FACTS.instagram, FACTS.facebook],
+    telephone: "+390952888415", email: FACTS.email, url: SITE_URL ? `${SITE_URL}/` : FACTS.official, sameAs: [FACTS.instagram, FACTS.facebook],
     openingHoursSpecification: [{ "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "16:00", closes: "23:59" }],
     founder: { "@type": "Person", name: "Giuseppe Manuele Scalia" }, foundingDate: "2019",
   };
@@ -255,7 +264,7 @@ ${PRODUCTION ? "" : '<meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="theme-color" content="#16110e">
 <meta name="color-scheme" content="light dark">
 ${SITE_URL ? `<link rel="canonical" href="${SITE_URL}/${PATH[lang]}/">` : ""}${alt}
-<meta property="og:type" content="restaurant"><meta property="og:title" content="${esc(u.metaTitle)}"><meta property="og:description" content="${esc(u.metaDesc)}"><meta property="og:locale" content="${L.og}">${SITE_URL ? `<meta property="og:image" content="${SITE_URL}/assets/img/chef-1170.jpg">` : ""}
+<meta property="og:type" content="restaurant"><meta property="og:title" content="${esc(u.metaTitle)}"><meta property="og:description" content="${esc(u.metaDesc)}"><meta property="og:locale" content="${L.og}">${SITE_URL ? `<meta property="og:url" content="${SITE_URL}/${PATH[lang]}/">` : ""}${SITE_URL ? `<meta property="og:image" content="${SITE_URL}/assets/img/chef-1170.jpg">` : ""}
 <link rel="icon" href="../assets/img/emblem-160.png" type="image/png">
 ${enhanced.chef ? `<link rel="preload" as="image" type="image/avif" media="(max-width: 959px)" imagesrcset="${enhanced.chef.variants.map((x) => `../assets/img/chef-${x.w}.avif ${x.w}w`).join(", ")}" imagesizes="100vw" fetchpriority="high"><link rel="preload" as="image" type="image/avif" media="(min-width: 960px)" href="../assets/video/hero-poster-848.avif" fetchpriority="high">` : ""}
 <link rel="preload" href="../assets/fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -266,7 +275,6 @@ ${enhanced.chef ? `<link rel="preload" as="image" type="image/avif" media="(max-
 <body data-lang="${lang}">
 ${sprite}
 <a class="skip" href="#main">${esc(u.skip)}</a>
-${PRODUCTION ? "" : `<aside class="ribbon" aria-label="Demo">${esc(u.demoRibbon)}</aside>`}
 <header class="site-header" id="top">
   <a class="brand" href="#top" aria-label="Scalia Comida Mexicana">${enhanced.wordmark ? `<picture><source type="image/webp" srcset="../assets/img/wordmark-320.webp 1x, ../assets/img/wordmark-640.webp 2x"><img src="../assets/img/wordmark-320.png" alt="Scalia Comida Mexicana" width="160" height="${Math.round(160 * enhanced.wordmark.variants[0].h / enhanced.wordmark.variants[0].w)}"></picture>` : "SCALIA"}</a>
   <nav class="nav" aria-label="${esc(u.navMain)}"><a href="#story">${esc(u.nav.story)}</a><a href="#menu">${esc(u.nav.menu)}</a><a href="#gallery">${esc(u.nav.gallery)}</a><a href="#visit">${esc(u.nav.visit)}</a></nav>
@@ -412,7 +420,7 @@ ${PRODUCTION ? "" : `<aside class="ribbon" aria-label="Demo">${esc(u.demoRibbon)
 <footer class="site-footer">
   ${enhanced.emblem ? `<img class="emblem" src="../assets/img/emblem-160.webp" width="80" height="80" alt="" loading="lazy">` : ""}
   <p class="disclaimer">${esc(u.footerDisclaimer)}</p>
-  <p class="small"><a href="${FACTS.official}" rel="noopener" target="_blank">${esc(u.officialSite)}: scaliacomidamexicana.it</a> · P.IVA ${FACTS.vat}</p>
+  <p class="small">${SELF_IS_OFFICIAL ? "" : `<a href="${FACTS.official}" rel="noopener" target="_blank">scaliacomidamexicana.it</a> · `}P.IVA ${FACTS.vat}</p>
   <ul class="langs-foot" role="list">${LANGS.map((l) => `<li><a href="../${PATH[l]}/" hreflang="${l}" lang="${l}" dir="${DIR[l]}" data-lang="${l}">${esc(LANG_META[l].name)}</a></li>`).join("")}</ul>
 </footer>
 
@@ -527,7 +535,7 @@ writeFileSync(join(DIST, "index.html"), rootPage());
 writeFileSync(join(DIST, "robots.txt"), PRODUCTION ? `User-agent: *\nAllow: /\n${SITE_URL ? `Sitemap: ${SITE_URL}/sitemap.xml\n` : ""}` : "User-agent: *\nDisallow: /\n");
 // ------------------------------------------------------------------ Netlify (static hosting) config
 // _headers/_redirects live in the publish folder so they apply to every deploy type
-// (CLI, API/zip, drag-and-drop and Git-based). The public demo stays NOINDEX on purpose.
+// (CLI, API/zip, drag-and-drop and Git-based). Preview builds stay NOINDEX until a production build is made.
 writeFileSync(join(DIST, "_headers"), `/*
   X-Robots-Tag: ${PRODUCTION ? "all" : "noindex, nofollow, noarchive"}
   X-Content-Type-Options: nosniff
@@ -571,7 +579,7 @@ if (existsSync(CMP)) {
 .ba{position:relative;margin:2.5rem 0 .5rem;border-radius:10px;overflow:hidden;user-select:none;touch-action:pan-y}.ba img{display:block;width:100%;height:auto}.ba .after{position:absolute;inset:0;clip-path:inset(0 0 0 var(--x,50%))}
 .ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}.ba .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;background:#d8a443;pointer-events:none}.ba .bar::after{content:"⇆";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#d8a443;color:#16110e;border-radius:50%;width:38px;height:38px;display:grid;place-items:center;font-weight:700}
 .lbl{display:flex;justify-content:space-between;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:#d8a443}figure{margin:0}figcaption{font-size:.85rem;color:#c7b6a4}.v img{width:100%;border-radius:8px;margin:1rem 0 .25rem}`)}</style></head><body><main>
-<p style="color:#d8a443;letter-spacing:.2em;font-size:.75rem;text-transform:uppercase">Concept demo non ufficiale · anteprima privata</p>
+<p style="color:#d8a443;letter-spacing:.2em;font-size:.75rem;text-transform:uppercase">Pagina interna di revisione · non pubblicata</p>
 <h1>Foto e video: prima / dopo</h1>
 <p>Fotografie e video autentici del sito ufficiale, migliorati solo con regolazioni globali (riduzione del rumore e degli artefatti JPEG, bilanciamento del bianco, esposizione, contrasto locale, colore, nitidezza). Nessun elemento è stato aggiunto, rimosso o generato con l'IA; nessuna immagine è stata ingrandita oltre la risoluzione originale. Trascina il cursore per confrontare.</p>
 ${pairs.map((m) => `<figure><div class="ba" style="--x:50%"><img src="img/${m.id}-before.jpg" alt="Originale: ${esc(m.alt.it)}"><img class="after" src="img/${m.id}-after.jpg" alt="Migliorata: ${esc(m.alt.it)}"><span class="bar"></span><input type="range" min="0" max="100" value="50" aria-label="Confronto prima/dopo: ${esc(m.id)}"></div><div class="lbl"><span>Originale</span><span>Migliorata</span></div><figcaption>${esc(m.alt.it)} — <a style="color:#c7b6a4" href="${m.source}">fonte</a>${m.cropNote ? " · ritaglio: " + esc(m.cropNote) : ""}</figcaption></figure>`).join("")}

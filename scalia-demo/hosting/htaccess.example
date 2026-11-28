@@ -1,0 +1,34 @@
+# TEMPLATE for Apache (not tested in the development environment).
+# Copy to the web root next to index.html and rename to ".htaccess". Needs mod_headers and mod_rewrite.
+Options -Indexes
+DirectoryIndex index.html
+DirectorySlash On                       # /ro -> /ro/ (301)
+ErrorDocument 404 /404.html
+
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+RewriteRule ^menu/?$ /#menu [NE,R=302,L]
+RewriteRule ^([a-z-]+)/menu/?$ /$1/#menu [NE,R=302,L]
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Strict-Transport-Security "max-age=31536000"
+  Header always set Content-Security-Policy "default-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests"
+  # PREVIEW builds only (node tools/build.mjs). DELETE this line for the --production build:
+  Header always set X-Robots-Tag "noindex, nofollow, noarchive"
+  <FilesMatch "\.html$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+</IfModule>
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/avif "access plus 7 days"
+  ExpiresByType image/webp "access plus 7 days"
+  ExpiresByType image/jpeg "access plus 7 days"
+  ExpiresByType video/mp4 "access plus 7 days"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>

@@ -1,13 +1,12 @@
-# Scalia Comida Mexicana: premium multilingual website concept
+# Scalia Comida Mexicana: multilingual restaurant website (25 languages)
 
-> **Unofficial, independent design demo** for *Scalia Comida Mexicana*, Via Umberto I 264, Catania.
-> Not the restaurant's official website (that is <https://scaliacomidamexicana.it/>). Promotional demo shared with the owner and reviewers (owner permission for the official site's public materials; see docs/02).
+> Website for *Scalia Comida Mexicana*, Via Umberto I 264, Catania. Static, no runtime services. This repository holds **source code and data only**; the restaurant's media are not published here (see below). Asset provenance, licences and credits: `docs/15`. Owner handover: `docs/13`–`docs/16`.
 
 **What it is:** a fast, static, **25-language** single-page experience (IT canonical · EN · DE · FR · ES · RO · PL · PT · NL · EL · SQ · JA · 简体 · 繁體 · KO · AR (RTL) · TR · UK · RU · CS · HU · SV · DA · NB · HR) with a searchable language selector and browser-language detection. It is built around the restaurant's **authentic** photography and video, and its centrepiece is an interactive digital menu transcribed from the official March 2026 menu.
 
 ## ⚠️ Media are not in this repository
 
-The owner has confirmed permission to reuse the official website's public materials **for this promotional demo website** (see docs/02 for the coverage checklist). This repository is **public**, though, and that permission does not extend to redistributing source files through GitHub. Photos, video, logo, menu PDFs and screenshots are therefore excluded by `.gitignore`. To rebuild everything locally from the official public sources:
+Photos, video, logo and menu PDFs belong to the restaurant or to third parties (see `docs/15`; rights for some items are still to be confirmed). This repository is **public**, so they are excluded by `.gitignore`; they travel in the private owner package and on the hosted site. To rebuild everything locally from the official public sources:
 
 ```bash
 npm install                # dev only: axe-core for validation
@@ -43,7 +42,7 @@ docs/   01 asset inventory · 02 provenance & rights · 03 menu dataset · 04 tr
 - **Italian March 2026 menu = price source of truth.** The English PDF on the official site is an older edition: 46 of 51 comparable prices have since risen.
 - **Mexican names kept** (al pastor, campechano, sincronizada, alambre, nopal…). Descriptions are translated through one reviewed glossary, and the Italian dish name is shown under translated names so guests can order.
 - **Nothing invented:** no booking, ordering or payment flows; no per-dish allergens or dietary claims; missing prices are shown as missing.
-- **Privacy & speed:** no cookies, no analytics, no third-party requests at load time, `noindex` while in demo mode.
+- **Privacy & speed:** no cookies, no analytics, no third-party requests at load time, `noindex` on preview builds until the permanent domain is chosen.
 
 ## Languages (25)
 
@@ -56,6 +55,6 @@ docs/   01 asset inventory · 02 provenance & rights · 03 menu dataset · 04 tr
 
 ## Deployment (Netlify)
 
-The validated `dist/` is deployed as-is via the Netlify API: `tools/deploy_netlify.mjs` (dry run by default; it publishes only with `--confirm-publish` and refuses if any check fails or the demo ribbon/noindex is missing). `dist/_headers` sets CSP/HSTS/noindex and `dist/_redirects` handles routing. Only allowlisted customer-facing files are uploaded (manifest: `docs/08-public-deploy-manifest.txt`); internal review material (`review-private/`, before/after, `data/menu.json`) never reaches the public site. Android-only guide: `docs/08-deployment-netlify.md`. Live verification: `BASE_URL=https://… node tools/validate.mjs`.
+The validated `dist/` is deployed as-is via the Netlify API: `tools/deploy_netlify.mjs` (dry run by default; it publishes only with `--confirm-publish` and refuses if any check fails, if demo-only wording is found, or if an indexable production build is given without `--allow-indexable`). `dist/_headers` sets CSP/HSTS/noindex and `dist/_redirects` handles routing. Only allowlisted customer-facing files are uploaded (manifest: `docs/08-public-deploy-manifest.txt`); internal review material (`review-private/`, before/after, `data/menu.json`) never reaches the public site. Android-only guide: `docs/08-deployment-netlify.md`. Live verification: `BASE_URL=https://… node tools/validate.mjs`.
 
-Official-site build (removes demo ribbon and `noindex`, adds canonical/hreflang/sitemap): `SITE_URL=https://… node tools/build.mjs --production`.
+Preview build (default, `node tools/build.mjs`): complete site, `noindex`, relative URLs only, so it is portable to any host. Production build for the permanent domain: `SITE_URL=https://www.example.it node tools/build.mjs --production` (indexable, canonical, 26 absolute hreflang per page, `sitemap.xml`, robots Allow; refuses to run without `SITE_URL`). Hosting templates for Apache/nginx/Vercel: `hosting/`. Guides: `docs/13` (deployment, own domain), `docs/14` (editing prices, dishes, translations).

@@ -1,0 +1,37 @@
+# TEMPLATE (not tested in the development environment): adapt server_name, certificate paths and root.
+# The same behaviour is defined for Netlify/Cloudflare Pages in dist/_headers and dist/_redirects.
+server {
+    listen 443 ssl http2;
+    server_name www.example.it;
+    ssl_certificate     /etc/letsencrypt/live/www.example.it/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/www.example.it/privkey.pem;
+
+    root /var/www/scalia/dist;
+    index index.html;
+    include /etc/nginx/snippets/scalia-headers.conf;   # = hosting/nginx-scalia-headers.conf
+
+    # bare language path -> trailing slash (25 languages)
+    location ~ ^/(it|en|de|fr|es|ro|pl|pt|nl|el|sq|ja|zh-hans|zh-hant|ko|ar|tr|uk|ru|cs|hu|sv|da|nb|hr)$ { return 301 /$1/; }
+    location = /menu { return 302 /#menu; }
+    location ~ ^/([a-z-]+)/menu$ { return 302 /$1/#menu; }
+
+    location / { try_files $uri $uri/index.html =404; }
+    error_page 404 /404.html;
+
+    location /assets/ {
+        include /etc/nginx/snippets/scalia-headers.conf;
+        add_header Cache-Control "public, max-age=604800, stale-while-revalidate=86400" always;
+        try_files $uri =404;
+    }
+    location /assets/fonts/ {
+        include /etc/nginx/snippets/scalia-headers.conf;
+        add_header Cache-Control "public, max-age=31536000, immutable" always;
+        add_header Access-Control-Allow-Origin "*" always;
+        try_files $uri =404;
+    }
+    location ~* \.html$ {
+        include /etc/nginx/snippets/scalia-headers.conf;
+        add_header Cache-Control "public, max-age=0, must-revalidate" always;
+    }
+}
+server { listen 80; server_name www.example.it; return 301 https://$host$request_uri; }

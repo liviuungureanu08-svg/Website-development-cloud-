@@ -6,7 +6,7 @@
 - **Configurație:** `dist/_headers` (CSP, HSTS, `X-Robots-Tag: noindex`, cache), `dist/_redirects` (`/de` → `/de/`, `/menu` → `/#menu`) și `dist/404.html`. Fișierele sunt în folderul publicat, deci Netlify le aplică la orice tip de deploy.
 - **HTTPS:** automat. Subdomeniul `*.netlify.app` are certificat TLS, iar Netlify redirecționează `http://` → `https://`. HSTS e setat în `_headers`.
 - **Rutare:** `/` alege limba (browser sau preferința salvată); fiecare din cele 25 de limbi are adresă directă (`/it/`, `/en/`, … `/zh-hans/`, `/zh-hant/`, `/ar/`, … `/hr/`); `/?lang=fr` forțează franceza. Materialele interne (pagina înainte/după, comparațiile, setul de date cu coada de revizuire) **nu** sunt publicate.
-- **Siguranță:** scriptul `tools/deploy_netlify.mjs` **refuză** să publice dacă lipsește bannerul demo sau `noindex`, dacă vreun test pică, dacă rezultatele testelor sunt mai vechi decât build-ul, sau dacă lipsește flag-ul explicit `--confirm-publish`.
+- **Siguranță:** scriptul `tools/deploy_netlify.mjs` **refuză** să publice dacă găsește în build mențiuni demonstrative (banner, „unofficial” etc.), dacă lipsește `noindex` (un build de producție indexabil cere `--allow-indexable`), dacă vreun test pică, dacă rezultatele testelor sunt mai vechi decât build-ul, sau dacă lipsește flag-ul explicit `--confirm-publish`.
 
 De ce nu prin GitHub: repository-ul este public, iar media nu sunt commise (vezi `02`). În plus, pipeline-ul de imagini și video are nevoie de OpenCV și ffmpeg, care nu există în build-ul Netlify. Deploy-ul direct din build-ul validat e mai sigur și nu cere un PC.
 

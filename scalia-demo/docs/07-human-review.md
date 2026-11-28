@@ -1,6 +1,6 @@
 # Instrucțiuni pentru evaluarea umană
 
-## Cum deschideți demo-ul
+## Cum deschideți site-ul local
 
 **Varianta A, pachetul ZIP (recomandat):**
 ```bash
@@ -53,4 +53,4 @@ Pe telefon, în aceeași rețea Wi-Fi: rulați pe laptop `HOST=0.0.0.0 node tool
 - Butonul „Prenota” trimite la telefon sau WhatsApp: site-ul oficial nu are sistem de rezervări, așa că nu am inventat unul.
 - Recenziile Google nu mai sunt citate (drepturi ale autorilor terți); în locul lor este un link către pagina oficială de recenzii.
 - După publicare, URL-ul public (`https://<nume>.netlify.app/`) înlocuiește pașii de instalare locală de mai sus: deschideți-l direct pe telefon și pe desktop.
-- Demo-ul conține intenționat `noindex` și bannerul „concept demo non ufficiale”.
+- Versiunea de previzualizare conține intenționat `noindex` (nu apare în Google) până când se alege domeniul definitiv (`docs/13`). Nu mai există banner sau mențiuni „demo/neoficial”.

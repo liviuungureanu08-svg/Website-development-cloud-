@@ -39,10 +39,6 @@
   "it": "Lingua",
   "en": "Language"
  },
- "ui.demoRibbon": {
-  "it": "Concept demo indipendente · non è il sito ufficiale",
-  "en": "Independent concept demo · not the official website"
- },
  "ui.heroEyebrow": {
   "it": "Scalia Comida Mexicana · Catania",
   "en": "Scalia Comida Mexicana · Catania"
@@ -324,16 +320,16 @@
   "en": "Press & recognition"
  },
  "ui.pressNote": {
-  "it": "Come pubblicati sul sito ufficiale. Alcuni articoli sono speciali redazionali promozionali.",
-  "en": "As published on the official website. Some articles are sponsored editorial features."
+  "it": "Articoli come pubblicati dalle testate indicate. Alcuni sono speciali redazionali promozionali.",
+  "en": "Articles as published by the outlets listed. Some are sponsored editorial features."
  },
  "ui.reviewsTitle": {
   "it": "Recensioni",
   "en": "Reviews"
  },
  "ui.reviewsNote": {
-  "it": "Le recensioni degli ospiti sono pubblicate sul sito ufficiale.",
-  "en": "Guest reviews are published on the official website."
+  "it": "Le recensioni degli ospiti sono consultabili online.",
+  "en": "Guest reviews can be read online."
  },
  "ui.visitKicker": {
   "it": "Vieni a trovarci",
@@ -388,12 +384,8 @@
   "en": "Follow"
  },
  "ui.footerDisclaimer": {
-  "it": "Concept demo indipendente e non ufficiale, a scopo dimostrativo. Non è il sito ufficiale di Scalia Comida Mexicana: per informazioni aggiornate consultate scaliacomidamexicana.it. Foto, video, logo e menù © Scalia Comida Mexicana, utilizzati con il permesso del titolare. Riprese video originali: Depth of Focus.",
-  "en": "Independent, unofficial concept demo for demonstration purposes. This is not the official Scalia Comida Mexicana website; for up-to-date information see scaliacomidamexicana.it. Photos, video, logo and menu © Scalia Comida Mexicana, used with the owner's permission. Original video footage: Depth of Focus."
- },
- "ui.officialSite": {
-  "it": "Sito ufficiale",
-  "en": "Official website"
+  "it": "Foto, video, logo e menù © Scalia Comida Mexicana. Riprese video originali: Depth of Focus.",
+  "en": "Photos, video, logo and menu © Scalia Comida Mexicana. Original video footage: Depth of Focus."
  },
  "ui.today": {
   "it": "Oggi",

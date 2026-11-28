@@ -68,7 +68,10 @@ function preflight() {
     if (!existsSync(join(DIST, f))) throw new Error(`dist/ incomplete: missing ${f} — run npm run build (with media) first`);
   }
   const html = readFileSync(join(DIST, "it/index.html"), "utf8");
-  if (!/noindex/.test(html) || !/class="ribbon"/.test(html)) throw new Error("refusing: the public demo must keep the 'unofficial demo' ribbon + noindex");
+  if (/class="ribbon"|concept demo|unofficial|non ufficiale/i.test(html)) throw new Error("refusing: demonstration-only messaging is still present in the build");
+  // The temporary Netlify address must stay unindexed. An indexable PRODUCTION build is only allowed with an explicit flag
+  // (use it only when the owner's permanent domain is the site being published).
+  if (!/noindex/.test(html) && !flag("--allow-indexable")) throw new Error("refusing: this is an indexable production build; publish it only on the owner's permanent domain (--allow-indexable) or rebuild a preview (node tools/build.mjs)");
   const results = JSON.parse(readFileSync(join(ROOT, "docs", "06-validation-results.json"), "utf8"));
   const failed = results.checks.filter((c) => !c.ok);
   if (failed.length) throw new Error(`refusing: ${failed.length} validation checks failing — run npm run validate`);

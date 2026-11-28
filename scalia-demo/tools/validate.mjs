@@ -3,7 +3,9 @@
 // accessibility (axe-core), performance (LCP/CLS/bytes under throttling).
 // Writes docs/06-validation-results.json + media/screenshots/*.png (private: contain restaurant media)
 import { createRequire } from "node:module";
-import { writeFileSync, mkdirSync, readFileSync } from "node:fs";
+import { writeFileSync, mkdirSync, readFileSync, readdirSync, mkdtempSync, existsSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+import { tmpdir } from "node:os";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { start } from "./serve.mjs";
@@ -192,7 +194,7 @@ for (const [name, opts] of VIEWS) {
   const r = await http.get(`${BASE}/it/`);
   const h = r.headers();
   check("security headers present (CSP, nosniff, referrer, HSTS)", !!h["content-security-policy"] && h["x-content-type-options"] === "nosniff" && !!h["referrer-policy"] && !!h["strict-transport-security"]);
-  check("public demo stays out of search engines (X-Robots-Tag noindex + meta)", /noindex/.test(h["x-robots-tag"] || "") && /noindex/.test(await r.text()));
+  check("preview build stays out of search engines (X-Robots-Tag noindex + meta) until the permanent domain is chosen", /noindex/.test(h["x-robots-tag"] || "") && /noindex/.test(await r.text()));
   const rd = await http.get(`${BASE}/de`, { maxRedirects: 0 });
   check("/de redirects to /de/", [301, 308].includes(rd.status()) && /\/de\/$/.test(rd.headers()["location"] || ""), `${rd.status()} → ${rd.headers()["location"]}`);
   const nf = await http.get(`${BASE}/does-not-exist`);
@@ -222,9 +224,62 @@ for (const [name, opts] of VIEWS) {
     reviewsQuotes: document.querySelectorAll(".reviews blockquote").length,
     credit: /Depth of Focus/.test(document.body.textContent),
     ribbon: !!document.querySelector(".ribbon"),
+    footer: document.querySelector(".site-footer .disclaimer")?.textContent || "",
   }));
   check("menu uncertainties preserved (2 missing prices, alcohol warning, 14 allergens, 12 frozen markers, price disclaimer)", keep.missing === 2 && keep.alcohol === 1 && keep.allergens === 14 && keep.frozen === 12 && keep.disclaimer, JSON.stringify(keep));
-  check("no third-party review quotes; video credit + demo ribbon present", keep.reviewsQuotes === 0 && keep.credit && keep.ribbon);
+  check("no third-party review quotes; video credit (Depth of Focus) present; no demo ribbon", keep.reviewsQuotes === 0 && keep.credit && !keep.ribbon);
+
+  // ---- production readiness: no demonstration-only messaging anywhere, in any of the 25 languages
+  const DEMO = /\b(demo|demos|concept(?:ual|o)?|konzept\w*|unofficial|inoffiziell\w*|non ufficial\w*|non officiel\w*|no oficial\w*|prototyp\w*|dimostrativ\w*|demonstr\w*|prezentac\w+ koncep\w*)\b|デモ|コンセプト|非公式|演示|概念|非官方|데모|비공식|تجريبي|غير رسمي|демо|неофіц|неофиц|δοκιμαστ|ανεπίσημ|nem hivatalos|neoficial\w*|inofficiell\w*|uofficiel\w*|uoffisiell\w*|neslužben\w*|nezvanič\w*|jozyrtar\w*|resmi olmayan|gayri ?resmi/i;
+  const pagesToScan = [...LANGUAGES.map((L) => `/${L.path}/`), "/", "/404.html"];
+  const demoHits = [];
+  for (const path of pagesToScan) {
+    const body = await (await http.get(`${BASE}${path}`)).text();
+    const visible = body.replace(/<(script|style|svg)[\s\S]*?<\/\1>/gi, " ").replace(/<[^>]+>/g, " ") + " " + [...body.matchAll(/<(?:title|meta)[^>]*?(?:content="([^"]*)"|>([^<]*))/gi)].map((m) => m[1] || m[2] || "").join(" ");
+    const m = visible.match(DEMO);
+    if (m || /class="ribbon"|aria-label="Demo"/.test(body)) demoHits.push(`${path}:${m ? m[0] : "ribbon"}`);
+    if (REMOTE ? false : /netlify\.app|scalia-concept-demo/.test(body)) demoHits.push(`${path}: hardcoded Netlify domain`);
+  }
+  check("no demonstration-only messaging (ribbon, 'unofficial', 'concept', 'demo') in 25 languages, root page and 404, incl. meta/Open Graph", demoHits.length === 0, demoHits.join(" ").slice(0, 300));
+  const footers = [];
+  for (const L of LANGUAGES) { const b = await (await http.get(`${BASE}/${L.path}/`)).text(); if (!/Depth of Focus/.test(b) || !/class="disclaimer"/.test(b)) footers.push(L.code); }
+  check("third-party video credit (Depth of Focus) kept in all 25 footers", footers.length === 0, footers.join(" "));
+
+  if (!REMOTE) {
+    // portable configuration: no temporary Netlify domain baked into any shipped file (preview build)
+    const dist = join(ROOT, "dist");
+    const walk = (d) => readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(d, e.name)) : [join(d, e.name)]));
+    const textFiles = walk(dist).filter((f) => /\.(html|txt|xml|json)$|_headers$|_redirects$/.test(f));
+    const hard = textFiles.filter((f) => /netlify\.app|scalia-concept-demo/.test(readFileSync(f, "utf8")));
+    check("preview build: no hardcoded dependence on the temporary Netlify domain; relative URLs only", hard.length === 0, hard.map((f) => f.replace(dist, "")).join(" "));
+    check("preview build: robots.txt disallows, no sitemap/canonical (no domain chosen yet)", /Disallow: \//.test(readFileSync(join(dist, "robots.txt"), "utf8")) && !existsSync(join(dist, "sitemap.xml")) && !/rel="canonical"/.test(readFileSync(join(dist, "it", "index.html"), "utf8")));
+    // production build for a permanent domain (written to a temp folder, never touches dist/)
+    const out = mkdtempSync(join(tmpdir(), "scalia-prod-"));
+    let prodErr = "";
+    try { execFileSync("node", [join(ROOT, "tools", "build.mjs"), "--production"], { env: { ...process.env, SITE_URL: "https://www.example.it", DIST_DIR: out }, stdio: "pipe" }); } catch (e) { prodErr = String(e.stderr || e.message).slice(0, 200); }
+    const bad = [];
+    if (!prodErr) {
+      for (const L of LANGUAGES) {
+        const h = readFileSync(join(out, L.path, "index.html"), "utf8");
+        const alts = [...h.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)];
+        if (!h.includes(`<link rel="canonical" href="https://www.example.it/${L.path}/">`)) bad.push(`${L.code}: canonical`);
+        if (alts.length !== 26 || alts.some((a) => !a[2].startsWith("https://www.example.it/"))) bad.push(`${L.code}: hreflang ${alts.length}`);
+        if (/noindex/.test(h)) bad.push(`${L.code}: noindex present`);
+        if (!h.includes(`property="og:url" content="https://www.example.it/${L.path}/"`)) bad.push(`${L.code}: og:url`);
+        if (/class="ribbon"|netlify\.app/.test(h)) bad.push(`${L.code}: ribbon/netlify`);
+      }
+      const sm = readFileSync(join(out, "sitemap.xml"), "utf8");
+      if ((sm.match(/<loc>/g) || []).length !== 25) bad.push("sitemap: expected 25 <loc>");
+      const rb = readFileSync(join(out, "robots.txt"), "utf8");
+      if (!/Allow: \//.test(rb) || !rb.includes("Sitemap: https://www.example.it/sitemap.xml")) bad.push("robots.txt");
+      if (/noindex/.test(readFileSync(join(out, "_headers"), "utf8"))) bad.push("_headers noindex");
+      if (!/hero-848/.test(readdirSync(join(out, "assets", "video")).join(" "))) bad.push("video missing");
+    }
+    check("production build (SITE_URL + --production): canonical, 26 absolute hreflang per page, og:url, sitemap with 25 URLs, robots Allow, no noindex, media present", !prodErr && bad.length === 0, prodErr || bad.join(" ").slice(0, 300));
+    let failedAsExpected = false;
+    try { execFileSync("node", [join(ROOT, "tools", "build.mjs"), "--production"], { env: { ...process.env, SITE_URL: "", DIST_DIR: mkdtempSync(join(tmpdir(), "scalia-x-")) }, stdio: "pipe" }); } catch { failedAsExpected = true; }
+    check("production build refuses to run without SITE_URL", failedAsExpected);
+  }
   await ctx.close();
 }
 
