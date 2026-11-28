@@ -6,7 +6,7 @@ import { readFileSync, writeFileSync, mkdirSync, cpSync, existsSync, rmSync, rea
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { G, CATEGORIES, ITEMS, NOTES, ALLERGENS } from "../data/menu.source.mjs";
-import { LANGS, LANG_META, UI, PATH, DIR, numLocale, HOURS_DISPLAY, PACKS, mergeMedia } from "./i18n_merge.mjs";
+import { LANGS, LANG_META, UI, PATH, DIR, FROM_AFTER, numLocale, HOURS_DISPLAY, PACKS, mergeMedia } from "./i18n_merge.mjs";
 import { FACTS, PRESS, AWARDS } from "../data/i18n.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -159,6 +159,7 @@ function itemHTML(it, lang, u) {
   let price;
   if (it.pv) price = it.pv.map(([k, p]) => `<span class="pv">${k ? `<span class="pv-l">${esc(tr(k, lang))}</span>` : ""}<span class="pv-p">${fmtPrice(p, lang)}</span></span>`).join("");
   else if (it.priceMissing) price = `<span class="price price--na" title="${esc(NOTES.priceMissing[lang])}">—</span>`;
+  else if (it.from && lang in FROM_AFTER) price = `<span class="price">${fmtPrice(it.p, lang)}<small>${FROM_AFTER[lang]}${esc(u.priceFrom)}</small></span>`;
   else price = `<span class="price">${it.from ? `<small>${esc(u.priceFrom)} </small>` : ""}${fmtPrice(it.p, lang)}</span>`;
   const catDef = CATEGORIES.find((c) => c.id === it.cat);
   const search = norm([name, itName, desc, it.src, (tags || []).join(" "), catDef.name[lang], catDef.name.it].join(" "));
@@ -212,7 +213,7 @@ ${c.note || c.addons ? `<div class="cat-note">${c.note ? `<p>${esc(c.note[lang])
   <p class="menu-disclaimer">${icon("info")}${esc(u.menuDisclaimer)}</p>
   ${lang !== "it" ? `<p class="menu-disclaimer translation-notice">${icon("globe")}${esc(u.translationNotice)}</p>` : ""}
   <p>${esc(NOTES.frozen[lang])} · ${esc(NOTES.cover[lang])}</p>
-  <details class="allergens"><summary>${icon("info")}${esc(u.allergensTitle)}</summary><p>${esc(NOTES.allergensIntro[lang])}</p><ol>${ALLERGENS.map((a) => `<li>${esc(a[lang])}${lang !== "it" ? ` <span class="it-name" lang="it">(${esc(a.it)})</span>` : ""}</li>`).join("")}</ol></details>
+  <details class="allergens" id="allergens"><summary>${icon("info")}${esc(u.allergensTitle)}</summary><p>${esc(NOTES.allergensIntro[lang])}</p><ol>${ALLERGENS.map((a) => `<li>${esc(a[lang])}${lang !== "it" ? ` <span class="it-name" lang="it">(${esc(a.it)})</span>` : ""}</li>`).join("")}</ol></details>
   <div class="pdfs"><p class="pdfs-t">${esc(u.pdfTitle)}</p>
     <a href="${FACTS.pdfIt[0]}" rel="noopener" target="_blank">${icon("pdf")}${esc(u.pdfIt)} · 1/2</a>
     <a href="${FACTS.pdfIt[1]}" rel="noopener" target="_blank">${icon("pdf")}${esc(u.pdfIt)} · 2/2</a>
@@ -341,6 +342,7 @@ ${PRODUCTION ? "" : `<aside class="ribbon" aria-label="Demo">${esc(u.demoRibbon)
     <p class="kicker">${esc(u.menuKicker)}</p>
     <h2 id="menu-title" class="h2">${esc(u.menuTitle)}</h2>
     <p class="body">${esc(u.menuLead)}</p>
+    <p class="allergen-alert" role="note">${icon("info")}<span>${esc(NOTES.allergensIntro[lang])} <a href="#allergens" data-open-allergens>${esc(u.allergensTitle)}</a></span></p>
   </div>
   ${menuHTML(lang, u)}
 </section>
@@ -496,7 +498,7 @@ function translationReport(ds) {
   let md = `# Raport acoperire traduceri și incertitudini\n\nGenerat automat de \`tools/build.mjs\` la ${new Date().toISOString().slice(0, 10)}.\n\n`;
   md += `## Acoperire\n\n| Limbă | Șiruri UI | Lipsă UI | Termeni glosar | Preparate | Categorii | Note meniu | Alergeni |\n|---|---|---|---|---|---|---|---|\n`;
   for (const l of LANGS) md += `| ${LANG_META[l].name} (${l}) | ${per[l].ui} | ${per[l].missingUI.length} | ${gloss.filter(([, v]) => v[l]).length}/${gloss.length} | ${ds.items.filter((i) => i.name[l]).length}/${ds.items.length} | ${CATEGORIES.filter((c) => c.name[l]).length}/${CATEGORIES.length} | ${Object.values(NOTES).filter((n) => n[l]).length}/${Object.keys(NOTES).length} | ${ALLERGENS.filter((a) => a[l]).length}/14 |\n`;
-  md += `\nTermeni de glosar incompleți: ${glossMissing.length ? glossMissing.join(", ") : "**niciunul** — acoperire 100 % în toate cele ${LANGS.length} limbi (verificat automat; nu înseamnă revizie profesională)."}\n\n`;
+  md += `\nTermeni de glosar incompleți: ${glossMissing.length ? glossMissing.join(", ") : `**niciunul** — acoperire 100 % în toate cele ${LANGS.length} de limbi (verificat automat; nu înseamnă revizie profesională).`}\n\n`;
   md += `## Termeni mexicani păstrați intenționat netraduși\n\n${[...new Set(keepNames)].map((k) => `\`${k}\``).join(", ")}, plus în descrieri: *al pastor, campechano, sincronizada, alambre, fajitas, chorizo, nopal, pico de gallo, guacamole, queso fundido, jalapeño, habanero, chipotle, chimichurri, chamoy, mezcal, tequila*. Proverbele spaniole de pe meniu (mezcal/tequila) sunt păstrate în spaniolă.\n\n`;
   md += `## Termeni marcați pentru verificare umană (${reviewTerms.length})\n\n| Cheie glosar | IT (sursă) | Notă |\n|---|---|---|\n`;
   for (const [k, v] of reviewTerms) md += `| \`${k}\` | ${v.it} | ${v.review.replace(/\|/g, "/")} |\n`;

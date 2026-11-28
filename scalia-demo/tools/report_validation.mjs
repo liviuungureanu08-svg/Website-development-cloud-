@@ -38,7 +38,7 @@ ${r.checks.map((c) => `| ${clean(c.name)} | ${c.ok ? "✅" : "❌"} | ${clean(c.
 |---|---|---|
 ${a11y}
 
-Implementat: skip link, landmark-uri, ierarhie de titluri, \`lang\` pe pagină și pe citatele în altă limbă, tab-uri ARIA cu săgeți, focus vizibil, lightbox în \`<dialog>\` (Escape și focus restituit), buton de pauză pentru video, \`prefers-reduced-motion\`, dark mode, ținte tactile ≥ 44 px, text alternativ descriptiv în 5 limbi. Bara de acțiuni de pe mobil devine \`inert\` cât timp e ascunsă.
+Implementat: skip link, landmark-uri, ierarhie de titluri, \`lang\` pe pagină și pe citatele în altă limbă, tab-uri ARIA cu săgeți, focus vizibil, lightbox în \`<dialog>\` (Escape și focus restituit), buton de pauză pentru video, \`prefers-reduced-motion\`, dark mode, ținte tactile ≥ 44 px, text alternativ descriptiv în ${LIVE ? "5" : "25 de"} limbi. Bara de acțiuni de pe mobil devine \`inert\` cât timp e ascunsă.
 
 ## Performanță (laborator, Chromium, throttling CDP)
 
@@ -56,7 +56,7 @@ ${LIVE ? "" : "- Serverul local de test aplică aceleași fișiere `_headers` ș
 
 - Doar **Chromium** (Safari/iOS și Firefox nu sunt disponibile în mediu). Codul folosește API-uri standard, cu fallback: \`<dialog>\`, \`color-mix()\` (Safari ≥ 16.2), AV1 cu fallback VP9 și H.264. Recomandare: o verificare manuală pe un iPhone real.
 - Sunt măsurători de laborator, nu date de teren (CrUX).
-- Capturi de ecran: \`media/${LIVE ? "screenshots-live" : "screenshots"}/\` (desktop 1440 @2×, iPad gen 7, iPhone 13, Pixel 7; hero în toate cele 5 limbi).
+- Capturi de ecran: \`media/${LIVE ? "screenshots-live" : "screenshots"}/\` (desktop 1440 @2×, iPad gen 7, iPhone 13, Pixel 7; ${LIVE ? "hero în toate cele 5 limbi" : "hero în toate cele 25 de limbi, meniu în 8 scripturi, capturi `fix-*` pentru corecturile din 28.11"}).
 `;
 writeFileSync(join(ROOT, "docs", LIVE ? "09-live-verification.md" : "06-validation.md"), md);
 console.log(`${LIVE ? "09" : "06"} report: ${ok}/${r.checks.length}`);

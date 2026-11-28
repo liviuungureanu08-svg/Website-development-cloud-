@@ -145,6 +145,14 @@
     reveals.forEach(function (el) { ro.observe(el); });
   } else reveals.forEach(function (el) { el.classList.add("in"); });
 
+  /* ---------- allergen notice: the link at the top of the menu opens the full list */
+  var allg = $("#allergens");
+  if (allg) {
+    var openAllg = function () { allg.open = true; };
+    $$("[data-open-allergens]").forEach(function (a) { a.addEventListener("click", openAllg); });
+    if (location.hash === "#allergens") openAllg();
+  }
+
   /* ---------- menu: tabs, scrollspy, search, filters */
   var menu = $("#menu");
   if (menu) {

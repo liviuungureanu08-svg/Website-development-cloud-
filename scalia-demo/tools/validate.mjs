@@ -239,7 +239,9 @@ for (const [name, opts] of VIEWS) {
   for (const pg of [pm, ps, pd]) { pg.on("pageerror", (e) => errs.push(e.message)); pg.on("console", (m) => m.type() === "error" && errs.push(m.text())); pg.on("response", (r) => r.status() >= 400 && errs.push(`${r.status()} ${r.url()}`)); }
   await pm.goto(`${BASE}/it/`, { waitUntil: "networkidle" });
   const refPrices = await digitsOf(pm);
-  const bad = { prices: [], content: [], overflow: [], cta: [], raw: [] };
+  const bad = { prices: [], content: [], overflow: [], cta: [], raw: [], from: [], allergenAlert: [], ranges: [] };
+  // pre-release corrections: banned price-prefix words ("minimum / at least") and unsafe alcohol wording
+  const BANNED_FROM = /最低|최저|en az|legalább/;
   for (const L of LANGUAGES) {
     const errBefore = errs.length;
     await pm.goto(`${BASE}/${L.path}/`, { waitUntil: "networkidle" });
@@ -264,6 +266,24 @@ for (const [name, opts] of VIEWS) {
     if (noEuro) bad.prices.push(`${L.code}: ${noEuro} prices without €`);
     const isIt = L.code === "it";
     if (c.items !== 95 || c.allergens !== 14 || c.itNames !== (isIt ? 0 : 14) || c.frozen !== 12 || c.missing !== 2 || c.alcohol !== 1 || c.notice === isIt || c.langs !== 25) bad.content.push(`${L.code}:${JSON.stringify(c)}`);
+    const fx = await pm.evaluate(() => {
+      const smalls = [...document.querySelectorAll(".price small")];
+      const al = document.querySelector(".allergen-alert"), menu = document.querySelector("#menu");
+      const ar = al && al.getBoundingClientRect(), tools = document.querySelector("#menu-tools");
+      return {
+        from: smalls.map((s) => ({ word: s.textContent.trim(), after: s === s.parentElement.lastElementChild && s.previousSibling !== null, text: s.parentElement.textContent })),
+        alert: al ? { visible: ar.height > 0 && getComputedStyle(al).visibility !== "hidden" && !al.closest("details:not([open]), [hidden]"),
+          inMenu: menu.contains(al), aboveTools: al.compareDocumentPosition(tools) & Node.DOCUMENT_POSITION_FOLLOWING ? true : false,
+          len: al.textContent.trim().length, link: al.querySelector('a[href="#allergens"]') !== null } : null,
+        ranges: (document.body.innerText.match(/\d\s*[–—-]\s*\d/g) || []).length,
+        pinaAlcFree: /无酒精|無酒精/.test([...document.querySelectorAll(".item")].filter((i) => i.textContent.includes("Batida")).map((i) => i.querySelector(".item-name").textContent).join(" ")),
+      };
+    });
+    const wantAfter = L.fromAfter !== undefined;
+    if (fx.from.length !== 1 || fx.from.some((f) => f.after !== wantAfter || BANNED_FROM.test(f.word) || !f.word)) bad.from.push(`${L.code}:${JSON.stringify(fx.from)}`);
+    if (fx.pinaAlcFree) bad.from.push(`${L.code}: piña colada labelled alcohol-free`);
+    if (!fx.alert || !fx.alert.visible || !fx.alert.inMenu || !fx.alert.aboveTools || fx.alert.len < 60 || !fx.alert.link) bad.allergenAlert.push(`${L.code}:${JSON.stringify(fx.alert)}`);
+    if (L.dir === "rtl" && fx.ranges) bad.ranges.push(`${L.code}: ${fx.ranges} digit–digit ranges in visible text`);
     if (c.overflow > 0) bad.overflow.push(`${L.code}@390:${c.overflow}`);
     if (c.clipped.length) bad.overflow.push(`${L.code}@390 clipped ${c.clipped.join(",")}`);
     if (c.cta > c.vh) bad.cta.push(`${L.code}:${Math.round(c.cta)}/${c.vh}`);
@@ -277,6 +297,9 @@ for (const [name, opts] of VIEWS) {
   check("25 languages: identical prices to the Italian menu, all shown with the € symbol", bad.prices.length === 0, bad.prices.join(" ") || `${refPrices.length} prices × 25`);
   check("25 languages: 95 items, 14 allergens (+Italian names), 12 frozen, 2 missing prices, alcohol warning, translation notice, 25-language selector", bad.content.length === 0, bad.content.join(" ").slice(0, 300));
   check("25 languages: no horizontal overflow at 360, 390 and 1440 px", bad.overflow.length === 0, bad.overflow.join(" "));
+  check("25 languages: 'from €X' wording on the right side of the price (after it in ja/ko/zh/tr/hu), no 'minimum/at least' wording, no 'alcohol-free' claim on the Batida de Coco cocktail", bad.from.length === 0, bad.from.join(" ").slice(0, 300));
+  check("25 languages: allergen notice visible at the top of the menu (above the menu tools), with a link to the 14 allergen groups", bad.allergenAlert.length === 0, bad.allergenAlert.join(" ").slice(0, 300));
+  check("Arabic (RTL): no numeric range written with a dash in visible text (hours and sizes use من … إلى/حتى)", bad.ranges.length === 0, bad.ranges.join(" "));
   check("25 languages: menu CTA visible on the first mobile screen", bad.cta.length === 0, bad.cta.join(" "));
   check("25 languages: no console errors, failed requests or raw/untranslated keys", bad.raw.length === 0, bad.raw.join(" ").slice(0, 300));
   // writing systems: screenshots of menu + selector for several scripts
@@ -291,6 +314,26 @@ for (const [name, opts] of VIEWS) {
   const r = await pm.evaluate(() => ({ brand: document.querySelector(".brand").getBoundingClientRect().left, vw: innerWidth,
     icon: document.querySelector(".search .ic").getBoundingClientRect().left, input: document.querySelector("#menu-q").getBoundingClientRect(), dir: getComputedStyle(document.body).direction }));
   check("RTL (ar): document direction rtl, logo on the right, search icon on the right edge of the field", r.dir === "rtl" && r.brand > r.vw / 2 && r.icon > r.input.left + r.input.width / 2, JSON.stringify({ brand: Math.round(r.brand), icon: Math.round(r.icon) }));
+  // pre-release corrections: visual evidence (price prefix, Arabic ranges, allergen notice)
+  const shotEl = async (pg, sel, file) => { const el = await pg.$(sel); await el.scrollIntoViewIfNeeded(); await pg.waitForTimeout(350); await el.screenshot({ path: join(SHOTS, file) }); };
+  for (const path of ["ja", "ko", "zh-hans", "tr", "hu", "ar", "it"]) {
+    await pm.goto(`${BASE}/${path}/#m-vini`, { waitUntil: "networkidle" }); await pm.waitForTimeout(500);
+    await shotEl(pm, "#m-vini", `fix-price-from-${path}.png`);
+  }
+  await pm.goto(`${BASE}/ar/`, { waitUntil: "networkidle" }); await pm.waitForTimeout(500);
+  await shotEl(pm, "#m-tacos .cat-intro", "fix-ar-tacos-range.png");
+  await shotEl(pm, "table.hours", "fix-ar-hours.png");
+  for (const path of ["it", "de", "ar", "ja"]) {
+    await pm.goto(`${BASE}/${path}/#menu`, { waitUntil: "networkidle" }); await pm.waitForTimeout(700);
+    await pm.screenshot({ path: join(SHOTS, `fix-allergen-alert-mobile-${path}.png`) });
+  }
+  await pd.goto(`${BASE}/en/#menu`, { waitUntil: "networkidle" }); await pd.waitForTimeout(900);
+  await pd.screenshot({ path: join(SHOTS, "fix-allergen-alert-desktop-en.png") });
+  await pm.goto(`${BASE}/it/#menu`, { waitUntil: "networkidle" }); await pm.waitForTimeout(500);
+  await pm.click("[data-open-allergens]"); await pm.waitForTimeout(500);
+  const opened = await pm.evaluate(() => document.querySelector("#allergens").open && document.querySelectorAll("#allergens li").length === 14);
+  check("allergen notice link opens the 14-group allergen list", opened);
+  await pm.screenshot({ path: join(SHOTS, "fix-allergen-list-open-it.png") });
   for (const c of [ctxM, ctxS, ctxD]) await c.close();
 }
 

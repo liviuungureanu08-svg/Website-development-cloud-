@@ -1,8 +1,8 @@
 # Validare în browser și performanță (build local, configurație Netlify emulată)
 
-Rulat cu `node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-11-28 13:34 UTC. Rezultate brute: `06-validation-results.json`.
+Rulat cu `node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-11-28 15:23 UTC. Rezultate brute: `06-validation-results.json`.
 
-**Rezultat: 162/162 verificări trecute.**
+**Rezultat: 166/166 verificări trecute.**
 
 ## Verificări funcționale
 
@@ -135,9 +135,13 @@ Rulat cu `node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-1
 | 25 languages: identical prices to the Italian menu, all shown with the € symbol | ✅ | 97 prices × 25 |
 | 25 languages: 95 items, 14 allergens (+Italian names), 12 frozen, 2 missing prices, alcohol warning, translation notice, 25-language selector | ✅ |  |
 | 25 languages: no horizontal overflow at 360, 390 and 1440 px | ✅ |  |
+| 25 languages: 'from €X' wording on the right side of the price (after it in ja/ko/zh/tr/hu), no 'minimum/at least' wording, no 'alcohol-free' claim on the Batida de Coco cocktail | ✅ |  |
+| 25 languages: allergen notice visible at the top of the menu (above the menu tools), with a link to the 14 allergen groups | ✅ |  |
+| Arabic (RTL): no numeric range written with a dash in visible text (hours and sizes use من … إلى/حتى) | ✅ |  |
 | 25 languages: menu CTA visible on the first mobile screen | ✅ |  |
 | 25 languages: no console errors, failed requests or raw/untranslated keys | ✅ |  |
 | RTL (ar): document direction rtl, logo on the right, search icon on the right edge of the field | ✅ | {"brand":256,"icon":203} |
+| allergen notice link opens the 14-group allergen list | ✅ |  |
 | selector opens as a modal dialog and focuses the search field | ✅ |  |
 | selector search: native names, English names, transliterations, codes, accent-insensitive, non-Latin scripts | ✅ | 20 queries |
 | selector: empty state for unknown query | ✅ |  |
@@ -145,7 +149,7 @@ Rulat cu `node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-1
 | selector: keyboard (type + arrows + Enter) switches language | ✅ |  |
 | selector choice is remembered on the next visit (overrides browser language) | ✅ |  |
 | selector dialog: axe WCAG 2.1 AA, no violations | ✅ |  |
-| desktop hero video plays (muted, inline) | ✅ | hero-848.av1.mp4 t=3.04s |
+| desktop hero video plays (muted, inline) | ✅ | hero-848.av1.mp4 t=3.01s |
 | video pause control works | ✅ |  |
 | gallery lightbox opens | ✅ |  |
 | lightbox keyboard navigation | ✅ |  |
@@ -162,14 +166,14 @@ Rulat cu `node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-1
 | axe WCAG 2.1 AA · mobile · ja: no critical/serious violations | ✅ | 0 violations |
 | axe WCAG 2.1 AA · mobile · ru: no critical/serious violations | ✅ | 0 violations |
 | axe WCAG 2.1 AA · mobile · zh-hant: no critical/serious violations | ✅ | 0 violations |
-| perf mobile-4G: LCP 2020 ms (target < 2500) | ✅ | FCP 1016 ms · 649 KB / 12 req before scroll |
+| perf mobile-4G: LCP 2000 ms (target < 2500) | ✅ | FCP 980 ms · 649 KB / 12 req before scroll |
 | perf mobile-4G: CLS 0.0004 (target < 0.1) | ✅ |  |
-| perf mobile-4G-ar: LCP 1860 ms (target < 2500) | ✅ | FCP 1268 ms · 666 KB / 12 req before scroll |
-| perf mobile-4G-ar: CLS 0.0005 (target < 0.1) | ✅ |  |
-| perf mobile-4G-ja: LCP 1408 ms (target < 2500) | ✅ | FCP 1388 ms · 574 KB / 11 req before scroll |
+| perf mobile-4G-ar: LCP 1744 ms (target < 2500) | ✅ | FCP 1352 ms · 666 KB / 12 req before scroll |
+| perf mobile-4G-ar: CLS 0.0003 (target < 0.1) | ✅ |  |
+| perf mobile-4G-ja: LCP 1692 ms (target < 2500) | ✅ | FCP 1456 ms · 575 KB / 11 req before scroll |
 | perf mobile-4G-ja: CLS 0 (target < 0.1) | ✅ |  |
-| perf desktop-cable: LCP 364 ms (target < 2500) | ✅ | FCP 364 ms · 970 KB / 13 req before scroll |
-| perf desktop-cable: CLS 0.0072 (target < 0.1) | ✅ |  |
+| perf desktop-cable: LCP 332 ms (target < 2500) | ✅ | FCP 308 ms · 970 KB / 13 req before scroll |
+| perf desktop-cable: CLS 0.0136 (target < 0.1) | ✅ |  |
 
 ## Accesibilitate (axe-core 4.10 · WCAG 2.0/2.1 A + AA + best practices)
 
@@ -184,16 +188,16 @@ Rulat cu `node tools/validate.mjs` (Playwright + Chromium 158.0.8127.36), 2026-1
 | mobile-ru | 0 | — |
 | mobile-zh-hant | 0 | — |
 
-Implementat: skip link, landmark-uri, ierarhie de titluri, `lang` pe pagină și pe citatele în altă limbă, tab-uri ARIA cu săgeți, focus vizibil, lightbox în `<dialog>` (Escape și focus restituit), buton de pauză pentru video, `prefers-reduced-motion`, dark mode, ținte tactile ≥ 44 px, text alternativ descriptiv în 5 limbi. Bara de acțiuni de pe mobil devine `inert` cât timp e ascunsă.
+Implementat: skip link, landmark-uri, ierarhie de titluri, `lang` pe pagină și pe citatele în altă limbă, tab-uri ARIA cu săgeți, focus vizibil, lightbox în `<dialog>` (Escape și focus restituit), buton de pauză pentru video, `prefers-reduced-motion`, dark mode, ținte tactile ≥ 44 px, text alternativ descriptiv în 25 de limbi. Bara de acțiuni de pe mobil devine `inert` cât timp e ascunsă.
 
 ## Performanță (laborator, Chromium, throttling CDP)
 
 | Profil | LCP | FCP | CLS | Transfer inițial | Cereri |
 |---|---|---|---|---|---|
-| Mobil Pixel 7 · ~2,4 Mbps / 150 ms RTT · CPU 4× | **2020 ms** | 1016 ms | 0.0004 | 649 KB | 12 |
-| Desktop 1440 · 5 Mbps / 28 ms · CPU 1× | **364 ms** | 364 ms | 0.0072 | 970 KB (incl. începutul video AV1) | 13 |
+| Mobil Pixel 7 · ~2,4 Mbps / 150 ms RTT · CPU 4× | **2000 ms** | 980 ms | 0.0004 | 649 KB | 12 |
+| Desktop 1440 · 5 Mbps / 28 ms · CPU 1× | **332 ms** | 308 ms | 0.0136 | 970 KB (incl. începutul video AV1) | 13 |
 
-- HTML per limbă: 175 KB brut / **34 KB gzip** (CSS + JS inline, meniul complet randat static, sprite SVG). Fără framework și fără dependențe la rulare.
+- HTML per limbă: 176 KB brut / **34 KB gzip** (CSS + JS inline, meniul complet randat static, sprite SVG). Fără framework și fără dependențe la rulare.
 - LCP pe mobil: fotografia autentică a chef-ului (AVIF, preîncărcată cu `imagesrcset` și `fetchpriority=high`). Pe desktop: posterul video (13 KB AVIF).
 - Fonturi self-hosted (woff2, `font-display: swap`, `unicode-range`), fără cereri către terți.
 - Imagini AVIF → WebP → JPEG cu `srcset`/`sizes` și dimensiuni explicite (CLS ≈ 0); lazy loading în afara primului ecran.
@@ -204,4 +208,4 @@ Implementat: skip link, landmark-uri, ierarhie de titluri, `lang` pe pagină și
 
 - Doar **Chromium** (Safari/iOS și Firefox nu sunt disponibile în mediu). Codul folosește API-uri standard, cu fallback: `<dialog>`, `color-mix()` (Safari ≥ 16.2), AV1 cu fallback VP9 și H.264. Recomandare: o verificare manuală pe un iPhone real.
 - Sunt măsurători de laborator, nu date de teren (CrUX).
-- Capturi de ecran: `media/screenshots/` (desktop 1440 @2×, iPad gen 7, iPhone 13, Pixel 7; hero în toate cele 5 limbi).
+- Capturi de ecran: `media/screenshots/` (desktop 1440 @2×, iPad gen 7, iPhone 13, Pixel 7; hero în toate cele 25 de limbi, meniu în 8 scripturi, capturi `fix-*` pentru corecturile din 28.11).

@@ -1,0 +1,814 @@
+{
+ "status": "automated linguistic review (AI-prepared, integrity- and browser-validated); NOT professional or native-speaker validation",
+ "date": "2026-11-28",
+ "changes": [
+  {
+   "lang": "ja",
+   "key": "ui.priceFrom",
+   "category": "price-prefix",
+   "before": "最低",
+   "after": "から",
+   "reason": "最低 = 'minimum / the worst'; Japanese menus write '€20.00から' (price + から)."
+  },
+  {
+   "lang": "ko",
+   "key": "ui.priceFrom",
+   "category": "price-prefix",
+   "before": "최저",
+   "after": "부터",
+   "reason": "최저 = 'lowest'; Korean writes '€20.00부터' (price + 부터)."
+  },
+  {
+   "lang": "zh-Hans",
+   "key": "ui.priceFrom",
+   "category": "price-prefix",
+   "before": "最低",
+   "after": "起",
+   "reason": "最低 = 'minimum'; Chinese menus write '€20.00起'."
+  },
+  {
+   "lang": "zh-Hant",
+   "key": "ui.priceFrom",
+   "category": "price-prefix",
+   "before": "最低",
+   "after": "起",
+   "reason": "最低 = 'minimum'; Chinese menus write '€20.00起'."
+  },
+  {
+   "lang": "tr",
+   "key": "ui.priceFrom",
+   "category": "price-prefix",
+   "before": "en az",
+   "after": "ve üzeri",
+   "reason": "'en az' = 'at least'; '€20,00 ve üzeri' (= and above) needs no case suffix on the number."
+  },
+  {
+   "lang": "hu",
+   "key": "ui.priceFrom",
+   "category": "price-prefix",
+   "before": "legalább",
+   "after": "-tól",
+   "reason": "'legalább' = 'at least'; Hungarian uses the suffix: '20,00 €-tól' (eurótól)."
+  },
+  {
+   "lang": "ja",
+   "key": "note.from",
+   "category": "price-prefix",
+   "before": "最低",
+   "after": "から",
+   "reason": "最低 = 'minimum / the worst'; Japanese menus write '€20.00から' (price + から)."
+  },
+  {
+   "lang": "ko",
+   "key": "note.from",
+   "category": "price-prefix",
+   "before": "최저",
+   "after": "부터",
+   "reason": "최저 = 'lowest'; Korean writes '€20.00부터' (price + 부터)."
+  },
+  {
+   "lang": "zh-Hans",
+   "key": "note.from",
+   "category": "price-prefix",
+   "before": "最低",
+   "after": "起",
+   "reason": "最低 = 'minimum'; Chinese menus write '€20.00起'."
+  },
+  {
+   "lang": "zh-Hant",
+   "key": "note.from",
+   "category": "price-prefix",
+   "before": "最低",
+   "after": "起",
+   "reason": "最低 = 'minimum'; Chinese menus write '€20.00起'."
+  },
+  {
+   "lang": "tr",
+   "key": "note.from",
+   "category": "price-prefix",
+   "before": "en az",
+   "after": "ve üzeri",
+   "reason": "'en az' = 'at least'; '€20,00 ve üzeri' (= and above) needs no case suffix on the number."
+  },
+  {
+   "lang": "hu",
+   "key": "note.from",
+   "category": "price-prefix",
+   "before": "legalább",
+   "after": "-tól",
+   "reason": "'legalább' = 'at least'; Hungarian uses the suffix: '20,00 €-tól' (eurótól)."
+  },
+  {
+   "lang": "zh-Hans",
+   "key": "g.n_pina_virgin",
+   "category": "safety",
+   "before": "「无酒精」椰林飘香",
+   "after": "「virgin」椰林飘香",
+   "reason": "无酒精 = 'alcohol-free', but the printed recipe contains Batida de Coco (normally alcoholic). Keep the menu's own word 'virgin', like the other 23 languages."
+  },
+  {
+   "lang": "zh-Hant",
+   "key": "g.n_pina_virgin",
+   "category": "safety",
+   "before": "「無酒精」椰林飄香",
+   "after": "「virgin」椰林飄香",
+   "reason": "无酒精 = 'alcohol-free', but the printed recipe contains Batida de Coco (normally alcoholic). Keep the menu's own word 'virgin', like the other 23 languages."
+  },
+  {
+   "lang": "zh-Hans",
+   "key": "cat.analcolici.name",
+   "category": "safety",
+   "before": "「无酒精」鸡尾酒",
+   "after": "「virgin」鸡尾酒",
+   "reason": "The category contains the piña colada with Batida de Coco: the heading must not promise 'alcohol-free'. The Italian heading is 'Cocktail \"vergini\"' (in quotes)."
+  },
+  {
+   "lang": "zh-Hant",
+   "key": "cat.analcolici.name",
+   "category": "safety",
+   "before": "「無酒精」雞尾酒",
+   "after": "「virgin」雞尾酒",
+   "reason": "The category contains the piña colada with Batida de Coco: the heading must not promise 'alcohol-free'. The Italian heading is 'Cocktail \"vergini\"' (in quotes)."
+  },
+  {
+   "lang": "zh-Hans",
+   "key": "g.d_pina",
+   "category": "safety",
+   "before": "菠萝汁、橙汁、Batida de Coco 椰子利口酒、青柠汁",
+   "after": "菠萝汁、橙汁、Batida de Coco、青柠汁",
+   "reason": "The Italian recipe names only 'Batida de Coco'; '椰子利口酒' (coconut liqueur) added information the menu does not state."
+  },
+  {
+   "lang": "zh-Hant",
+   "key": "g.d_pina",
+   "category": "safety",
+   "before": "鳳梨汁、橙汁、Batida de Coco 椰子利口酒、青檸汁",
+   "after": "鳳梨汁、橙汁、Batida de Coco、青檸汁",
+   "reason": "The Italian recipe names only 'Batida de Coco'; '椰子利口酒' (coconut liqueur) added information the menu does not state."
+  },
+  {
+   "lang": "ro",
+   "key": "note.cover",
+   "category": "meaning",
+   "before": "Taxă de serviciu (coperto) 2,50 € pentru fiecare loc ocupat, chiar și fără consumație",
+   "after": "Taxă pentru tacâm (coperto) 2,50 € pentru fiecare loc ocupat, chiar și fără consumație",
+   "reason": "'Taxă de serviciu' = service charge (tip); coperto is the per-seat cover charge."
+  },
+  {
+   "lang": "ar",
+   "key": "note.cover",
+   "category": "meaning",
+   "before": "رسم الخدمة (كوبرتو) 2,50 € عن كل مقعد مشغول، حتى من دون طلب",
+   "after": "رسم الجلوس (كوبرتو) 2,50 € عن كل مقعد مشغول، حتى من دون طلب",
+   "reason": "رسم الخدمة = service charge; coperto is a per-seat cover charge (رسم الجلوس)."
+  },
+  {
+   "lang": "ru",
+   "key": "note.cover",
+   "category": "meaning",
+   "before": "Плата за обслуживание стола (coperto) 2,50 € за каждое занятое место, даже без заказа",
+   "after": "Плата за сервировку (coperto) 2,50 € за каждое занятое место, даже без заказа",
+   "reason": "'обслуживание' reads as service charge; coperto = cover charge (сервировка)."
+  },
+  {
+   "lang": "uk",
+   "key": "note.cover",
+   "category": "meaning",
+   "before": "Плата за обслуговування столу (coperto) 2,50 € за кожне зайняте місце, навіть без замовлення",
+   "after": "Плата за сервірування (coperto) 2,50 € за кожне зайняте місце, навіть без замовлення",
+   "reason": "'обслуговування' reads as service charge; coperto = cover charge (сервірування)."
+  },
+  {
+   "lang": "sq",
+   "key": "note.cover",
+   "category": "meaning",
+   "before": "Tarifë shërbimi (coperto) 2,50 € për çdo vend të zënë, edhe pa konsumim",
+   "after": "Kuvert (coperto) 2,50 € për çdo vend të zënë, edhe pa konsumim",
+   "reason": "'Tarifë shërbimi' = service charge; the cover charge is 'kuvert' in Albanian restaurants."
+  },
+  {
+   "lang": "ar",
+   "key": "cat.tacos.intro",
+   "category": "arabic-range",
+   "before": "حصة من 3 أرغفة تورتيلا طرية بقطر 12–14 cm: طعام الشارع المفضل لدى المكسيكيين وأحد أشهر أطباق البلاد. مثالية للمشاركة أو كمقبلات.",
+   "after": "حصة من 3 أرغفة تورتيلا طرية بقطر من 12 إلى 14 سم: طعام الشارع المفضل لدى المكسيكيين وأحد أشهر أطباق البلاد. مثالية للمشاركة أو كمقبلات.",
+   "reason": "In RTL text '12–14' is displayed as '14–12'. 'من 12 إلى 14 سم' (from 12 to 14 cm) cannot be misread; unit in Arabic script."
+  },
+  {
+   "lang": "ko",
+   "key": "g.n_pollo",
+   "category": "naturalness",
+   "before": "치킨",
+   "after": "닭고기",
+   "reason": "치킨 means fried chicken in Korean; the taco filling is chicken meat (닭고기)."
+  },
+  {
+   "lang": "ko",
+   "key": "g.n_alambre_pollo",
+   "category": "naturalness",
+   "before": "치킨 알람브레",
+   "after": "닭고기 알람브레",
+   "reason": "Same as n_pollo: 치킨 = fried chicken."
+  },
+  {
+   "lang": "ja",
+   "key": "g.n_jalapeno_ripieno",
+   "category": "meaning",
+   "before": "ハラペーニョの詰め物",
+   "after": "詰め物をしたハラペーニョ",
+   "reason": "'ハラペーニョの詰め物' reads as 'the jalapeño's filling'; the dish is a stuffed jalapeño."
+  },
+  {
+   "lang": "tr",
+   "key": "g.n_jalapeno_ripieno",
+   "category": "naturalness",
+   "before": "Dolma jalapeño",
+   "after": "Jalapeño dolması",
+   "reason": "Turkish word order for stuffed vegetables (biber dolması)."
+  },
+  {
+   "lang": "zh-Hans",
+   "key": "g.n_queso",
+   "category": "naturalness",
+   "before": "Queso fundido（熔岩奶酪）",
+   "after": "Queso fundido（融化奶酪）",
+   "reason": "熔岩 = 'lava' (marketing image); fonduta/queso fundido = melted cheese."
+  },
+  {
+   "lang": "zh-Hant",
+   "key": "g.n_queso",
+   "category": "naturalness",
+   "before": "Queso fundido（熔岩乳酪）",
+   "after": "Queso fundido（融化乳酪）",
+   "reason": "熔岩 = 'lava'; melted cheese = 融化乳酪."
+  },
+  {
+   "lang": "zh-Hans",
+   "key": "g.chef_menu_desc",
+   "category": "naturalness",
+   "before": "鳄梨酱或熔岩奶酪 · 塔可 + 仙人掌（nopal） · 主菜或墨西哥卷饼",
+   "after": "鳄梨酱或融化奶酪 · 塔可 + 仙人掌（nopal） · 主菜或墨西哥卷饼",
+   "reason": "Consistency with n_queso."
+  },
+  {
+   "lang": "zh-Hant",
+   "key": "g.chef_menu_desc",
+   "category": "naturalness",
+   "before": "鱷梨醬或熔岩乳酪 · 塔可 + 仙人掌（nopal） · 主菜或墨西哥捲餅",
+   "after": "鱷梨醬或融化乳酪 · 塔可 + 仙人掌（nopal） · 主菜或墨西哥捲餅",
+   "reason": "Consistency with n_queso."
+  },
+  {
+   "lang": "cs",
+   "key": "g.n_piatto_chilli",
+   "category": "naturalness",
+   "before": "Talíř chilli",
+   "after": "Chilli na talíři",
+   "reason": "'Talíř chilli' is a word-for-word calque of 'Piatto di chilli'."
+  },
+  {
+   "lang": "hr",
+   "key": "g.n_tartare",
+   "category": "grammar",
+   "before": "Tatarski od odabranog mesa",
+   "after": "Tartar od odabranog mesa",
+   "reason": "'Tatarski' is an adjective with no noun; 'Tartar' is the dish."
+  },
+  {
+   "lang": "tr",
+   "key": "g.n_tartare",
+   "category": "naturalness",
+   "before": "Seçkin etten tartar",
+   "after": "Seçme etten tartar",
+   "reason": "'seçme et' (selected meat) is the usual menu wording; 'seçkin' = distinguished/elite."
+  },
+  {
+   "lang": "ja",
+   "key": "g.n_dolci_casa",
+   "category": "naturalness",
+   "before": "自家セレクション",
+   "after": "ハウスセレクション",
+   "reason": "自家 suggests 'home-made'; aligns with n_selezione_casa (ハウスセレクション)."
+  },
+  {
+   "lang": "ar",
+   "key": "g.n_calice_vino",
+   "category": "meaning",
+   "before": "كأس أبيض / أحمر",
+   "after": "كأس نبيذ أبيض / أحمر",
+   "reason": "'كأس أبيض' = 'a white glass'; the wine must be named."
+  },
+  {
+   "lang": "sq",
+   "key": "g.n_calice_vino",
+   "category": "meaning",
+   "before": "Gotë e bardhë / e kuqe",
+   "after": "Gotë verë e bardhë / e kuqe",
+   "reason": "'Gotë e bardhë' = 'white glass'."
+  },
+  {
+   "lang": "ro",
+   "key": "g.n_calice_vino",
+   "category": "naturalness",
+   "before": "Pahar de alb / roșu",
+   "after": "Pahar de vin alb / roșu",
+   "reason": "'Pahar de alb' is elliptical and unidiomatic in Romanian."
+  },
+  {
+   "lang": "hu",
+   "key": "g.n_calice_vino",
+   "category": "naturalness",
+   "before": "Pohár fehér / vörös",
+   "after": "Pohár fehérbor / vörösbor",
+   "reason": "Hungarian needs the compound fehérbor/vörösbor."
+  },
+  {
+   "lang": "tr",
+   "key": "g.n_calice_vino",
+   "category": "naturalness",
+   "before": "Kadeh beyaz / kırmızı",
+   "after": "Kadeh beyaz / kırmızı şarap",
+   "reason": "The wine is named explicitly on Turkish menus."
+  },
+  {
+   "lang": "ar",
+   "key": "g.n_selezione_casa",
+   "category": "naturalness",
+   "before": "اختيار البيت",
+   "after": "تشكيلة المطعم",
+   "reason": "Arabic البيت = 'the home'; restaurant wording is المطعم (the restaurant)."
+  },
+  {
+   "lang": "ar",
+   "key": "g.n_dolci_casa",
+   "category": "naturalness",
+   "before": "تشكيلة البيت",
+   "after": "تشكيلة المطعم",
+   "reason": "Arabic البيت = 'the home'; restaurant wording is المطعم (the restaurant)."
+  },
+  {
+   "lang": "ar",
+   "key": "g.n_vini_casa",
+   "category": "naturalness",
+   "before": "اختيار البيت (زجاجة)",
+   "after": "تشكيلة المطعم (زجاجة)",
+   "reason": "Arabic البيت = 'the home'; restaurant wording is المطعم (the restaurant)."
+  },
+  {
+   "lang": "ar",
+   "key": "g.n_sangria",
+   "category": "naturalness",
+   "before": "سانغريا البيت",
+   "after": "سانغريا المطعم الخاصة",
+   "reason": "Arabic البيت = 'the home'; restaurant wording is المطعم (the restaurant)."
+  },
+  {
+   "lang": "ar",
+   "key": "cat.sangria.name",
+   "category": "naturalness",
+   "before": "سانغريا البيت",
+   "after": "سانغريا المطعم الخاصة",
+   "reason": "Arabic البيت = 'the home'; restaurant wording is المطعم (the restaurant)."
+  },
+  {
+   "lang": "ar",
+   "key": "ui.metaDesc",
+   "category": "naturalness",
+   "before": "مطبخ مكسيكي أصيل من إعداد الشيف مانويل سكاليا في وسط كاتانيا. قائمة طعام بـ 25 لغة: تاكو وبوريتو وإنشيلادا وميسكال وسانغريا البيت.",
+   "after": "مطبخ مكسيكي أصيل من إعداد الشيف مانويل سكاليا في وسط كاتانيا. قائمة طعام بـ 25 لغة: تاكو وبوريتو وإنشيلادا وميسكال وسانغريا المطعم الخاصة.",
+   "reason": "Arabic البيت = 'the home'; restaurant wording is المطعم (the restaurant)."
+  },
+  {
+   "lang": "ar",
+   "key": "g.cheese_mix",
+   "category": "naturalness",
+   "before": "مزيج أجبان مختارة خاص بالبيت",
+   "after": "مزيج أجبان مختارة من المطعم",
+   "reason": "Arabic البيت = 'the home'; restaurant wording is المطعم (the restaurant)."
+  },
+  {
+   "lang": "ar",
+   "key": "g.rustic_sauce",
+   "category": "naturalness",
+   "before": "صلصة البيت الريفية (أساسها طماطم طازجة، فلفل حار و/أو فلفل تشيلي طازج مستورد، بصل، ثوم، زيت نباتي)",
+   "after": "صلصة المطعم الريفية (أساسها طماطم طازجة، فلفل حار و/أو فلفل تشيلي طازج مستورد، بصل، ثوم، زيت نباتي)",
+   "reason": "Arabic البيت = 'the home'; restaurant wording is المطعم (the restaurant)."
+  },
+  {
+   "lang": "ar",
+   "key": "g.house_sauce",
+   "category": "naturalness",
+   "before": "صلصة البيت",
+   "after": "صلصة المطعم الخاصة",
+   "reason": "Arabic البيت = 'the home'; restaurant wording is المطعم (the restaurant)."
+  },
+  {
+   "lang": "ar",
+   "key": "g.ench_chicken",
+   "category": "naturalness",
+   "before": "تاكو محشو بشرائح الدجاج (متبّلة بفلفل حار مستورد وفواكه استوائية وتوابل)، مغمور بصلصة البيت",
+   "after": "تاكو محشو بشرائح الدجاج (متبّلة بفلفل حار مستورد وفواكه استوائية وتوابل)، مغطّى بصلصة المطعم الخاصة",
+   "reason": "Arabic البيت = 'the home'; restaurant wording is المطعم (the restaurant). 'bagnati' = topped/moistened, not 'submerged' (مغمور)."
+  },
+  {
+   "lang": "ar",
+   "key": "g.ench_beef",
+   "category": "naturalness",
+   "before": "تاكو محشو بشرائح اللحم البقري (لحم مختار)، مغمور بصلصة البيت",
+   "after": "تاكو محشو بشرائح اللحم البقري (لحم مختار)، مغطّى بصلصة المطعم الخاصة",
+   "reason": "Arabic البيت = 'the home'; restaurant wording is المطعم (the restaurant). 'bagnati' = topped/moistened, not 'submerged' (مغمور)."
+  },
+  {
+   "lang": "ar",
+   "key": "g.ench_pork",
+   "category": "naturalness",
+   "before": "تاكو محشو بلحم خنزير مسحوب، مغمور بصلصة البيت",
+   "after": "تاكو محشو بلحم خنزير مسحوب، مغطّى بصلصة المطعم الخاصة",
+   "reason": "Arabic البيت = 'the home'; restaurant wording is المطعم (the restaurant). 'bagnati' = topped/moistened, not 'submerged' (مغمور)."
+  },
+  {
+   "lang": "ar",
+   "key": "g.octopus_mex",
+   "category": "naturalness",
+   "before": "أخطبوط* و/أو حبّار*، محمّر ومشوّح في صلصة البيت (حارّة قليلًا)",
+   "after": "أخطبوط* و/أو حبّار*، محمّر ومشوّح في صلصة المطعم الخاصة (حارّة قليلًا)",
+   "reason": "Arabic البيت = 'the home'; restaurant wording is المطعم (the restaurant)."
+  },
+  {
+   "lang": "ar",
+   "key": "g.chilli_terrine",
+   "category": "naturalness",
+   "before": "وعاء من اللحم (مفروم مشكّل من لحم الخنزير والبقر، فاصوليا، بصل، زيت نباتي، توابل) مع جبن يذوب وصلصة البيت، ووعاء من السلطة الخضراء والأفوكادو والكريمة، يُقدَّم مع التورتيلا",
+   "after": "وعاء من اللحم (مفروم مشكّل من لحم الخنزير والبقر، فاصوليا، بصل، زيت نباتي، توابل) مع جبن يذوب وصلصة المطعم الخاصة، ووعاء من السلطة الخضراء والأفوكادو والكريمة، يُقدَّم مع التورتيلا",
+   "reason": "Arabic البيت = 'the home'; restaurant wording is المطعم (the restaurant)."
+  },
+  {
+   "lang": "ar",
+   "key": "cat.tacos.note",
+   "category": "naturalness",
+   "before": "تشمل كل حصة 3 تاكو مع سلطة خضراء وأفوكادو وهالابينو مخلل وصلصة البيت الحارّة قليلًا.",
+   "after": "تشمل كل حصة 3 تاكو مع سلطة خضراء وأفوكادو وهالابينو مخلل وصلصة المطعم الخاصة الحارّة قليلًا.",
+   "reason": "Arabic البيت = 'the home'; restaurant wording is المطعم (the restaurant)."
+  },
+  {
+   "lang": "ar",
+   "key": "cat.enchiladas.badge",
+   "category": "naturalness",
+   "before": "أكثر أطباق البيت حرارة",
+   "after": "أكثر أطباق المطعم حرارة",
+   "reason": "Arabic البيت = 'the home'; restaurant wording is المطعم (the restaurant)."
+  },
+  {
+   "lang": "tr",
+   "key": "g.house_sauce",
+   "category": "naturalness",
+   "before": "evin sosu",
+   "after": "ev yapımı sos",
+   "reason": "Turkish 'evin' (= of the home) is a calque of 'della casa'; menus say 'ev yapımı sos' (house sauce) / 'mekânın' (the venue's)."
+  },
+  {
+   "lang": "tr",
+   "key": "g.rustic_sauce",
+   "category": "naturalness",
+   "before": "evin rustik sosu (taze domates bazlı, acı biber ve/veya ithal taze chile, soğan, sarımsak, bitkisel yağ)",
+   "after": "ev yapımı rustik sos (taze domates bazlı, acı biber ve/veya ithal taze chile, soğan, sarımsak, bitkisel yağ)",
+   "reason": "Turkish 'evin' (= of the home) is a calque of 'della casa'; menus say 'ev yapımı sos' (house sauce) / 'mekânın' (the venue's)."
+  },
+  {
+   "lang": "tr",
+   "key": "g.ench_chicken",
+   "category": "naturalness",
+   "before": "şerit tavukla (ithal biber, egzotik meyveler ve baharatlarla marine edilmiş) doldurulmuş tacos, üzerine evin sosu",
+   "after": "şerit tavukla (ithal biber, egzotik meyveler ve baharatlarla marine edilmiş) doldurulmuş tacos, üzerine ev yapımı sos",
+   "reason": "Turkish 'evin' (= of the home) is a calque of 'della casa'; menus say 'ev yapımı sos' (house sauce) / 'mekânın' (the venue's)."
+  },
+  {
+   "lang": "tr",
+   "key": "g.ench_beef",
+   "category": "naturalness",
+   "before": "şerit dana etiyle (seçkin et) doldurulmuş tacos, üzerine evin sosu",
+   "after": "şerit dana etiyle (seçkin et) doldurulmuş tacos, üzerine ev yapımı sos",
+   "reason": "Turkish 'evin' (= of the home) is a calque of 'della casa'; menus say 'ev yapımı sos' (house sauce) / 'mekânın' (the venue's)."
+  },
+  {
+   "lang": "tr",
+   "key": "g.ench_pork",
+   "category": "naturalness",
+   "before": "pulled pork ile doldurulmuş tacos, üzerine evin sosu",
+   "after": "pulled pork ile doldurulmuş tacos, üzerine ev yapımı sos",
+   "reason": "Turkish 'evin' (= of the home) is a calque of 'della casa'; menus say 'ev yapımı sos' (house sauce) / 'mekânın' (the venue's)."
+  },
+  {
+   "lang": "tr",
+   "key": "g.octopus_mex",
+   "category": "naturalness",
+   "before": "ahtapot* ve/veya kalamar*, kızartılıp evin sosunda sotelenmiş (hafif acı)",
+   "after": "ahtapot* ve/veya kalamar*, kızartılıp ev yapımı sosta sotelenmiş (hafif acı)",
+   "reason": "Turkish 'evin' (= of the home) is a calque of 'della casa'; menus say 'ev yapımı sos' (house sauce) / 'mekânın' (the venue's)."
+  },
+  {
+   "lang": "tr",
+   "key": "g.chilli_terrine",
+   "category": "naturalness",
+   "before": "bir kâse et (karışık domuz ve dana kıyma, fasulye, soğan, bitkisel yağ, baharat), eriyen peynir ve evin sosu ile bir kâse yeşil salata, avokado ve krema; tortilla ile servis edilir",
+   "after": "bir kâse et (karışık domuz ve dana kıyma, fasulye, soğan, bitkisel yağ, baharat), eriyen peynir ve ev yapımı sos ile bir kâse yeşil salata, avokado ve krema; tortilla ile servis edilir",
+   "reason": "Turkish 'evin' (= of the home) is a calque of 'della casa'; menus say 'ev yapımı sos' (house sauce) / 'mekânın' (the venue's)."
+  },
+  {
+   "lang": "tr",
+   "key": "g.cheese_mix",
+   "category": "naturalness",
+   "before": "evin seçkin peynirlerinden karışım",
+   "after": "mekânın seçtiği peynirlerden karışım",
+   "reason": "Turkish 'evin' (= of the home) is a calque of 'della casa'; menus say 'ev yapımı sos' (house sauce) / 'mekânın' (the venue's)."
+  },
+  {
+   "lang": "tr",
+   "key": "cat.enchiladas.badge",
+   "category": "naturalness",
+   "before": "Evin en acı yemeği",
+   "after": "Menünün en acı yemeği",
+   "reason": "Turkish 'evin' (= of the home) is a calque of 'della casa'; menus say 'ev yapımı sos' (house sauce) / 'mekânın' (the venue's)."
+  },
+  {
+   "lang": "tr",
+   "key": "g.n_selezione_casa",
+   "category": "naturalness",
+   "before": "Evin seçkisi",
+   "after": "Mekânın seçkisi",
+   "reason": "Turkish 'evin' (= of the home) is a calque of 'della casa'; menus say 'ev yapımı sos' (house sauce) / 'mekânın' (the venue's)."
+  },
+  {
+   "lang": "tr",
+   "key": "g.n_dolci_casa",
+   "category": "naturalness",
+   "before": "Evin seçkisi",
+   "after": "Mekânın seçkisi",
+   "reason": "Turkish 'evin' (= of the home) is a calque of 'della casa'; menus say 'ev yapımı sos' (house sauce) / 'mekânın' (the venue's)."
+  },
+  {
+   "lang": "tr",
+   "key": "g.n_vini_casa",
+   "category": "naturalness",
+   "before": "Evin seçkisi (şişe)",
+   "after": "Mekânın seçkisi (şişe)",
+   "reason": "Turkish 'evin' (= of the home) is a calque of 'della casa'; menus say 'ev yapımı sos' (house sauce) / 'mekânın' (the venue's)."
+  },
+  {
+   "lang": "hr",
+   "key": "g.house_sauce",
+   "category": "naturalness",
+   "before": "umak kuće",
+   "after": "kućni umak",
+   "reason": "Croatian 'umak kuće' / 'jelo kuće' is a calque; idiomatic: 'kućni umak', 'po izboru kuće', 'u ponudi'."
+  },
+  {
+   "lang": "hr",
+   "key": "g.rustic_sauce",
+   "category": "naturalness",
+   "before": "rustikalni umak kuće (temelj od svježih rajčica, ljute paprike i/ili svježeg uvoznog čilija, luka, češnjaka, biljnog ulja)",
+   "after": "rustikalni kućni umak (temelj od svježih rajčica, ljute paprike i/ili svježeg uvoznog čilija, luka, češnjaka, biljnog ulja)",
+   "reason": "Croatian 'umak kuće' / 'jelo kuće' is a calque; idiomatic: 'kućni umak', 'po izboru kuće', 'u ponudi'."
+  },
+  {
+   "lang": "hr",
+   "key": "g.ench_chicken",
+   "category": "naturalness",
+   "before": "tacos punjeni trakicama piletine (mariniranima s uvoznim čilijem, egzotičnim voćem i začinima), preliveni umakom kuće",
+   "after": "tacos punjeni trakicama piletine (mariniranima s uvoznim čilijem, egzotičnim voćem i začinima), preliveni kućnim umakom",
+   "reason": "Croatian 'umak kuće' / 'jelo kuće' is a calque; idiomatic: 'kućni umak', 'po izboru kuće', 'u ponudi'."
+  },
+  {
+   "lang": "hr",
+   "key": "g.ench_beef",
+   "category": "naturalness",
+   "before": "tacos punjeni trakicama junetine (odabrano meso), preliveni umakom kuće",
+   "after": "tacos punjeni trakicama junetine (odabrano meso), preliveni kućnim umakom",
+   "reason": "Croatian 'umak kuće' / 'jelo kuće' is a calque; idiomatic: 'kućni umak', 'po izboru kuće', 'u ponudi'."
+  },
+  {
+   "lang": "hr",
+   "key": "g.ench_pork",
+   "category": "naturalness",
+   "before": "tacos punjeni pulled porkom, preliveni umakom kuće",
+   "after": "tacos punjeni pulled porkom, preliveni kućnim umakom",
+   "reason": "Croatian 'umak kuće' / 'jelo kuće' is a calque; idiomatic: 'kućni umak', 'po izboru kuće', 'u ponudi'."
+  },
+  {
+   "lang": "hr",
+   "key": "g.octopus_mex",
+   "category": "naturalness",
+   "before": "hobotnica* i/ili lignja*, zapečene i pirjane u umaku kuće (blago ljutom)",
+   "after": "hobotnica* i/ili lignja*, zapečene i pirjane u kućnom umaku (blago ljutom)",
+   "reason": "Croatian 'umak kuće' / 'jelo kuće' is a calque; idiomatic: 'kućni umak', 'po izboru kuće', 'u ponudi'."
+  },
+  {
+   "lang": "hr",
+   "key": "g.chilli_terrine",
+   "category": "naturalness",
+   "before": "zdjelica mesa (miješano mljeveno svinjsko i juneće, grah, luk, biljno ulje, začini) sa sirom koji se topi i umakom kuće te zdjelica zelene salate, avokada i vrhnja, poslužene s tortiljama",
+   "after": "zdjelica mesa (miješano mljeveno svinjsko i juneće, grah, luk, biljno ulje, začini) sa sirom koji se topi i kućnim umakom te zdjelica zelene salate, avokada i vrhnja, poslužene s tortiljama",
+   "reason": "Croatian 'umak kuće' / 'jelo kuće' is a calque; idiomatic: 'kućni umak', 'po izboru kuće', 'u ponudi'."
+  },
+  {
+   "lang": "hr",
+   "key": "cat.tacos.note",
+   "category": "naturalness",
+   "before": "Svaka porcija sadrži 3 tacosa sa zelenom salatom, avokadom, ukiseljenim jalapeñom i blago ljutim umakom kuće.",
+   "after": "Svaka porcija sadrži 3 tacosa sa zelenom salatom, avokadom, ukiseljenim jalapeñom i blago ljutim kućnim umakom.",
+   "reason": "Croatian 'umak kuće' / 'jelo kuće' is a calque; idiomatic: 'kućni umak', 'po izboru kuće', 'u ponudi'."
+  },
+  {
+   "lang": "hr",
+   "key": "cat.enchiladas.badge",
+   "category": "naturalness",
+   "before": "Najljuće jelo kuće",
+   "after": "Najljuće jelo u ponudi",
+   "reason": "Croatian 'umak kuće' / 'jelo kuće' is a calque; idiomatic: 'kućni umak', 'po izboru kuće', 'u ponudi'."
+  },
+  {
+   "lang": "hr",
+   "key": "g.cheese_mix",
+   "category": "naturalness",
+   "before": "mješavina odabranih sireva kuće",
+   "after": "mješavina sireva po izboru kuće",
+   "reason": "Croatian 'umak kuće' / 'jelo kuće' is a calque; idiomatic: 'kućni umak', 'po izboru kuće', 'u ponudi'."
+  },
+  {
+   "lang": "hr",
+   "key": "g.n_selezione_casa",
+   "category": "naturalness",
+   "before": "Izbor kuće",
+   "after": "Po izboru kuće",
+   "reason": "Croatian 'umak kuće' / 'jelo kuće' is a calque; idiomatic: 'kućni umak', 'po izboru kuće', 'u ponudi'."
+  },
+  {
+   "lang": "hr",
+   "key": "g.n_dolci_casa",
+   "category": "naturalness",
+   "before": "Izbor kuće",
+   "after": "Po izboru kuće",
+   "reason": "Croatian 'umak kuće' / 'jelo kuće' is a calque; idiomatic: 'kućni umak', 'po izboru kuće', 'u ponudi'."
+  },
+  {
+   "lang": "hr",
+   "key": "g.n_vini_casa",
+   "category": "naturalness",
+   "before": "Izbor kuće (boca)",
+   "after": "Po izboru kuće (boca)",
+   "reason": "Croatian 'umak kuće' / 'jelo kuće' is a calque; idiomatic: 'kućni umak', 'po izboru kuće', 'u ponudi'."
+  },
+  {
+   "lang": "ro",
+   "key": "g.cheese_mix",
+   "category": "meaning",
+   "before": "amestec de brânzeturi selecționate de casă",
+   "after": "amestec de brânzeturi selecționate de restaurant",
+   "reason": "'brânzeturi … de casă' reads as 'home-made cheeses'; the Italian says the cheeses are selected by the house."
+  },
+  {
+   "lang": "pl",
+   "key": "g.cheese_mix",
+   "category": "naturalness",
+   "before": "mieszanka wybranych serów domu",
+   "after": "mieszanka serów wybranych przez lokal",
+   "reason": "'serów domu' is a calque ('cheeses of the house/home')."
+  },
+  {
+   "lang": "ro",
+   "key": "cat.piatti-unici.badge",
+   "category": "naturalness",
+   "before": "Compuneți-vă singuri tacos",
+   "after": "Compuneți-vă propriii tacos",
+   "reason": "Unidiomatic word order in Romanian."
+  },
+  {
+   "lang": "ru",
+   "key": "g.rustic_sauce",
+   "category": "naturalness",
+   "before": "домашний деревенский соус (на основе свежих томатов, острого перца и/или свежего привозного чили, лука, чеснока, растительного масла)",
+   "after": "домашний деревенский соус (на основе свежих томатов, острого перца и/или свежего импортного чили, лука, чеснока, растительного масла)",
+   "reason": "'привозн…' is colloquial ('brought in'); menus use 'импортн…' (imported)."
+  },
+  {
+   "lang": "ru",
+   "key": "g.minced_mix",
+   "category": "naturalness",
+   "before": "смешанный фарш, приправленный привозными специями, фасоль и лук",
+   "after": "смешанный фарш, приправленный импортными специями, фасоль и лук",
+   "reason": "'привозн…' is colloquial ('brought in'); menus use 'импортн…' (imported)."
+  },
+  {
+   "lang": "ru",
+   "key": "g.chorizo_style",
+   "category": "naturalness",
+   "before": "колбаска в стиле «чоризо», приправленная привозными специями, слегка острая",
+   "after": "колбаска в стиле «чоризо», приправленная импортными специями, слегка острая",
+   "reason": "'привозн…' is colloquial ('brought in'); menus use 'импортн…' (imported)."
+  },
+  {
+   "lang": "ru",
+   "key": "g.ench_chicken",
+   "category": "naturalness",
+   "before": "тако с полосками курицы (маринованными с привозным чили, экзотическими фруктами и специями), политые фирменным соусом",
+   "after": "тако с полосками курицы (маринованными с импортным чили, экзотическими фруктами и специями), политые фирменным соусом",
+   "reason": "'привозн…' is colloquial ('brought in'); menus use 'импортн…' (imported)."
+  },
+  {
+   "lang": "ru",
+   "key": "g.alambre_pork",
+   "category": "naturalness",
+   "before": "пулд-порк (в соке экзотических фруктов, со специями и привозным чили), приготовленный на пару",
+   "after": "пулд-порк (в соке экзотических фруктов, со специями и импортным чили), приготовленный на пару",
+   "reason": "'привозн…' is colloquial ('brought in'); menus use 'импортн…' (imported)."
+  },
+  {
+   "lang": "ru",
+   "key": "g.alambre_chicken",
+   "category": "naturalness",
+   "before": "полоски маринованной курицы (в соке экзотических фруктов, со специями и привозным чили)",
+   "after": "полоски маринованной курицы (в соке экзотических фруктов, со специями и импортным чили)",
+   "reason": "'привозн…' is colloquial ('brought in'); menus use 'импортн…' (imported)."
+  },
+  {
+   "lang": "uk",
+   "key": "g.rustic_sauce",
+   "category": "naturalness",
+   "before": "домашній сільський соус (на основі свіжих томатів, гострого перцю та/або свіжого привізного чилі, цибулі, часнику, рослинної олії)",
+   "after": "домашній сільський соус (на основі свіжих томатів, гострого перцю та/або свіжого імпортного чилі, цибулі, часнику, рослинної олії)",
+   "reason": "'привізн…' is colloquial ('brought in'); menus use 'імпортн…' (imported)."
+  },
+  {
+   "lang": "uk",
+   "key": "g.minced_mix",
+   "category": "naturalness",
+   "before": "змішаний фарш, приправлений привізними спеціями, квасоля та цибуля",
+   "after": "змішаний фарш, приправлений імпортними спеціями, квасоля та цибуля",
+   "reason": "'привізн…' is colloquial ('brought in'); menus use 'імпортн…' (imported)."
+  },
+  {
+   "lang": "uk",
+   "key": "g.chorizo_style",
+   "category": "naturalness",
+   "before": "ковбаска в стилі «чорізо», приправлена привізними спеціями, злегка гостра",
+   "after": "ковбаска в стилі «чорізо», приправлена імпортними спеціями, злегка гостра",
+   "reason": "'привізн…' is colloquial ('brought in'); menus use 'імпортн…' (imported)."
+  },
+  {
+   "lang": "uk",
+   "key": "g.ench_chicken",
+   "category": "naturalness",
+   "before": "тако зі смужками курки (маринованими з привізним чилі, екзотичними фруктами та спеціями), политі фірмовим соусом",
+   "after": "тако зі смужками курки (маринованими з імпортним чилі, екзотичними фруктами та спеціями), политі фірмовим соусом",
+   "reason": "'привізн…' is colloquial ('brought in'); menus use 'імпортн…' (imported)."
+  },
+  {
+   "lang": "uk",
+   "key": "g.alambre_pork",
+   "category": "naturalness",
+   "before": "пулд-порк (у соку екзотичних фруктів, зі спеціями та привізним чилі), приготований на пару",
+   "after": "пулд-порк (у соку екзотичних фруктів, зі спеціями та імпортним чилі), приготований на пару",
+   "reason": "'привізн…' is colloquial ('brought in'); menus use 'імпортн…' (imported)."
+  },
+  {
+   "lang": "uk",
+   "key": "g.alambre_chicken",
+   "category": "naturalness",
+   "before": "смужки маринованої курки (у соку екзотичних фруктів, зі спеціями та привізним чилі)",
+   "after": "смужки маринованої курки (у соку екзотичних фруктів, зі спеціями та імпортним чилі)",
+   "reason": "'привізн…' is colloquial ('brought in'); menus use 'імпортн…' (imported)."
+  },
+  {
+   "lang": "ru",
+   "key": "g.d_mezcal_negroni",
+   "category": "grammar",
+   "before": "Campari, Martini Rosso, мескаль, горький какао",
+   "after": "Campari, Martini Rosso, мескаль, горькое какао",
+   "reason": "какао is neuter in Russian."
+  },
+  {
+   "lang": "uk",
+   "key": "g.d_mezcal_negroni",
+   "category": "grammar",
+   "before": "Campari, Martini Rosso, мескаль, гіркий какао",
+   "after": "Campari, Martini Rosso, мескаль, гірке какао",
+   "reason": "какао is neuter in Ukrainian."
+  },
+  {
+   "lang": "zh-Hans",
+   "key": "note.each_min3",
+   "category": "naturalness",
+   "before": "每个 · 至少3个起",
+   "after": "每个 · 3个起",
+   "reason": "至少 + 起 is redundant ('at least … from')."
+  },
+  {
+   "lang": "zh-Hant",
+   "key": "note.each_min3",
+   "category": "naturalness",
+   "before": "每個 · 至少3個起",
+   "after": "每個 · 3個起",
+   "reason": "至少 + 起 is redundant."
+  }
+ ]
+}

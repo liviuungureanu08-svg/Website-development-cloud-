@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28T13:34:37.289Z",
+  "date": "2026-11-28T15:23:56.432Z",
   "target": "http://127.0.0.1:8799",
   "browser": "Chromium 158.0.8127.36",
   "checks": [
@@ -639,6 +639,21 @@
       "detail": ""
     },
     {
+      "name": "25 languages: 'from €X' wording on the right side of the price (after it in ja/ko/zh/tr/hu), no 'minimum/at least' wording, no 'alcohol-free' claim on the Batida de Coco cocktail",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "25 languages: allergen notice visible at the top of the menu (above the menu tools), with a link to the 14 allergen groups",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Arabic (RTL): no numeric range written with a dash in visible text (hours and sizes use من … إلى/حتى)",
+      "ok": true,
+      "detail": ""
+    },
+    {
       "name": "25 languages: menu CTA visible on the first mobile screen",
       "ok": true,
       "detail": ""
@@ -652,6 +667,11 @@
       "name": "RTL (ar): document direction rtl, logo on the right, search icon on the right edge of the field",
       "ok": true,
       "detail": "{\"brand\":256,\"icon\":203}"
+    },
+    {
+      "name": "allergen notice link opens the 14-group allergen list",
+      "ok": true,
+      "detail": ""
     },
     {
       "name": "selector opens as a modal dialog and focuses the search field",
@@ -691,7 +711,7 @@
     {
       "name": "desktop hero video plays (muted, inline)",
       "ok": true,
-      "detail": "hero-848.av1.mp4 t=3.04s"
+      "detail": "hero-848.av1.mp4 t=3.01s"
     },
     {
       "name": "video pause control works",
@@ -774,9 +794,9 @@
       "detail": "0 violations"
     },
     {
-      "name": "perf mobile-4G: LCP 2020 ms (target < 2500)",
+      "name": "perf mobile-4G: LCP 2000 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 1016 ms · 649 KB / 12 req before scroll"
+      "detail": "FCP 980 ms · 649 KB / 12 req before scroll"
     },
     {
       "name": "perf mobile-4G: CLS 0.0004 (target < 0.1)",
@@ -784,19 +804,19 @@
       "detail": ""
     },
     {
-      "name": "perf mobile-4G-ar: LCP 1860 ms (target < 2500)",
+      "name": "perf mobile-4G-ar: LCP 1744 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 1268 ms · 666 KB / 12 req before scroll"
+      "detail": "FCP 1352 ms · 666 KB / 12 req before scroll"
     },
     {
-      "name": "perf mobile-4G-ar: CLS 0.0005 (target < 0.1)",
+      "name": "perf mobile-4G-ar: CLS 0.0003 (target < 0.1)",
       "ok": true,
       "detail": ""
     },
     {
-      "name": "perf mobile-4G-ja: LCP 1408 ms (target < 2500)",
+      "name": "perf mobile-4G-ja: LCP 1692 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 1388 ms · 574 KB / 11 req before scroll"
+      "detail": "FCP 1456 ms · 575 KB / 11 req before scroll"
     },
     {
       "name": "perf mobile-4G-ja: CLS 0 (target < 0.1)",
@@ -804,24 +824,24 @@
       "detail": ""
     },
     {
-      "name": "perf desktop-cable: LCP 364 ms (target < 2500)",
+      "name": "perf desktop-cable: LCP 332 ms (target < 2500)",
       "ok": true,
-      "detail": "FCP 364 ms · 970 KB / 13 req before scroll"
+      "detail": "FCP 308 ms · 970 KB / 13 req before scroll"
     },
     {
-      "name": "perf desktop-cable: CLS 0.0072 (target < 0.1)",
+      "name": "perf desktop-cable: CLS 0.0136 (target < 0.1)",
       "ok": true,
       "detail": ""
     }
   ],
   "perf": {
     "mobile-4G": {
-      "lcp": 2020,
+      "lcp": 2000,
       "cls": 0.0004,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 1016,
-      "dom": 827,
-      "loadEventMs": 2504,
+      "fcp": 980,
+      "dom": 733,
+      "loadEventMs": 2468,
       "initialTransferKB": 649,
       "requests": 12,
       "byType": {
@@ -837,11 +857,11 @@
       "cpuSlowdown": 4
     },
     "mobile-4G-ar": {
-      "lcp": 1860,
-      "cls": 0.0005,
+      "lcp": 1744,
+      "cls": 0.0003,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 1268,
-      "dom": 1029,
+      "fcp": 1352,
+      "dom": 1039,
       "loadEventMs": 2521,
       "initialTransferKB": 666,
       "requests": 12,
@@ -858,13 +878,13 @@
       "cpuSlowdown": 4
     },
     "mobile-4G-ja": {
-      "lcp": 1408,
+      "lcp": 1692,
       "cls": 0,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 1388,
-      "dom": 1188,
-      "loadEventMs": 1534,
-      "initialTransferKB": 574,
+      "fcp": 1456,
+      "dom": 1172,
+      "loadEventMs": 2381,
+      "initialTransferKB": 575,
       "requests": 11,
       "byType": {
         "Document": 1,
@@ -879,12 +899,12 @@
       "cpuSlowdown": 4
     },
     "desktop-cable": {
-      "lcp": 364,
-      "cls": 0.0072,
+      "lcp": 332,
+      "cls": 0.0136,
       "lcpEl": "<img src=\"../assets/img/chef-800.jpg\" srcset=\"../assets/img/chef-480.jpg 480w, ../assets/img/chef-800.jpg 800w, ../asset",
-      "fcp": 364,
-      "dom": 288,
-      "loadEventMs": 848,
+      "fcp": 308,
+      "dom": 336,
+      "loadEventMs": 813,
       "initialTransferKB": 970,
       "requests": 13,
       "byType": {

@@ -34,7 +34,7 @@ src/    styles.css, app.js, fonts/ (Fraunces + Manrope, SIL OFL)
 tools/  fetch_media.sh, enhance_images.py, process_video.sh, build.mjs, serve.mjs, validate.mjs, make_inventory.py, package.sh
 docs/   01 asset inventory · 02 provenance & rights · 03 menu dataset · 04 translation coverage
         05 media enhancement · 06 validation · 07 human review · 08 deployment · 09 live check
-        10 linguistic uncertainty register  (reports in Romanian)
+        10 linguistic uncertainty register · 11 pre-release corrections (+ JSON change log)  (reports in Romanian)
 ```
 
 ## Key decisions
@@ -50,6 +50,8 @@ docs/   01 asset inventory · 02 provenance & rights · 03 menu dataset · 04 tr
 - Translations are **static JSON prepared during development** — no runtime AI, no paid API, no keys. They are **machine-prepared and not professionally verified**; every non-Italian page says so, keeps the Italian dish name and shows the Italian allergen name.
 - `node tools/i18n_export.mjs` regenerates `data/i18n/_source.json`; `node tools/i18n_check.mjs` checks every pack (missing/extra/empty keys, placeholders, digits, frozen asterisks, untranslated English); the build refuses packs that fail.
 - Root `/` negotiates: saved manual choice → `?lang=` → `navigator.languages` (regional variants, zh-TW/HK/MO→繁體, other zh→简体, no/nn→nb) → English. One `location.replace`, no flash.
+- "From €X" wording follows the price where the language requires it (ja/ko/zh/tr/hu, `fromAfter` in `data/languages.mjs`). Arabic ranges are written with words (من … إلى), never "12–14". The allergen notice is shown at the top of the menu in every language.
+- Pre-release correction pass (2026-11-28): 101 automated linguistic corrections, logged in `docs/11-*`. These are **not** native or professional validation.
 - Arabic is fully RTL (logical CSS properties, isolated prices/phones, mirrored controls). Greek/Cyrillic/Arabic fonts are self-hosted Noto subsets (OFL) loaded by `unicode-range`; CJK uses system fonts.
 
 ## Deployment (Netlify)

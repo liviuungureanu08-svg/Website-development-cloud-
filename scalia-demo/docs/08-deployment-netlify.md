@@ -2,10 +2,10 @@
 
 ## Cum funcționează
 
-- **Ce se publică:** exact folderul `dist/` validat local (85/85 verificări), arhivat și trimis prin **Netlify API**. Netlify nu rulează niciun build, așa că ce s-a testat este exact ce ajunge online.
+- **Ce se publică:** exact folderul `dist/` validat local (166/166 verificări la versiunea cu 25 de limbi), arhivat și trimis prin **Netlify API**. Netlify nu rulează niciun build, așa că ce s-a testat este exact ce ajunge online.
 - **Configurație:** `dist/_headers` (CSP, HSTS, `X-Robots-Tag: noindex`, cache), `dist/_redirects` (`/de` → `/de/`, `/menu` → `/#menu`) și `dist/404.html`. Fișierele sunt în folderul publicat, deci Netlify le aplică la orice tip de deploy.
 - **HTTPS:** automat. Subdomeniul `*.netlify.app` are certificat TLS, iar Netlify redirecționează `http://` → `https://`. HSTS e setat în `_headers`.
-- **Rutare:** `/` alege limba (browser sau preferința salvată); `/it/`, `/en/`, `/de/`, `/fr/`, `/es/` sunt adrese directe; `/?lang=fr` forțează franceza. Materialele interne (pagina înainte/după, comparațiile, setul de date cu coada de revizuire) **nu** sunt publicate.
+- **Rutare:** `/` alege limba (browser sau preferința salvată); fiecare din cele 25 de limbi are adresă directă (`/it/`, `/en/`, … `/zh-hans/`, `/zh-hant/`, `/ar/`, … `/hr/`); `/?lang=fr` forțează franceza. Materialele interne (pagina înainte/după, comparațiile, setul de date cu coada de revizuire) **nu** sunt publicate.
 - **Siguranță:** scriptul `tools/deploy_netlify.mjs` **refuză** să publice dacă lipsește bannerul demo sau `noindex`, dacă vreun test pică, dacă rezultatele testelor sunt mai vechi decât build-ul, sau dacă lipsește flag-ul explicit `--confirm-publish`.
 
 De ce nu prin GitHub: repository-ul este public, iar media nu sunt commise (vezi `02`). În plus, pipeline-ul de imagini și video are nevoie de OpenCV și ffmpeg, care nu există în build-ul Netlify. Deploy-ul direct din build-ul validat e mai sigur și nu cere un PC.
@@ -16,11 +16,11 @@ Scriptul de deploy **nu** arhivează folderul întreg. Arhivează doar fișierel
 
 | Permis | Fișiere |
 |---|---|
-| Pagini | `index.html` (alegerea limbii), `it/ en/ de/ fr/ es/index.html`, `404.html` |
+| Pagini | `index.html` (alegerea limbii), `<limbă>/index.html` pentru cele 25 de limbi, `404.html` |
 | Configurație Netlify | `_headers`, `_redirects`, `robots.txt` |
 | Media site | `assets/img/*` (doar variantele referite de pagini), `assets/video/hero-*` și posterul, `assets/fonts/*.woff2` + licențele OFL |
 
-Publicarea este **refuzată** dacă în `dist/` apare orice alt fișier, sau ceva care conține `review`, `before`, `after`, `compare`, `screenshot`, `originals` ori `menu.json`, ori fișiere `.md`, `.csv`, `.pdf`. Este refuzată și dacă un fișier media nu e folosit de nicio pagină, sau dacă arhiva diferă de manifest. Lista exactă, cu mărime și hash pentru fiecare fișier: `docs/08-public-deploy-manifest.txt` (**173 de fișiere, ~17 MB**).
+Publicarea este **refuzată** dacă în `dist/` apare orice alt fișier, sau ceva care conține `review`, `before`, `after`, `compare`, `screenshot`, `originals` ori `menu.json`, ori fișiere `.md`, `.csv`, `.pdf`. Este refuzată și dacă un fișier media nu e folosit de nicio pagină, sau dacă arhiva diferă de manifest. Lista exactă, cu mărime și hash pentru fiecare fișier: `docs/08-public-deploy-manifest.txt` (**200 de fișiere, 21,2 MB** la versiunea cu 25 de limbi; publicarea din 27.11 avea 173 de fișiere, 16,7 MB).
 
 Rămân **doar în pachetul privat**: `review-private/` (înainte/după), `media/compare/`, `media/screenshots*/`, `data/menu.json` (cu `reviewQueue`, textele sursă și prețurile vechi) și rapoartele din `docs/`.
 
@@ -71,4 +71,5 @@ Netlify (SUA/UE) primește doar fișierele statice. Site-ul nu setează cookie-u
 
 - Site-ul live `https://scalia-concept-demo.netlify.app` rămâne **neschimbat** (versiunea cu 5 limbi) până la aprobarea explicită a noii versiuni.
 - Noua versiune a fost construită și validată doar local. Allowlist-ul de deploy include acum cele 25 de căi (`/it/ … /zh-hans/ /zh-hant/ … /hr/`); `_redirects` e generat pentru toate.
+- **Corecturi înainte de lansare (28.11):** traduceri, prefixul de preț, intervalele din arabă, avertismentul pentru alergeni (`docs/11`). Rebuild + validare completă: **166/166**. Manifestul public regenerat prin rulare uscată (fără rețea): 200 de fișiere, 21,2 MB.
 - Comanda, doar după aprobare: `NODE_USE_ENV_PROXY=1 NETLIFY_AUTH_TOKEN=proxy-injected node tools/deploy_netlify.mjs --site scalia-concept-demo --confirm-publish` (tokenul e injectat de proxy, nu e cerut în chat). Rulare uscată fără `--confirm-publish`.

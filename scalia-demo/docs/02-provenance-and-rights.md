@@ -32,10 +32,10 @@ Fotografiile, videoclipurile, logourile și meniurile folosite provin **exclusiv
 
 ## Măsuri care rămân active în versiunea publică
 
-1. **Identificare clară ca demo independent:** banner permanent în 5 limbi („Concept demo indipendente · non è il sito ufficiale”) și footer cu „Non è il sito ufficiale… utilizzati con il permesso del titolare. Riprese video originali: Depth of Focus.”
+1. **Identificare clară ca demo independent:** banner permanent în toate cele 25 de limbi („Concept demo indipendente · non è il sito ufficiale”) și footer cu „Non è il sito ufficiale… utilizzati con il permesso del titolare. Riprese video originali: Depth of Focus.”
 2. **Neindexat:** `<meta name="robots" content="noindex,nofollow,noarchive">`, antet HTTP `X-Robots-Tag` și `robots.txt` cu `Disallow: /`, ca demo-ul să nu concureze în Google cu site-ul oficial.
 3. **Nicio funcție inventată:** fără rezervări online, comenzi sau plăți. Doar telefon, WhatsApp, e-mail, hărți și PDF-urile oficiale.
-4. **Prețuri cu disclaimer:** „fa fede il menù del ristorante”, în 5 limbi.
+4. **Prețuri cu disclaimer:** „fa fede il menù del ristorante”, în toate cele 25 de limbi.
 5. **Media necomisă în GitHub.** Repository-ul este public, iar permisiunea privește *site-ul demo promoțional*, nu redistribuirea fișierelor sursă. Media se publică doar pe Netlify, din build-ul validat. `tools/fetch_media.sh` reface media din sursa oficială.
 6. **Fără cookie-uri, analytics sau cereri către terți** la încărcarea paginii (CSP strict: `default-src 'self'`).
 

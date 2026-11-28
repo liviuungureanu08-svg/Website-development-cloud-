@@ -14,6 +14,8 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const LANGS = ALL_LANGS;
 export const PATH = Object.fromEntries(LANGUAGES.map((l) => [l.code, l.path]));
 export const DIR = Object.fromEntries(LANGUAGES.map((l) => [l.code, l.dir || "ltr"]));
+// "from €X": languages whose word follows the price (see data/languages.mjs) → joiner string
+export const FROM_AFTER = Object.fromEntries(LANGUAGES.filter((l) => l.fromAfter !== undefined).map((l) => [l.code, l.fromAfter]));
 // Latin digits everywhere (prices must match the printed menu), incl. Arabic.
 export const numLocale = (lang) => (lang === "ar" ? "ar-u-nu-latn" : BY_CODE[lang].locale);
 
@@ -46,7 +48,9 @@ function intlHours(lang, closedLabel) {
   const open = t(16), close = t(0);
   // 2026-01-05 is a Monday
   const day = (i) => cap(new Intl.DateTimeFormat(loc, { weekday: "long", timeZone: "UTC" }).format(new Date(Date.UTC(2026, 0, 5 + i, 12))), loc);
-  const rows = [0, 1, 2, 3, 4, 5, 6].map((i) => [day(i), i === 1 ? closedLabel : `${open} – ${close}`]);
+  // Arabic (RTL): "16:00 – 00:00" is displayed reversed (00:00 – 16:00); words make the order unambiguous.
+  const range = lang === "ar" ? `من ${open} حتى ${close}` : `${open} – ${close}`;
+  const rows = [0, 1, 2, 3, 4, 5, 6].map((i) => [day(i), i === 1 ? closedLabel : range]);
   return { rows, open, close };
 }
 

@@ -32,7 +32,7 @@ Generat automat de `tools/build.mjs` la 2026-11-28.
 | Norsk bokmål (nb) | 131 | 0 | 142/142 | 95/95 | 17/17 | 9/9 | 14/14 |
 | Hrvatski (hr) | 131 | 0 | 142/142 | 95/95 | 17/17 | 9/9 | 14/14 |
 
-Termeni de glosar incompleți: **niciunul** — acoperire 100 % în toate cele ${LANGS.length} limbi (verificat automat; nu înseamnă revizie profesională).
+Termeni de glosar incompleți: **niciunul** — acoperire 100 % în toate cele 25 de limbi (verificat automat; nu înseamnă revizie profesională).
 
 ## Termeni mexicani păstrați intenționat netraduși
 
